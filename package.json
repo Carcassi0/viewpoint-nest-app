@@ -1,12 +1,18 @@
 {
   "name": "viewpoint-nest",
   "private": true,
-  "workspaces": ["apps/web"],
+  "workspaces": [
+    "apps/web",
+    "apps/api"
+  ],
   "scripts": {
     "infra:up": "docker compose -f docker/compose.yml up -d postgres rabbitmq",
     "infra:down": "docker compose -f docker/compose.yml down",
     "db:restore-ref": "bash docker/restore-ref.sh",
-    "legacy:install": "npm ci --prefix reference/legacy-app --no-audit --no-fund"
+    "legacy:install": "npm ci --prefix reference/legacy-app --no-audit --no-fund",
+    "db:load-ref-data": "bash docker/load-ref-data.sh"
   },
-  "engines": { "node": ">=22" }
+  "engines": {
+    "node": ">=22"
+  }
 }

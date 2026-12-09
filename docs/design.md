@@ -40,6 +40,12 @@ viewpoint-nest-app/
 - 기존 테이블 20개 → Entity, materialized view 5개 → `@ViewEntity({ materialized: true })`.
 - `synchronize: false`. 기존 SQL 12개를 합친 `InitialSchema` 기준선 마이그레이션 하나, 이후 변경은 TypeORM 마이그레이션으로만.
 - 스키마 검사: 기준선을 적용한 DB에 `migration:generate`를 돌려 변경분이 비어야 한다(CI).
+- 1단계 결과(2026-12-09): TypeORM 1.1.4 `@ForeignKey`로 FK 26개를 선언. 기준선은 빈 DB에서 TypeORM이 생성(`InitialSchema`).
+  - `npm run schema:diff`(apps/api): `viewpoint_ref`와 pg_dump 문장 102개 일치.
+  - `npm run db:load-ref-data`(루트): 덤프 데이터를 새 스키마에 넣고 `@ViewEntity` 정의로 materialized view를 다시 계산해
+    테이블·뷰 25개의 행 수와 md5가 기준 DB와 일치.
+  - 이후 단계의 개발 DB는 이 방법으로 채운 `viewpoint`를 쓴다(수집 파이프라인이 생기기 전까지).
+- 참고: Nest에 `@nestjs/outbox`(공식)가 있다. 5단계에서 직접 구현과 비교해 고른다.
 - 조회: 목록·상세·필터·페이지는 Repository/QueryBuilder. 윈도 함수·CTE가 많은 집계는 QueryBuilder 서브쿼리, 그래도 무리면 Repository 안에서 `dataSource.query()`.
 - 쓰기: `repository.upsert`, `dataSource.transaction`/QueryRunner로 단계별 트랜잭션.
 - 새 엔티티: `Briefing`, `JobRun`, `PipelineRun`, `OutboxMessage`, `AdminUser`.
