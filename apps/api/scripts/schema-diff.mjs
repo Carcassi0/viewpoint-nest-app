@@ -4,14 +4,17 @@
  *
  *   node scripts/schema-diff.mjs [기준DB] [대상DB]
  *
- * 마이그레이션 기록 테이블(__drizzle_migrations, typeorm_migrations, typeorm_metadata)은 비교에서 뺀다.
+ * 마이그레이션 기록 테이블(__drizzle_migrations, typeorm_migrations, typeorm_metadata)과
+ * Nest 쪽에서 새로 만든 테이블·타입(NEW_IN_NEST: briefings 등, 기존 앱에는 없음)은 비교에서 뺀다.
  * 문장 단위로 정규화·정렬해 비교하므로 생성 순서 차이는 무시한다. 차이가 있으면 종료 코드 1.
  */
 import { execFileSync } from 'node:child_process';
 
 const CONTAINER = process.env.PG_CONTAINER ?? 'viewpoint-nest-db';
 const [refDb = 'viewpoint_ref', targetDb = 'viewpoint'] = process.argv.slice(2);
-const IGNORED_TABLES = ['__drizzle_migrations', 'typeorm_migrations', 'typeorm_metadata'];
+/** 이 저장소에서 새로 만든 테이블과 enum 타입 (기존 앱 스키마와 비교하지 않는다) */
+const NEW_IN_NEST = { tables: ['briefings'], types: ['briefing_status'] };
+const IGNORED_TABLES = ['__drizzle_migrations', 'typeorm_migrations', 'typeorm_metadata', ...NEW_IN_NEST.tables];
 
 function dump(db) {
   const args = ['exec', CONTAINER, 'pg_dump', '-U', 'viewpoint', '-d', db, '--schema-only', '--no-owner', '--no-acl'];
@@ -31,6 +34,7 @@ function statements(sql) {
     .filter(Boolean)
     // 무시한 테이블의 시퀀스 (typeorm_migrations_id_seq 등)
     .filter((s) => !IGNORED_TABLES.some((t) => s.includes(`public.${t}_`) || s.includes(`public.${t} `)))
+    .filter((s) => !NEW_IN_NEST.types.some((t) => s.startsWith(`CREATE TYPE public.${t} `)))
     .sort();
 }
 

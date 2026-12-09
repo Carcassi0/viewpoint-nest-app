@@ -11,7 +11,8 @@
     "db:restore-ref": "bash docker/restore-ref.sh",
     "legacy:install": "npm ci --prefix reference/legacy-app --no-audit --no-fund",
     "db:load-ref-data": "bash docker/load-ref-data.sh",
-    "parity:capture": "reference/legacy-app/node_modules/.bin/vitest run --config tools/parity/vitest.capture.config.mts"
+    "parity:capture": "reference/legacy-app/node_modules/.bin/vitest run --config tools/parity/vitest.capture.config.mts",
+    "parity:check": "npm run test:e2e -w @viewpoint/api -- parity"
   },
   "engines": {
     "node": ">=22"

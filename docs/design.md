@@ -71,6 +71,21 @@ viewpoint-nest-app/
 - `GET /members/:monaCd/photo`: UA를 붙여 원본을 받고 sharp로 폭 480px WebP로 줄여 응답. 메모리 LRU 캐시 + `Cache-Control`·`ETag`.
 - worker의 `photos.warm`이 수집 뒤 캐시를 미리 채운다. `members.photo`에는 `/members/{id}/photo`를 넣는다.
 
+### 3단계 결과 (2026-12-09)
+- 모듈 13개: roll-calls, members, parties, stats(overview·methodology), map, districts, bills, committees, stories, quiz, seo, briefings, health.
+  주소는 `tools/parity/routes.ts`가 기준(기획 글용은 `/stories/roll-calls`, `/stories/deviations/*`, `/stories/boycotts/*`, `/stories/members/:monaCd`).
+- 조회는 모두 TypeORM: Repository(`find`·`findOneBy`·`existsBy`)와 QueryBuilder(FK 컬럼 조인, `subQuery()`, `distinctOn`,
+  `addCommonTableExpression`). 기존 `left join lateral`(그 대수 마지막 정당)은 DISTINCT ON 서브쿼리 조인(`leftJoinLastParty`)으로 바꿨다.
+- 응답: 기존 함수 반환값과 같은 JSON. null → 404, 기존 예외(기준일 형식) → 400(같은 메시지). 오류 본문은 `{ statusCode, error, message, path }`.
+- 공통: class-validator DTO + 전역 `ValidationPipe`(정의 안 된 쿼리 값 거부), 전역 예외 필터, `@nestjs/cache-manager` 1시간 GET 캐시(`@NoCache()`로 제외), Swagger.
+- 조회 비교: 107케이스 모두 일치(`npm run parity:check`). 비교 규칙 두 가지를 더했다(tools/parity/README.md):
+  실수는 상대 오차 1e-12(avg 합산 순서), ORDER BY 키가 같은 행의 순서는 무시(기존 쿼리가 정하지 않은 순서. 새 API는 보조 키로 고정).
+- 브리핑: `briefings` 테이블(`Briefing` 엔티티, 상태 collected → draft → published). `SeedBriefings` 마이그레이션이 기존 11주(본문 4편)를 넣는다.
+  `GET /briefings`, `/briefings/:week`는 공개된 것만, meta는 기존 MDX meta와 같은 모양(내부용 draftedBy 제외), body는 MDX 본문 그대로(e2e로 파일과 대조).
+- 사진 중개: `GET /members/:monaCd/photo`. `members.photo_url`(국회 서버 https만 허용)을 받아 sharp로 줄이고 LRU(64MB, 24시간), 동시 요청은 원본 한 번, 5xx 재시도,
+  `ETag`·`Cache-Control`, `If-None-Match`면 304.
+- 기존 단위 테스트 이전: cutline(순수 함수는 단위, DB 대조는 e2e).
+
 ## 4. 작업 처리 (RabbitMQ)
 
 라이브러리: `@golevelup/nestjs-rabbitmq` (exchange·DLX·routing key 세밀 제어).

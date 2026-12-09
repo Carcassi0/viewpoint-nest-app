@@ -13,7 +13,9 @@ psql() { docker exec -i "$C" psql -U viewpoint -v ON_ERROR_STOP=1 -qAt "$@"; }
 [ -f .dump/viewpoint.dump ] || { echo "docker/.dump/viewpoint.dump가 없어요. 먼저 npm run db:restore-ref"; exit 1; }
 docker cp .dump/viewpoint.dump "$C":/tmp/viewpoint.dump
 
-TABLES=$(psql -d "$DB" -c "select string_agg(quote_ident(tablename), ', ') from pg_tables where schemaname='public' and tablename not like 'typeorm_%'")
+# 기존 앱에 있는 테이블만 비운다 (briefings처럼 이 저장소에서 새로 만든 테이블과 시드는 그대로 둔다)
+REF_TABLES=$(psql -d viewpoint_ref -c "select string_agg(quote_literal(tablename), ',') from pg_tables where schemaname='public' and tablename <> '__drizzle_migrations'")
+TABLES=$(psql -d "$DB" -c "select string_agg(quote_ident(tablename), ', ') from pg_tables where schemaname='public' and tablename in ($REF_TABLES)")
 echo "== 기존 데이터 비우기 ($DB)"
 psql -d "$DB" -c "TRUNCATE $TABLES RESTART IDENTITY CASCADE"
 

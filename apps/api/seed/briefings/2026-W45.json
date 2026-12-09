@@ -1,0 +1,270 @@
+{
+  "week": "2026-W45",
+  "from": "2026-11-02",
+  "to": "2026-11-08",
+  "data": {
+    "week": "2026-W45",
+    "from": "2026-11-02",
+    "to": "2026-11-08",
+    "generatedAt": "2026-12-05T07:01:27.557Z",
+    "plenaryDays": [
+      "2026-11-05",
+      "2026-11-06"
+    ],
+    "summary": {
+      "rollCalls": 2,
+      "passed": 2,
+      "rejected": 0,
+      "contested": 2,
+      "partySplit": 1,
+      "boycottRollCalls": 2,
+      "deviations": 0,
+      "passedPct": 100,
+      "contestedPct": 100
+    },
+    "votes": [
+      {
+        "id": 6770,
+        "age": 22,
+        "billName": "지방주도성장을 위한 초광역권전략산업특구 특별위원회 구성결의안(국회운영위원장)",
+        "billKind": "결의안",
+        "committee": "국회운영위원회",
+        "date": "2026-11-05",
+        "result": "원안가결",
+        "yea": 145,
+        "nay": 10,
+        "abstain": 8,
+        "absent": 136,
+        "contested": [
+          "dissent",
+          "party_split",
+          "boycott"
+        ],
+        "deviations": 0,
+        "boycottParties": [
+          "국민의힘"
+        ]
+      },
+      {
+        "id": 6769,
+        "age": 22,
+        "billName": "윤석열 정권 검찰청, 국가정보원, 감사원 등의 조작수사ㆍ조작기소 등 의혹의 진상규명을 위한 특별검사 임명 등에 관한 법률안(천준호의원 등 31인)",
+        "billKind": "법률안",
+        "committee": "법제사법위원회",
+        "date": "2026-11-06",
+        "result": "수정가결",
+        "yea": 168,
+        "nay": 1,
+        "abstain": 0,
+        "absent": 130,
+        "contested": [
+          "boycott"
+        ],
+        "deviations": 0,
+        "boycottParties": [
+          "국민의힘"
+        ]
+      }
+    ],
+    "partyVotes": [
+      {
+        "rollCallId": 6769,
+        "partyName": "더불어민주당",
+        "members": 161,
+        "yea": 152,
+        "nay": 0,
+        "abstain": 0,
+        "absent": 9,
+        "majority": "yea",
+        "boycott": false
+      },
+      {
+        "rollCallId": 6769,
+        "partyName": "국민의힘",
+        "members": 109,
+        "yea": 0,
+        "nay": 0,
+        "abstain": 0,
+        "absent": 109,
+        "majority": null,
+        "boycott": true
+      },
+      {
+        "rollCallId": 6769,
+        "partyName": "조국혁신당",
+        "members": 12,
+        "yea": 9,
+        "nay": 0,
+        "abstain": 0,
+        "absent": 3,
+        "majority": "yea",
+        "boycott": false
+      },
+      {
+        "rollCallId": 6769,
+        "partyName": "무소속",
+        "members": 8,
+        "yea": 3,
+        "nay": 0,
+        "abstain": 0,
+        "absent": 5,
+        "majority": "yea",
+        "boycott": false
+      },
+      {
+        "rollCallId": 6769,
+        "partyName": "진보당",
+        "members": 4,
+        "yea": 2,
+        "nay": 0,
+        "abstain": 0,
+        "absent": 2,
+        "majority": "yea",
+        "boycott": false
+      },
+      {
+        "rollCallId": 6769,
+        "partyName": "개혁신당",
+        "members": 3,
+        "yea": 0,
+        "nay": 1,
+        "abstain": 0,
+        "absent": 2,
+        "majority": "nay",
+        "boycott": false
+      },
+      {
+        "rollCallId": 6769,
+        "partyName": "기본소득당",
+        "members": 1,
+        "yea": 1,
+        "nay": 0,
+        "abstain": 0,
+        "absent": 0,
+        "majority": "yea",
+        "boycott": false
+      },
+      {
+        "rollCallId": 6769,
+        "partyName": "사회민주당",
+        "members": 1,
+        "yea": 1,
+        "nay": 0,
+        "abstain": 0,
+        "absent": 0,
+        "majority": "yea",
+        "boycott": false
+      },
+      {
+        "rollCallId": 6770,
+        "partyName": "더불어민주당",
+        "members": 161,
+        "yea": 132,
+        "nay": 0,
+        "abstain": 0,
+        "absent": 29,
+        "majority": "yea",
+        "boycott": false
+      },
+      {
+        "rollCallId": 6770,
+        "partyName": "국민의힘",
+        "members": 109,
+        "yea": 0,
+        "nay": 10,
+        "abstain": 4,
+        "absent": 95,
+        "majority": "nay",
+        "boycott": true
+      },
+      {
+        "rollCallId": 6770,
+        "partyName": "조국혁신당",
+        "members": 12,
+        "yea": 9,
+        "nay": 0,
+        "abstain": 0,
+        "absent": 3,
+        "majority": "yea",
+        "boycott": false
+      },
+      {
+        "rollCallId": 6770,
+        "partyName": "무소속",
+        "members": 8,
+        "yea": 3,
+        "nay": 0,
+        "abstain": 0,
+        "absent": 5,
+        "majority": "yea",
+        "boycott": false
+      },
+      {
+        "rollCallId": 6770,
+        "partyName": "진보당",
+        "members": 4,
+        "yea": 0,
+        "nay": 0,
+        "abstain": 3,
+        "absent": 1,
+        "majority": null,
+        "boycott": false
+      },
+      {
+        "rollCallId": 6770,
+        "partyName": "개혁신당",
+        "members": 3,
+        "yea": 0,
+        "nay": 0,
+        "abstain": 0,
+        "absent": 3,
+        "majority": null,
+        "boycott": false
+      },
+      {
+        "rollCallId": 6770,
+        "partyName": "기본소득당",
+        "members": 1,
+        "yea": 0,
+        "nay": 0,
+        "abstain": 1,
+        "absent": 0,
+        "majority": null,
+        "boycott": false
+      },
+      {
+        "rollCallId": 6770,
+        "partyName": "사회민주당",
+        "members": 1,
+        "yea": 1,
+        "nay": 0,
+        "abstain": 0,
+        "absent": 0,
+        "majority": "yea",
+        "boycott": false
+      }
+    ],
+    "deviators": [],
+    "boycotts": [
+      {
+        "partyName": "국민의힘",
+        "rollCalls": 2
+      }
+    ],
+    "promulgated": []
+  },
+  "meta": {
+    "title": "11월 5~6일 본회의: 2건 모두 국민의힘 집단 불참 속 가결",
+    "summary": "11월 5일과 6일 본회의에서 2건을 표결해 모두 가결됐어요. 두 표결 모두 국민의힘 의원 대부분이 참여하지 않았어요.",
+    "week": "2026-W45",
+    "date": "2026-11-09",
+    "asOf": "2026-11-08",
+    "authors": [
+      "ViewPoint"
+    ],
+    "status": "published",
+    "draftedBy": "Claude Code 세션 / prompt_v1",
+    "corrections": []
+  },
+  "body": "이번 주(2026년 11월 2일~8일)에는 11월 5일과 6일에 본회의 표결이 있었어요. 하루에 1건씩, 모두 2건이고 둘 다 가결됐어요.\n\n두 표결 모두 갈린 표결이에요. 국민의힘이 두 표결에서 모두 집단 불참했어요.\n\n## 갈린 표결\n\n### 11월 5일: 초광역권전략산업특구 특별위원회 구성결의안\n\n[지방주도성장을 위한 초광역권전략산업특구 특별위원회 구성결의안](/votes/6770)은 찬성 145명, 반대 10명, 기권 8명으로 가결됐어요. 더불어민주당은 132명이 찬성하고 29명이 불참했어요. 국민의힘은 109명 중 95명이 불참하고, 10명이 반대, 4명이 기권했어요. 조국혁신당은 9명이 찬성, 진보당은 3명이 기권했어요.\n\n<VoteBar rollCall={6770} />\n\n### 11월 6일: 조작수사·조작기소 의혹 특별검사법\n\n[윤석열 정권 검찰청, 국가정보원, 감사원 등의 조작수사ㆍ조작기소 등 의혹의 진상규명을 위한 특별검사 임명 등에 관한 법률안](/votes/6769)은 찬성 168명, 반대 1명으로 수정가결됐어요. 국민의힘 의원 109명은 모두 불참했어요. 더불어민주당은 152명, 조국혁신당은 9명이 찬성했고, 개혁신당 1명이 반대했어요.\n\n<VoteBar rollCall={6769} />\n\n## 정당 다수와 다르게 투표한 의원\n\n이번 주 두 표결에서는 소속 정당 다수와 다른 쪽을 누른 표가 없었어요.\n\n## 공포된 법률\n\n이번 주에는 공포된 법률이 없었어요.\n"
+}

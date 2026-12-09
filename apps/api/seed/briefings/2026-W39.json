@@ -1,0 +1,271 @@
+{
+  "week": "2026-W39",
+  "from": "2026-09-21",
+  "to": "2026-09-27",
+  "data": {
+    "week": "2026-W39",
+    "from": "2026-09-21",
+    "to": "2026-09-27",
+    "generatedAt": "2026-12-05T07:01:27.422Z",
+    "plenaryDays": [],
+    "summary": {
+      "rollCalls": 0,
+      "passed": 0,
+      "rejected": 0,
+      "contested": 0,
+      "partySplit": 0,
+      "boycottRollCalls": 0,
+      "deviations": 0,
+      "passedPct": 0,
+      "contestedPct": 0
+    },
+    "votes": [],
+    "partyVotes": [],
+    "deviators": [],
+    "boycotts": [],
+    "promulgated": [
+      {
+        "billId": "PRC_U2W6H0M4B2M9F1I8R1A9J1J1X9H4F4",
+        "billName": "항공안전기술원법 일부개정법률안(대안)(국토교통위원장)",
+        "lawName": "항공안전기술원법",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21969",
+        "rollCallId": 6935
+      },
+      {
+        "billId": "PRC_N2H6C0Q5S1G2O1P6Q2F2O0E3S4G7W1",
+        "billName": "농어업회의소법안(대안)(농림축산식품해양수산위원장)",
+        "lawName": null,
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21958",
+        "rollCallId": 6934
+      },
+      {
+        "billId": "PRC_I2O6T0Y5U1U1L1W7H5S5J0Z8L8E8S1",
+        "billName": "수산자원관리법 일부개정법률안(대안)(농림축산식품해양수산위원장)",
+        "lawName": "수산자원관리법",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21977",
+        "rollCallId": 6926
+      },
+      {
+        "billId": "PRC_N2A6J0R4M2M9C1I8I1A8B3X8X9A7E5",
+        "billName": "자율주행자동차 상용화 촉진 및 지원에 관한 법률 일부개정법률안(대안)(국토교통위원장)",
+        "lawName": "자율주행자동차 상용화 촉진 및 지원에 관한 법률",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21967",
+        "rollCallId": 6933
+      },
+      {
+        "billId": "PRC_U2V6R0C5L1F1C1P7J4W6G5Y1I2X9R2",
+        "billName": "산지관리법 일부개정법률안(대안)(농림축산식품해양수산위원장)",
+        "lawName": "산지관리법",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21960",
+        "rollCallId": 6930
+      },
+      {
+        "billId": "ARC_J2F4J0M7X2Z3R1G4H1B0L2C1H8Q8P8",
+        "billName": "공익법인의 설립·운영에 관한 법률 일부개정법률안(정부)",
+        "lawName": "공익법인의 설립·운영에 관한 법률",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21956",
+        "rollCallId": 6955
+      },
+      {
+        "billId": "PRC_K2R6Z0M5C1M1F1H7S5Q6Z4P5F1U9F2",
+        "billName": "수상에서의 수색·구조 등에 관한 법률 일부개정법률안(대안)(농림축산식품해양수산위원장)",
+        "lawName": "수상에서의 수색·구조 등에 관한 법률",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21979",
+        "rollCallId": 6925
+      },
+      {
+        "billId": "PRC_L2Y6R0R4H2O9M1E8H2H4J3L5J9J5H0",
+        "billName": "철도지하화 및 철도부지 통합개발에 관한 특별법 일부개정법률안(대안)(국토교통위원장)",
+        "lawName": "철도지하화 및 철도부지 통합개발에 관한 특별법",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21968",
+        "rollCallId": 6932
+      },
+      {
+        "billId": "PRC_N2N6Z0H5O1H1Q1Q7G5Q4L2E7Z8V4B6",
+        "billName": "수산업법 일부개정법률안(대안)(농림축산식품해양수산위원장)",
+        "lawName": "수산업법",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21976",
+        "rollCallId": 6927
+      },
+      {
+        "billId": "PRC_Q2R6S0E8Z1U2I0V7J4P0E1A4P0N7C9",
+        "billName": "기후위기 적응 및 회복력 강화에 관한 법률안(대안)(기후위기 특별위원장)",
+        "lawName": null,
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21964",
+        "rollCallId": 6922
+      },
+      {
+        "billId": "PRC_B2D6O0E5M1U1T1A7W5E5C5V2V6G0G4",
+        "billName": "어선법 일부개정법률안(대안)(농림축산식품해양수산위원장)",
+        "lawName": "어선법",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21980",
+        "rollCallId": 6924
+      },
+      {
+        "billId": "PRC_I2C6Y0S5D1F1B1R7V5T3W0Y1A2K6J8",
+        "billName": "수산물 유통의 관리 및 지원에 관한 법률 일부개정법률안(대안)(농림축산식품해양수산위원장)",
+        "lawName": "수산물 유통의 관리 및 지원에 관한 법률",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21974",
+        "rollCallId": 6928
+      },
+      {
+        "billId": "PRC_Q2N6D0O5Z1W1Y1K7S4Y8L1C4N8G8E4",
+        "billName": "수목원·정원의 조성 및 진흥에 관한 법률 일부개정법률안(대안)(농림축산식품해양수산위원장)",
+        "lawName": "수목원·정원의 조성 및 진흥에 관한 법률",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21962",
+        "rollCallId": 6929
+      },
+      {
+        "billId": "PRC_H2N6V0L5W1L1G1X7P4T5U5C2Q8F6M1",
+        "billName": "농업·농촌 및 식품산업 기본법 일부개정법률안(대안)(농림축산식품해양수산위원장)",
+        "lawName": "농업·농촌 및 식품산업 기본법",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21959",
+        "rollCallId": 6931
+      },
+      {
+        "billId": "PRC_T2S4T0A7B0Z3Y1Y0X0X0T4T6S3Q4R4",
+        "billName": "해양수산과학기술 육성법 일부개정법률안(최수진의원 등 10인)",
+        "lawName": "해양수산과학기술 육성법",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21985",
+        "rollCallId": 6954
+      },
+      {
+        "billId": "PRC_C2E4C1C2A1Z1A1V0W4U6V4T3U1S7A7",
+        "billName": "수산식품산업의 육성 및 지원에 관한 법률 일부개정법률안(이양수의원 등 10인)",
+        "lawName": "수산식품산업의 육성 및 지원에 관한 법률",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21975",
+        "rollCallId": 6951
+      },
+      {
+        "billId": "PRC_W2U5V0D4B0C4A1B0Z1A5I3I3G2H8F1",
+        "billName": "어선안전조업 및 어선원의 안전·보건 증진 등에 관한 법률 일부개정법률안(서천호의원 등 10인)",
+        "lawName": "어선안전조업 및 어선원의 안전·보건 증진 등에 관한 법률",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21981",
+        "rollCallId": 6949
+      },
+      {
+        "billId": "PRC_D2D5C0D4K2L3K1I6I0G0H0P6Q6O2M0",
+        "billName": "해양사고의 조사 및 심판에 관한 법률 일부개정법률안(최보윤의원 등 10인)",
+        "lawName": "해양사고의 조사 및 심판에 관한 법률",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21984",
+        "rollCallId": 6947
+      },
+      {
+        "billId": "PRC_M2N4L1L2K0S5Q1R3P5Q2O5P9K8J5J5",
+        "billName": "석재산업 진흥에 관한 법률 일부개정법률안(이만희의원 등 10인)",
+        "lawName": "석재산업 진흥에 관한 법률",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21961",
+        "rollCallId": 6950
+      },
+      {
+        "billId": "PRC_Y2W6X0F4D1E3C1D7B4J2K5I2J4H0H8",
+        "billName": "보호관찰 등에 관한 법률 일부개정법률안(서영교의원 등 10인)",
+        "lawName": "보호관찰 등에 관한 법률",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21957",
+        "rollCallId": 6938
+      },
+      {
+        "billId": "PRC_K2I4I1H1I2G6O1O5N5N2M3M8K2T8T1",
+        "billName": "공유수면 관리 및 매립에 관한 법률 일부개정법률안(박성훈의원 등 10인)",
+        "lawName": "공유수면 관리 및 매립에 관한 법률",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21972",
+        "rollCallId": 6953
+      },
+      {
+        "billId": "PRC_U2S5S0A8Z0W5E1D5C0B3X3W9T2B3B9",
+        "billName": "낚시 관리 및 육성법 일부개정법률안(서천호의원 등 10인)",
+        "lawName": "낚시 관리 및 육성법",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21973",
+        "rollCallId": 6942
+      },
+      {
+        "billId": "PRC_V2W5U0U4T1R8S1Z1A1Z0Z2X2W1W2E0",
+        "billName": "수산종자산업육성법 일부개정법률안(정점식의원 등 11인)",
+        "lawName": "수산종자산업육성법",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21978",
+        "rollCallId": 6948
+      },
+      {
+        "billId": "PRC_V2W4U1U1T2R7S1A5A5Y4Z5X0Y9X8E2",
+        "billName": "연안관리법 일부개정법률안(임미애의원 등 11인)",
+        "lawName": "연안관리법",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21982",
+        "rollCallId": 6952
+      },
+      {
+        "billId": "PRC_R2R5P0Q8P2W9T1U6B1C3B3Z5Z4Y9Y2",
+        "billName": "연안사고 예방에 관한 법률 일부개정법률안(서삼석의원 등 11인)",
+        "lawName": "연안사고 예방에 관한 법률",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21983",
+        "rollCallId": 6945
+      },
+      {
+        "billId": "PRC_Y2F5G0E4D2D4B1C5K1L3J4J0I3G8H1",
+        "billName": "도로법 일부개정법률안(김희정의원 등 11인)",
+        "lawName": "도로법",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21965",
+        "rollCallId": 6946
+      },
+      {
+        "billId": "PRC_H2F5G1E2F1N8N1M4M5K9J4K5R6S8Q1",
+        "billName": "화물자동차 운수사업법 일부개정법률안(맹성규의원 등 12인)",
+        "lawName": "화물자동차 운수사업법",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21970",
+        "rollCallId": 6940
+      },
+      {
+        "billId": "PRC_T2U5S1A2B1Z5A1Y6Z2X2Y5T8U8S1R1",
+        "billName": "물류정책기본법 일부개정법률안(서일준의원 등 13인)",
+        "lawName": "물류정책기본법",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21966",
+        "rollCallId": 6941
+      },
+      {
+        "billId": "PRC_B2C5A1A0Z1A0Y1Z0G2H2F2G6E9C4D1",
+        "billName": "약사법 일부개정법률안(남인순의원 등 13인)",
+        "lawName": "약사법",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21963",
+        "rollCallId": 6943
+      },
+      {
+        "billId": "PRC_S2Q6R0P1Q1Y2Y0W9X4W2U1V7C3D7B6",
+        "billName": "2028 유엔해양총회 지원 특별법안(어기구의원 등 12인)",
+        "lawName": "2028 유엔해양총회 지원 특별법",
+        "promulgatedAt": "2026-09-22",
+        "promulgationNo": "21971",
+        "rollCallId": 6939
+      }
+    ]
+  },
+  "meta": null,
+  "body": null
+}

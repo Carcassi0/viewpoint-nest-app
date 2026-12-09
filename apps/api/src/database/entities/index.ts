@@ -1,5 +1,6 @@
 import { Assembly } from './assembly.entity.js';
 import { Bill } from './bill.entity.js';
+import { Briefing } from './briefing.entity.js';
 import {
   BillDetail,
   Committee,
@@ -31,6 +32,7 @@ import {
 export {
   Assembly,
   Bill,
+  Briefing,
   BillDetail,
   Committee,
   CommitteeBill,
@@ -77,6 +79,7 @@ export const ENTITIES = [
   CommitteeMember,
   CommitteeBill,
   BillDetail,
+  Briefing,
   PartyRollCallStat,
   RollCallSummary,
   MemberStat,

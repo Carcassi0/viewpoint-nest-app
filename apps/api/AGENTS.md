@@ -41,4 +41,8 @@ When a task says how to test, follow it. When it says nothing, cover the behavio
 - PK·FK·인덱스·유니크 이름은 기존 DB 이름 그대로 엔티티에 적는다.
 - 스키마 변경은 마이그레이션으로만 한다(`synchronize: false`). 엔티티를 바꾸면 `npm run migration:generate -- src/database/migrations/<이름>`으로 만들고 `npm run migration:check`로 차이가 없는지 확인한다.
 - materialized view 정의식은 지표 기준이다. 바꾸면 기존 앱과 숫자가 달라지므로 `npm run db:load-ref-data`(루트)로 해시 비교를 다시 돌린다.
+- 조회는 Repository 또는 QueryBuilder로 쓴다. 공통 SQL 조각은 `src/common/sql.ts`(`rcDate`, `leftJoinLastParty`, `DEVIATED` 등).
+  - 식 안의 `별칭.속성`은 TypeORM이 컬럼 이름으로 바꾸지만 바로 뒤에 `::`가 오면 바꾸지 않는다. `(rc.procDate)::text`처럼 괄호로 감싼다.
+  - 목록 정렬에는 끝까지 순서가 정해지도록 보조 키(ID 등)를 붙인다.
+- 응답 모양을 바꾸면 조회 비교가 깨진다. 기존 앱과 같은 응답이 기준이다(`npm run parity:check`, 루트).
 - 날짜: `date` 컬럼은 `'YYYY-MM-DD'` 문자열, `timestamptz`는 `Date`, `bigint`는 문자열로 받는다.

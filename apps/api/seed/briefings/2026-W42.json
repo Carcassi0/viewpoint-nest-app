@@ -1,0 +1,167 @@
+{
+  "week": "2026-W42",
+  "from": "2026-10-12",
+  "to": "2026-10-18",
+  "data": {
+    "week": "2026-W42",
+    "from": "2026-10-12",
+    "to": "2026-10-18",
+    "generatedAt": "2026-12-05T07:01:27.510Z",
+    "plenaryDays": [],
+    "summary": {
+      "rollCalls": 0,
+      "passed": 0,
+      "rejected": 0,
+      "contested": 0,
+      "partySplit": 0,
+      "boycottRollCalls": 0,
+      "deviations": 0,
+      "passedPct": 0,
+      "contestedPct": 0
+    },
+    "votes": [],
+    "partyVotes": [],
+    "deviators": [],
+    "boycotts": [],
+    "promulgated": [
+      {
+        "billId": "PRC_U2B6M0W9G0D2L1X9W2Z4E3N7I6J0X2",
+        "billName": "대규모유통업에서의 거래 공정화에 관한 법률 일부개정법률안(대안)(정무위원장)",
+        "lawName": "대규모유통업에서의 거래 공정화에 관한 법률",
+        "promulgatedAt": "2026-10-13",
+        "promulgationNo": "22064",
+        "rollCallId": 6863
+      },
+      {
+        "billId": "PRC_C2R6Y0K8C2N7G1Z6I3J2H5Z7Q9G4R2",
+        "billName": "새마을금고법 일부개정법률안(대안)(행정안전위원장)",
+        "lawName": "새마을금고법",
+        "promulgatedAt": "2026-10-13",
+        "promulgationNo": "22057",
+        "rollCallId": 6858
+      },
+      {
+        "billId": "PRC_P2V6Z0B8J2U7M1D6K3J9F2V0Z4N3X0",
+        "billName": "소방공무원법 일부개정법률안(대안)(행정안전위원장)",
+        "lawName": "소방공무원법",
+        "promulgatedAt": "2026-10-13",
+        "promulgationNo": "22069",
+        "rollCallId": 6857
+      },
+      {
+        "billId": "PRC_S2J6E0R8S2S7L1F6L3E8W3I2I5M5B5",
+        "billName": "도로교통법 일부개정법률안(대안)(행정안전위원장)",
+        "lawName": "도로교통법",
+        "promulgatedAt": "2026-10-13",
+        "promulgationNo": "22067",
+        "rollCallId": 6859
+      },
+      {
+        "billId": "PRC_C2K6Z0G8K2M7U1Q6W4Y1O2F1N1Y9S3",
+        "billName": "소방기본법 일부개정법률안(대안)(행정안전위원장)",
+        "lawName": "소방기본법",
+        "promulgatedAt": "2026-10-13",
+        "promulgationNo": "22070",
+        "rollCallId": 6856
+      },
+      {
+        "billId": "PRC_C2J6W0R8C2U7C1T6U3O4U3O1C8Y3H5",
+        "billName": "지방자치법 일부개정법률안(대안)(행정안전위원장)",
+        "lawName": "지방자치법",
+        "promulgatedAt": "2026-10-13",
+        "promulgationNo": "22063",
+        "rollCallId": 6853
+      },
+      {
+        "billId": "PRC_W2Y6Z0W8G2L7B1U6W3D1T5U0C6L3P7",
+        "billName": "공공기록물 관리에 관한 법률 일부개정법률안(대안)(행정안전위원장)",
+        "lawName": "공공기록물 관리에 관한 법률",
+        "promulgatedAt": "2026-10-13",
+        "promulgationNo": "22056",
+        "rollCallId": 6861
+      },
+      {
+        "billId": "ARC_P2Q5C1V1D2V7W1K0C3K3N5I7T2R0J1",
+        "billName": "재해경감을 위한 기업의 자율활동 지원에 관한 법률 일부개정법률안(정부)",
+        "lawName": "재해경감을 위한 기업의 자율활동 지원에 관한 법률",
+        "promulgatedAt": "2026-10-13",
+        "promulgationNo": "22061",
+        "rollCallId": 6901
+      },
+      {
+        "billId": "PRC_M2F6X0U8X2M7G1Y6R4B0P3M4M2H4O2",
+        "billName": "의용소방대 설치 및 운영에 관한 법률 일부개정법률안(대안)(행정안전위원장)",
+        "lawName": "의용소방대 설치 및 운영에 관한 법률",
+        "promulgatedAt": "2026-10-13",
+        "promulgationNo": "22071",
+        "rollCallId": 6855
+      },
+      {
+        "billId": "PRC_M2E6W0P9R0H2E1B9C2C6M0Y1T8U0T2",
+        "billName": "공직자의 이해충돌 방지법 일부개정법률안(대안)(정무위원장)",
+        "lawName": "공직자의 이해충돌 방지법",
+        "promulgatedAt": "2026-10-13",
+        "promulgationNo": "22065",
+        "rollCallId": 6864
+      },
+      {
+        "billId": "PRC_L2Y6C0Q8S2M7D1F6E3D5Z1J4E6B9K5",
+        "billName": "접경지역 지원 특별법 일부개정법률안(대안)(행정안전위원장)",
+        "lawName": "접경지역 지원 특별법",
+        "promulgatedAt": "2026-10-13",
+        "promulgationNo": "22062",
+        "rollCallId": 6854
+      },
+      {
+        "billId": "PRC_D2S6Y0Z8L2S7X1G6M3C0F5E5X4F3U0",
+        "billName": "공유재산 및 물품 관리법 일부개정법률안(대안)(행정안전위원장)",
+        "lawName": "공유재산 및 물품 관리법",
+        "promulgatedAt": "2026-10-13",
+        "promulgationNo": "22072",
+        "rollCallId": 6860
+      },
+      {
+        "billId": "PRC_E2M5N1L1M1K1I1J4Q3R6Q1Q6O8P6N8",
+        "billName": "소방공무원 보건안전 및 복지 기본법 일부개정법률안(윤건영의원 등 12인)",
+        "lawName": "소방공무원 보건안전 및 복지 기본법",
+        "promulgatedAt": "2026-10-13",
+        "promulgationNo": "22068",
+        "rollCallId": 6903
+      },
+      {
+        "billId": "PRC_S2B6B0Z2A1Y0X2X0M3N9L1L6K6L3J0",
+        "billName": "어린이놀이시설 안전관리법 일부개정법률안(윤건영의원 등 13인)",
+        "lawName": "어린이놀이시설 안전관리법",
+        "promulgatedAt": "2026-10-13",
+        "promulgationNo": "22059",
+        "rollCallId": 6898
+      },
+      {
+        "billId": "PRC_M2M6L0L2J1K0S2T0R3R8Q2Q7P9K0L2",
+        "billName": "승강기 안전관리법 일부개정법률안(윤건영의원 등 13인)",
+        "lawName": "승강기 안전관리법",
+        "promulgatedAt": "2026-10-13",
+        "promulgationNo": "22058",
+        "rollCallId": 6900
+      },
+      {
+        "billId": "PRC_V2U6U0S2T1S0S2A0B4Z0X0Y1W5X8T6",
+        "billName": "유선 및 도선 사업법 일부개정법률안(윤건영의원 등 13인)",
+        "lawName": "유선 및 도선 사업법",
+        "promulgatedAt": "2026-10-13",
+        "promulgationNo": "22060",
+        "rollCallId": 6899
+      },
+      {
+        "billId": "PRC_D2C5B0J9H1I1H1F1N4M4L0L3O6N7U5",
+        "billName": "부정청탁 및 금품등 수수의 금지에 관한 법률 일부개정법률안(김현정의원 등 18인)",
+        "lawName": "부정청탁 및 금품등 수수의 금지에 관한 법률",
+        "promulgatedAt": "2026-10-13",
+        "promulgationNo": "22066",
+        "rollCallId": 6904
+      }
+    ]
+  },
+  "meta": null,
+  "body": null
+}
