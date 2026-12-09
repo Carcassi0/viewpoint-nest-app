@@ -1,0 +1,22 @@
+{
+  "age": 20,
+  "variant": "lop05",
+  "dims": 1,
+  "lop": 0.05,
+  "minvotes": 20,
+  "trials": 10,
+  "weights": 0.472722,
+  "polarity": {
+    "dim1": "NTT8182Q",
+    "dim2": "GDN7894V",
+    "rule": "1차원: 마지막 소속 기준 최다 의석 정당(더불어민주당) 중앙값 쪽이 +, 그 정당의 최다 유효표 의원. 2차원: |좌표| 최대 의원"
+  },
+  "legislators": 312,
+  "rollcalls_total": 3491,
+  "rollcalls_used": 157,
+  "correctclass": 93.381393,
+  "apre": 0.483248,
+  "gmp": 0.831102,
+  "eigenvalues": [76.345, 35.139, 14.871, 13.802, 8.602, 7.533, 6.922, 6.432, 5.826, 5.049],
+  "generated_at": "2026-12-05T14:01:05+0900"
+}

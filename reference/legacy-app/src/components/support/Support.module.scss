@@ -1,0 +1,250 @@
+@use "@/styles/breakpoints" as bp;
+
+// ---------- 떠 있는 후원 단추 ----------
+
+.fab {
+  position: fixed;
+  right: max(var(--seed-dimension-x4), env(safe-area-inset-right));
+  bottom: calc(var(--seed-dimension-x4) + env(safe-area-inset-bottom));
+  z-index: 50;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 999px;
+  background: var(--seed-color-bg-brand-solid);
+  color: var(--seed-color-palette-static-white, #fff);
+  text-decoration: none;
+  box-shadow:
+    0 2px 6px rgb(0 0 0 / 12%),
+    0 8px 24px rgb(0 0 0 / 14%);
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow:
+      0 4px 10px rgb(0 0 0 / 14%),
+      0 12px 32px rgb(0 0 0 / 16%);
+  }
+
+  &:focus-visible {
+    outline: 3px solid var(--vp-brand-300);
+    outline-offset: 2px;
+  }
+
+  @include bp.up(md) {
+    right: var(--seed-dimension-x6);
+    bottom: var(--seed-dimension-x6);
+    width: 52px;
+    height: 52px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+
+    &:hover {
+      transform: none;
+    }
+  }
+
+  @media print {
+    display: none;
+  }
+}
+
+// ---------- 후원 페이지 ----------
+
+.layout {
+  display: grid;
+  gap: var(--seed-dimension-x8);
+  margin-top: var(--seed-dimension-x8);
+
+  @include bp.up(lg) {
+    grid-template-columns: minmax(0, 1fr) 400px;
+    gap: var(--seed-dimension-x12);
+    align-items: start;
+  }
+}
+
+.story {
+  min-width: 0;
+}
+
+.lead {
+  margin: 0;
+  font-size: var(--seed-font-size-t6);
+  line-height: 1.6;
+  font-weight: var(--seed-font-weight-medium);
+  color: var(--seed-color-fg-neutral);
+  word-break: keep-all;
+
+  @include bp.up(md) {
+    font-size: var(--seed-font-size-t7);
+  }
+}
+
+.block {
+  margin-top: var(--seed-dimension-x10);
+
+  .story > &:first-child {
+    margin-top: 0;
+  }
+
+  h2 {
+    margin: 0 0 var(--seed-dimension-x4);
+    font-size: var(--seed-font-size-t6);
+    font-weight: var(--seed-font-weight-bold);
+  }
+}
+
+.uses {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: var(--seed-dimension-x5);
+
+  li {
+    display: flex;
+    gap: var(--seed-dimension-x3);
+  }
+
+  strong {
+    font-size: var(--seed-font-size-t5);
+  }
+
+  p {
+    margin: var(--seed-dimension-x1) 0 0;
+    color: var(--seed-color-fg-neutral-muted);
+    line-height: 1.6;
+    word-break: keep-all;
+  }
+}
+
+.num {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  background: var(--seed-color-bg-brand-weak);
+  color: var(--seed-color-fg-brand);
+  font-size: var(--seed-font-size-t3);
+  font-weight: var(--seed-font-weight-bold);
+}
+
+.principles {
+  margin: 0;
+  padding-left: var(--seed-dimension-x5);
+  display: grid;
+  gap: var(--seed-dimension-x2);
+  line-height: 1.6;
+  word-break: keep-all;
+
+  a {
+    color: var(--seed-color-fg-brand);
+  }
+}
+
+// 계좌 카드: 넓은 화면에서는 오른쪽에 붙어 따라온다
+.card {
+  padding: var(--seed-dimension-x6);
+  border: 1px solid var(--seed-color-stroke-neutral-muted);
+  border-radius: var(--seed-radius-r4);
+  background: var(--seed-color-bg-layer-default);
+  box-shadow: 0 8px 32px rgb(0 0 0 / 6%);
+
+  h2 {
+    margin: 0 0 var(--seed-dimension-x5);
+    font-size: var(--seed-font-size-t6);
+    font-weight: var(--seed-font-weight-bold);
+  }
+
+  // 좁은 화면에서는 소개 글 바로 아래에 먼저 보인다
+  order: -1;
+
+  @include bp.up(lg) {
+    order: 0;
+    position: sticky;
+    top: var(--seed-dimension-x6);
+  }
+}
+
+.account {
+  margin: 0 0 var(--seed-dimension-x5);
+  display: grid;
+  gap: var(--seed-dimension-x3);
+
+  div {
+    display: grid;
+    gap: 2px;
+  }
+
+  dt {
+    font-size: var(--seed-font-size-t3);
+    color: var(--seed-color-fg-neutral-muted);
+  }
+
+  dd {
+    margin: 0;
+    font-size: var(--seed-font-size-t5);
+    font-weight: var(--seed-font-weight-medium);
+  }
+}
+
+.account .accountNumber {
+  font-size: var(--seed-font-size-t8);
+  font-weight: var(--seed-font-weight-bold);
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
+  user-select: all;
+}
+
+.copy {
+  display: grid;
+  gap: var(--seed-dimension-x2);
+}
+
+.copyButton {
+  width: 100%;
+  gap: var(--seed-dimension-x1_5);
+}
+
+.copyStatus {
+  min-height: 1.5em;
+  margin: 0;
+  font-size: var(--seed-font-size-t3);
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+.cardNote {
+  margin: var(--seed-dimension-x2) 0 0;
+  padding-top: var(--seed-dimension-x4);
+  border-top: 1px solid var(--seed-color-stroke-neutral-weak);
+  font-size: var(--seed-font-size-t3);
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+.faq {
+  max-width: 760px;
+
+  details {
+    border-bottom: 1px solid var(--seed-color-stroke-neutral-weak);
+  }
+
+  summary {
+    padding: var(--seed-dimension-x4) 0;
+    font-weight: var(--seed-font-weight-medium);
+    cursor: pointer;
+  }
+
+  details p {
+    margin: 0 0 var(--seed-dimension-x4);
+    color: var(--seed-color-fg-neutral-muted);
+    line-height: 1.6;
+  }
+}

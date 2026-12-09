@@ -1,0 +1,205 @@
+@use "@/styles/breakpoints" as bp;
+
+// 기획 목록: 글 화면과 같은 너비(1080px)와 큰 글씨
+
+.page {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: var(--seed-dimension-x10) var(--seed-dimension-x5) var(--seed-dimension-x16);
+
+  @include bp.up(md) {
+    padding: var(--seed-dimension-x16) var(--seed-dimension-x8) var(--seed-dimension-x20);
+  }
+}
+
+.title {
+  margin: 0 0 var(--seed-dimension-x8);
+  font-size: var(--seed-font-size-t12);
+  font-weight: var(--seed-font-weight-bold);
+  letter-spacing: -0.02em;
+
+  @include bp.up(md) {
+    font-size: var(--seed-font-size-t14);
+  }
+}
+
+.empty {
+  font-size: var(--seed-font-size-t6);
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+// 들어올 때 아래에서 떠오른다
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+}
+
+.lead,
+.card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+
+  h2 {
+    margin: 0 0 var(--seed-dimension-x4);
+    font-weight: var(--seed-font-weight-bold);
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+    word-break: keep-all;
+    transition: color 0.2s;
+  }
+
+  &:hover h2 {
+    color: var(--seed-color-fg-brand);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+.lead {
+  display: grid;
+  gap: var(--seed-dimension-x8);
+  padding: var(--seed-dimension-x8) var(--seed-dimension-x6);
+  border-radius: var(--seed-radius-r5);
+  background: var(--seed-color-bg-neutral-weak);
+
+  @include bp.up(md) {
+    grid-template-columns: 3fr 2fr;
+    align-items: end;
+    gap: var(--seed-dimension-x12);
+    padding: var(--seed-dimension-x12) var(--seed-dimension-x10);
+  }
+
+  h2 {
+    font-size: var(--seed-font-size-t12);
+
+    @include bp.up(md) {
+      font-size: var(--seed-font-size-t13);
+    }
+  }
+}
+
+.summary {
+  margin: 0 0 var(--seed-dimension-x6);
+  font-size: var(--seed-font-size-t6);
+  line-height: 1.75;
+  color: var(--seed-color-fg-neutral-muted);
+  word-break: keep-all;
+
+  @include bp.up(md) {
+    font-size: var(--seed-font-size-t7);
+  }
+}
+
+.chapters {
+  display: grid;
+  gap: var(--seed-dimension-x3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--seed-font-size-t5);
+  font-weight: var(--seed-font-weight-medium);
+
+  li {
+    display: flex;
+    gap: var(--seed-dimension-x3);
+    padding-top: var(--seed-dimension-x3);
+    border-top: 1px solid var(--seed-color-stroke-neutral-muted);
+    word-break: keep-all;
+  }
+}
+
+.num {
+  flex: none;
+  width: 2em;
+  color: var(--seed-color-fg-brand);
+  font-weight: var(--seed-font-weight-bold);
+  font-variant-numeric: tabular-nums;
+}
+
+.grid {
+  display: grid;
+  gap: var(--seed-dimension-x4);
+  margin: var(--seed-dimension-x6) 0 0;
+  padding: 0;
+  list-style: none;
+
+  @include bp.up(md) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  li:nth-child(1) .card {
+    animation-delay: 0.12s;
+  }
+
+  li:nth-child(2) .card {
+    animation-delay: 0.2s;
+  }
+
+  li:nth-child(n + 3) .card {
+    animation-delay: 0.28s;
+  }
+}
+
+.card {
+  height: 100%;
+  padding: var(--seed-dimension-x8) var(--seed-dimension-x6);
+  border: 1px solid var(--seed-color-stroke-neutral-muted);
+  border-radius: var(--seed-radius-r5);
+
+  h2 {
+    font-size: var(--seed-font-size-t10);
+  }
+}
+
+.chapterLine {
+  margin: 0 0 var(--seed-dimension-x5);
+  font-size: var(--seed-font-size-t4);
+  line-height: 1.6;
+  color: var(--seed-color-fg-neutral);
+  word-break: keep-all;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--seed-dimension-x2) var(--seed-dimension-x4);
+  font-size: var(--seed-font-size-t3);
+  color: var(--seed-color-fg-neutral-subtle);
+}
+
+.tags {
+  display: flex;
+  gap: var(--seed-dimension-x1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    padding: 2px var(--seed-dimension-x2);
+    border-radius: var(--seed-radius-full);
+    background: var(--seed-color-bg-layer-default);
+    color: var(--seed-color-fg-neutral-muted);
+  }
+}
+
+.badge {
+  display: inline-block;
+  padding: 0 var(--seed-dimension-x2);
+  border-radius: var(--seed-radius-r1);
+  background: var(--seed-color-bg-warning-weak);
+  color: var(--seed-color-fg-warning-contrast);
+  font-size: var(--seed-font-size-t3);
+  font-weight: var(--seed-font-weight-medium);
+  vertical-align: middle;
+}
+
+.card .tags li {
+  background: var(--seed-color-bg-neutral-weak);
+}

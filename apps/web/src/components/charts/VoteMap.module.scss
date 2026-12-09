@@ -1,0 +1,265 @@
+.figure {
+  margin: 0;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--seed-dimension-x2);
+  margin-bottom: var(--seed-dimension-x2);
+}
+
+.search {
+  flex: 1 1 200px;
+  max-width: 280px;
+  height: 40px;
+  padding: 0 var(--seed-dimension-x3);
+  border: 1px solid var(--seed-color-stroke-neutral-muted);
+  border-radius: var(--seed-radius-r2);
+  background: var(--seed-color-bg-layer-default);
+  color: var(--seed-color-fg-neutral);
+  font: inherit;
+  font-size: var(--seed-font-size-t4);
+}
+
+.count {
+  font-size: var(--seed-font-size-t3);
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+.zoom {
+  display: flex;
+  gap: var(--seed-dimension-x1);
+  margin-left: auto;
+
+  button {
+    min-width: 40px;
+    height: 40px;
+    padding: 0 var(--seed-dimension-x2);
+    border: 1px solid var(--seed-color-stroke-neutral-muted);
+    border-radius: var(--seed-radius-r2);
+    background: var(--seed-color-bg-layer-default);
+    color: var(--seed-color-fg-neutral);
+    font: inherit;
+    font-size: var(--seed-font-size-t4);
+    cursor: pointer;
+
+    &:disabled {
+      color: var(--seed-color-fg-disabled);
+      cursor: default;
+    }
+  }
+}
+
+.plot {
+  position: relative;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.svg {
+  display: block;
+  width: 100%;
+  touch-action: pan-y;
+  cursor: pointer;
+
+  &[data-zoomed] {
+    touch-action: pan-y;
+    cursor: grab;
+  }
+}
+
+
+
+
+
+
+// 점: 2px 바탕색 고리로 겹친 점을 떼어 놓는다. 정당 고리가 있는 표결 모드는 그 색을 고리로 쓴다
+.dot {
+  stroke: var(--seed-color-bg-layer-default);
+  stroke-width: 1.5;
+  transition: opacity 0.15s;
+
+  &[data-ring] {
+    stroke-width: 2;
+  }
+
+  &[data-tone="muted"] {
+    opacity: 0.25;
+  }
+
+  &[data-flagged] {
+    stroke: var(--seed-color-fg-neutral);
+    stroke-width: 2;
+  }
+
+  &[data-hover] {
+    stroke: var(--seed-color-fg-neutral);
+    stroke-width: 2.5;
+  }
+}
+
+
+
+.markerLabel,
+.nameLabel {
+  font-size: 12px;
+  font-weight: var(--seed-font-weight-bold);
+  fill: var(--seed-color-fg-neutral);
+  paint-order: stroke;
+  stroke: var(--seed-color-bg-layer-default);
+  stroke-width: 3;
+  pointer-events: none;
+}
+
+.tooltip {
+  position: absolute;
+  z-index: 2;
+  display: grid;
+  gap: 2px;
+  min-width: 120px;
+  padding: var(--seed-dimension-x2) var(--seed-dimension-x3);
+  border-radius: var(--seed-radius-r2);
+  background: var(--seed-color-bg-neutral-inverted);
+  color: var(--seed-color-fg-neutral-inverted);
+  font-size: var(--seed-font-size-t3);
+  box-shadow: 0 4px 16px var(--seed-color-palette-static-black-alpha-200);
+  transform: translate(12px, -50%);
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.coord {
+  font-variant-numeric: tabular-nums;
+  opacity: 0.8;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--seed-dimension-x2) var(--seed-dimension-x4);
+  margin: var(--seed-dimension-x3) 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--seed-font-size-t3);
+  color: var(--seed-color-fg-neutral-muted);
+
+  li {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--seed-dimension-x1_5);
+  }
+
+  i {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+  }
+
+  b {
+    color: var(--seed-color-fg-neutral);
+  }
+}
+
+.note {
+  margin-top: var(--seed-dimension-x3);
+  font-size: var(--seed-font-size-t3);
+  color: var(--seed-color-fg-neutral-muted);
+  line-height: 1.6;
+  text-align: center;
+}
+
+.table {
+  margin-top: var(--seed-dimension-x3);
+  font-size: var(--seed-font-size-t3);
+
+  summary {
+    cursor: pointer;
+    color: var(--seed-color-fg-neutral-muted);
+  }
+
+  table {
+    width: 100%;
+    margin-top: var(--seed-dimension-x2);
+    border-collapse: collapse;
+  }
+
+  th,
+  td {
+    padding: var(--seed-dimension-x1) var(--seed-dimension-x2);
+    border-bottom: 1px solid var(--seed-color-stroke-neutral-muted);
+    text-align: left;
+  }
+}
+
+.axis {
+  stroke: var(--seed-color-stroke-neutral-muted);
+  stroke-width: 1;
+}
+
+.grid {
+  stroke: var(--seed-color-stroke-neutral-muted);
+  stroke-width: 1;
+  opacity: 0.5;
+}
+
+.zero {
+  stroke: var(--seed-color-stroke-neutral-muted);
+  stroke-width: 1;
+}
+
+.axisLabel {
+  fill: var(--seed-color-fg-neutral-subtle);
+  font-variant-numeric: tabular-nums;
+}
+
+.cut {
+  stroke: var(--seed-color-fg-neutral);
+  stroke-width: 1.5;
+}
+
+.cutLabel {
+  fill: var(--seed-color-fg-neutral-muted);
+  paint-order: stroke;
+  stroke: var(--seed-color-bg-layer-default);
+  stroke-width: 3;
+}
+
+.marker line {
+  stroke-width: 2;
+  stroke-dasharray: none;
+  opacity: 0.9;
+}
+
+/* 정당 중앙값 로고 뒤 바탕 (점과 겹쳐도 로고가 보이게) */
+.markerLogoBg {
+  fill: var(--seed-color-bg-layer-default);
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+// 2차원: 지도 범위(단위원)
+.frame {
+  fill: none;
+  stroke: var(--seed-color-stroke-neutral-muted);
+  stroke-width: 1;
+}
+
+.axisTitle {
+  fill: var(--seed-color-fg-neutral-muted);
+  font-size: 11px;
+}
+
+// 2차원 정당 중앙값: 정당 색 십자
+.marker path {
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  fill: none;
+  paint-order: stroke;
+}
+
+.plot[data-dims="2"] {
+  max-width: 620px;
+}

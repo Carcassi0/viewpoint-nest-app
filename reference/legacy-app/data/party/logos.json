@@ -1,0 +1,285 @@
+{
+  "_comment": "npm run ingest:logos가 만든다. 출처: 위키미디어 공용",
+  "logos": {
+    "더불어민주당": {
+      "logo": "/party-logos/democratic.svg",
+      "file": "2024 Logo of the Democratic Party of Korea.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Logo_of_the_Democratic_Party_of_Korea.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "Democratic Party of Korea"
+    },
+    "미래통합당": {
+      "logo": "/party-logos/united-future.svg",
+      "file": "Logo of the United Future Party.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_United_Future_Party.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "United Future Party, Sangjinhwa"
+    },
+    "국민의힘": {
+      "logo": "/party-logos/people-power.svg",
+      "file": "Logo of People Power Party of Korea.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_of_People_Power_Party_of_Korea.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "국민의힘 People Power Party"
+    },
+    "새누리당": {
+      "logo": "/party-logos/saenuri.svg",
+      "file": "Logo of the Saenuri Party.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Saenuri_Party.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "Saenuri Party."
+    },
+    "자유한국당": {
+      "logo": "/party-logos/liberty-korea.svg",
+      "file": "Logo of the Liberty Korea Party.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Liberty_Korea_Party.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "Liberty Korea Party, Oppashi"
+    },
+    "국민의당2016": {
+      "logo": "/party-logos/peoples-2016.svg",
+      "file": "Logo of People Party (South Korea).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_of_People_Party_(South_Korea).svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "국민의당"
+    },
+    "국민의당2020": {
+      "logo": "/party-logos/peoples-2020.svg",
+      "file": "Logo of People Party of Korea (2020).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_of_People_Party_of_Korea_(2020).svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "국민의당"
+    },
+    "바른정당": {
+      "logo": "/party-logos/bareun.svg",
+      "file": "Bareun Party logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bareun_Party_logo.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "호로조, Reepy1"
+    },
+    "바른미래당": {
+      "logo": "/party-logos/bareunmirae.svg",
+      "file": "Righteous Future Party Logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Righteous_Future_Party_Logo.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "Righteous Future Party"
+    },
+    "민생당": {
+      "logo": "/party-logos/minsaeng.svg",
+      "file": "Logo of the Minsaeng Party.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Minsaeng_Party.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "Minsaeng Party, Sangjinhwa"
+    },
+    "미래한국당": {
+      "logo": "/party-logos/future-korea.svg",
+      "file": "Logo of the Future Korea Party.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Future_Korea_Party.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "미래한국당"
+    },
+    "민주평화당": {
+      "logo": "/party-logos/democracy-peace.png",
+      "file": "KPDP.png",
+      "source": "https://commons.wikimedia.org/wiki/File:KPDP.png",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "민주평화당 중앙당"
+    },
+    "정의당": {
+      "logo": "/party-logos/justice.svg",
+      "file": "Jeongeuidang logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jeongeuidang_logo.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "From the official website of Justice Party (South Korea)."
+    },
+    "녹색정의당": {
+      "logo": "/party-logos/green-justice.svg",
+      "file": "Green Justice Party logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Green_Justice_Party_logo.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "From the official website of Green Justice Party"
+    },
+    "조국혁신당": {
+      "logo": "/party-logos/rebuilding-korea.svg",
+      "file": "조국혁신당 로고.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:%EC%A1%B0%EA%B5%AD%ED%98%81%EC%8B%A0%EB%8B%B9_%EB%A1%9C%EA%B3%A0.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "조국혁신당"
+    },
+    "더불어민주연합": {
+      "logo": "/party-logos/democratic-alliance.svg",
+      "file": "더불어민주연합 로고.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:%EB%8D%94%EB%B6%88%EC%96%B4%EB%AF%BC%EC%A3%BC%EC%97%B0%ED%95%A9_%EB%A1%9C%EA%B3%A0.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "더불어민주연합"
+    },
+    "국민의미래": {
+      "logo": "/party-logos/people-future.svg",
+      "file": "Logo of People Future Party.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_of_People_Future_Party.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "국민의미래 People Future Party"
+    },
+    "더불어시민당": {
+      "logo": "/party-logos/platform.svg",
+      "file": "Logo of the Platform Party.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Platform_Party.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "더불어시민당"
+    },
+    "개혁신당": {
+      "logo": "/party-logos/reform.svg",
+      "file": "Logo of the New Reform Party (South Korea).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_New_Reform_Party_(South_Korea).svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "개혁신당"
+    },
+    "새로운보수당": {
+      "logo": "/party-logos/new-conservative.svg",
+      "file": "Logo of New conservative party.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_of_New_conservative_party.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "새로운보수당"
+    },
+    "대안신당": {
+      "logo": "/party-logos/new-alternatives.png",
+      "file": "Logo of New Alternatives (South Korea).png",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_of_New_Alternatives_(South_Korea).png",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "대안신당"
+    },
+    "새로운미래": {
+      "logo": "/party-logos/new-future.svg",
+      "file": "Logo of the New Future Party (South Korea).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_New_Future_Party_(South_Korea).svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "새로운미래"
+    },
+    "열린민주당": {
+      "logo": "/party-logos/open-democratic.svg",
+      "file": "Logo of Open Democratic Party Korea.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_of_Open_Democratic_Party_Korea.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "열린민주당"
+    },
+    "진보당2017": {
+      "logo": "/party-logos/progressive.svg",
+      "file": "진보당 (2017년) 로고.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:%EC%A7%84%EB%B3%B4%EB%8B%B9_(2017%EB%85%84)_%EB%A1%9C%EA%B3%A0.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "진보당"
+    },
+    "민중당2017": {
+      "logo": "/party-logos/minjung.svg",
+      "file": "민중당 (2017년) 로고.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:%EB%AF%BC%EC%A4%91%EB%8B%B9_(2017%EB%85%84)_%EB%A1%9C%EA%B3%A0.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "민중당"
+    },
+    "대한애국당": {
+      "logo": "/party-logos/korean-patriots.svg",
+      "file": "Logo of the Korean Patriots Party.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Korean_Patriots_Party.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "Korean Patriots Party, converted/traced by User:Reepy1"
+    },
+    "우리공화당2017": {
+      "logo": "/party-logos/our-republican-2017.png",
+      "file": "Logo of Our Republican Party.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_of_Our_Republican_Party.png",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "우리공화당"
+    },
+    "우리공화당2020": {
+      "logo": "/party-logos/our-republican-2020.svg",
+      "file": "Our Republican Party.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Our_Republican_Party.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "우리공화당"
+    },
+    "사회민주당2024": {
+      "logo": "/party-logos/social-democratic.svg",
+      "file": "Logo of the Social Democratic Party (South Korea, 2024).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Social_Democratic_Party_(South_Korea,_2024).svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "사회민주당"
+    },
+    "새진보연합": {
+      "logo": "/party-logos/new-progressive-alliance.svg",
+      "file": "새진보연합 로고.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:%EC%83%88%EC%A7%84%EB%B3%B4%EC%97%B0%ED%95%A9_%EB%A1%9C%EA%B3%A0.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "새진보연합"
+    },
+    "기본소득당": {
+      "logo": "/party-logos/basic-income.svg",
+      "file": "Logo of the Basic Income Party (2020).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Basic_Income_Party_(2020).svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "기본소득당"
+    },
+    "기독자유통일당": {
+      "logo": "/party-logos/christian-liberal-unification.svg",
+      "file": "기독자유통일당.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:%EA%B8%B0%EB%8F%85%EC%9E%90%EC%9C%A0%ED%86%B5%EC%9D%BC%EB%8B%B9.svg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Party's logo."
+    },
+    "친박신당": {
+      "logo": "/party-logos/pro-park.svg",
+      "file": "친박신당.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:%EC%B9%9C%EB%B0%95%EC%8B%A0%EB%8B%B9.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "친박신당"
+    },
+    "자유통일당2022": {
+      "logo": "/party-logos/liberty-unification.svg",
+      "file": "자유통일당 로고.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:%EC%9E%90%EC%9C%A0%ED%86%B5%EC%9D%BC%EB%8B%B9_%EB%A1%9C%EA%B3%A0.svg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "artist": "자유통일당"
+    },
+    "미래를향한전진4.0": {
+      "logo": "/party-logos/forward-future.png",
+      "file": "미래를향한전진당로고300.png",
+      "source": "https://commons.wikimedia.org/wiki/File:%EB%AF%B8%EB%9E%98%EB%A5%BC%ED%96%A5%ED%95%9C%EC%A0%84%EC%A7%84%EB%8B%B9%EB%A1%9C%EA%B3%A0300.png",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "미래를 향한 전진 4.0"
+    }
+  }
+}

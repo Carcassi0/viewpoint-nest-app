@@ -1,0 +1,2 @@
+ALTER TABLE "party_memberships" ADD COLUMN "age" smallint NOT NULL;--> statement-breakpoint
+ALTER TABLE "party_memberships" ADD CONSTRAINT "party_memberships_age_assemblies_age_fk" FOREIGN KEY ("age") REFERENCES "public"."assemblies"("age") ON DELETE no action ON UPDATE no action;

@@ -1,0 +1,73 @@
+.name {
+  font-weight: var(--seed-font-weight-bold);
+}
+
+.chair {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--seed-dimension-x1_5);
+}
+
+.sub {
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+.count {
+  font-size: var(--seed-font-size-t3);
+  color: var(--seed-color-fg-neutral-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.empty {
+  margin: 0;
+  font-size: var(--seed-font-size-t3);
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+// 준비 중인 자리: 실제 지도와 비슷한 높이를 미리 잡아 둔다
+.placeholder {
+  display: grid;
+  place-items: center;
+  min-height: 240px;
+  padding: var(--seed-dimension-x6);
+  border: 1px dashed var(--seed-color-stroke-neutral-muted);
+  border-radius: var(--seed-radius-r3);
+  background: var(--seed-color-bg-neutral-weak);
+
+  p {
+    margin: 0;
+    font-size: var(--seed-font-size-t4);
+    color: var(--seed-color-fg-neutral-muted);
+    text-align: center;
+    word-break: keep-all;
+  }
+}
+
+.bills {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: grid;
+    gap: 2px;
+    padding: var(--seed-dimension-x3) 0;
+    border-bottom: 1px solid var(--seed-color-stroke-neutral-weak);
+  }
+
+  a {
+    font-weight: var(--seed-font-weight-medium);
+    line-height: 1.5;
+    word-break: keep-all;
+  }
+}
+
+.meta {
+  font-size: var(--seed-font-size-t3);
+  color: var(--seed-color-fg-neutral-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.result {
+  color: var(--seed-color-fg-neutral);
+}

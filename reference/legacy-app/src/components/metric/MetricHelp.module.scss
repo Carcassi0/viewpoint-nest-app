@@ -1,0 +1,28 @@
+.help {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--seed-dimension-x2) var(--seed-dimension-x4);
+  margin-top: var(--seed-dimension-x8);
+  font-size: var(--seed-font-size-t3);
+  color: var(--seed-color-fg-neutral-muted);
+
+  ul {
+    display: contents;
+    list-style: none;
+  }
+
+  li {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  a {
+    color: var(--seed-color-fg-brand);
+  }
+}
+
+.label {
+  font-weight: var(--seed-font-weight-bold);
+  color: var(--seed-color-fg-neutral);
+}

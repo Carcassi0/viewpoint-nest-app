@@ -1,0 +1,41 @@
+.list {
+  margin: 0;
+  padding-left: var(--seed-dimension-x5);
+  line-height: 1.8;
+}
+
+.note {
+  margin: 0 0 var(--seed-dimension-x3);
+  font-size: var(--seed-font-size-t3);
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--seed-font-size-t3);
+
+  th,
+  td {
+    padding: var(--seed-dimension-x2);
+    border-bottom: 1px solid var(--seed-color-stroke-neutral-muted);
+    text-align: left;
+    vertical-align: middle;
+  }
+
+  th {
+    color: var(--seed-color-fg-neutral-muted);
+    font-weight: var(--seed-font-weight-medium);
+  }
+
+  td img {
+    vertical-align: middle;
+    max-width: 96px;
+    object-fit: contain;
+  }
+
+  a {
+    color: var(--seed-color-fg-brand);
+    word-break: break-all;
+  }
+}

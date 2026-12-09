@@ -1,0 +1,31 @@
+.button {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 1.1em;
+  height: 1.1em;
+  margin-left: 0.3em;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--seed-color-fg-neutral-subtle);
+  font-size: 0.8em;
+  vertical-align: middle;
+  cursor: help;
+
+  svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  &:hover {
+    color: var(--seed-color-fg-neutral);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--seed-color-stroke-focus-ring);
+    outline-offset: 2px;
+  }
+}

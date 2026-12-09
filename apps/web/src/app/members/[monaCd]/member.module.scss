@@ -1,0 +1,225 @@
+@use "@/styles/breakpoints" as bp;
+
+// 넓은 화면: 프로필 왼쪽, 지표 4칸(2×2) 오른쪽
+.top {
+  display: grid;
+  gap: var(--seed-dimension-x6);
+  margin-bottom: var(--seed-dimension-x8);
+
+  @include bp.up(lg) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+  }
+}
+
+.stats {
+  min-width: 0;
+}
+
+// 지표: 상자 없이 숫자와 설명만
+.figures {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--seed-dimension-x6);
+  margin: 0;
+
+  dt {
+    display: flex;
+    gap: var(--seed-dimension-x1);
+    align-items: center;
+    font-size: var(--seed-font-size-t3);
+    color: var(--seed-color-fg-neutral-muted);
+  }
+
+  dd {
+    margin: 0;
+  }
+}
+
+.figure {
+  margin-top: var(--seed-dimension-x1);
+  font-size: var(--seed-font-size-t10);
+  font-weight: var(--seed-font-weight-bold);
+  line-height: 1.2;
+}
+
+.note {
+  margin-top: var(--seed-dimension-x1);
+  font-size: var(--seed-font-size-t2);
+  color: var(--seed-color-fg-neutral-subtle);
+}
+
+.split {
+  margin-top: var(--seed-dimension-x6);
+}
+
+.splitBar {
+  display: flex;
+  gap: 2px;
+  height: 8px;
+  overflow: hidden;
+  border-radius: var(--seed-radius-full);
+  background: var(--seed-color-palette-gray-200);
+
+  span {
+    flex-basis: 0;
+    min-width: 2px;
+  }
+}
+
+.splitLegend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--seed-dimension-x2) var(--seed-dimension-x4);
+  margin: var(--seed-dimension-x3) 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--seed-font-size-t3);
+  color: var(--seed-color-fg-neutral-muted);
+
+  li {
+    display: inline-flex;
+    gap: var(--seed-dimension-x1_5);
+    align-items: center;
+  }
+
+  i {
+    width: 8px;
+    height: 8px;
+    border-radius: var(--seed-radius-full);
+  }
+
+  strong {
+    color: var(--seed-color-fg-neutral);
+    font-weight: var(--seed-font-weight-bold);
+  }
+}
+
+.seg_yea {
+  background: var(--vp-vote-yea);
+}
+.seg_nay {
+  background: var(--vp-vote-nay);
+}
+.seg_abstain {
+  background: var(--vp-vote-abstain);
+}
+.seg_absent {
+  background: var(--vp-vote-absent);
+}
+
+.age {
+  margin-top: var(--seed-dimension-x4);
+
+  > div {
+    margin-bottom: 0;
+  }
+}
+
+.profile {
+  display: flex;
+  gap: var(--seed-dimension-x4);
+  align-items: center;
+
+  @include bp.up(md) {
+    gap: var(--seed-dimension-x6);
+  }
+}
+
+.photo {
+  position: relative;
+  flex: none;
+  width: 104px;
+  aspect-ratio: 5 / 7;
+  overflow: hidden;
+  border-radius: var(--seed-radius-r4);
+  background: var(--seed-color-palette-gray-200);
+
+  @include bp.up(md) {
+    width: 160px;
+  }
+
+  @include bp.up(lg) {
+    width: 240px;
+  }
+
+  img {
+    object-fit: cover;
+    object-position: center 20%;
+  }
+
+  span {
+    display: grid;
+    place-items: center;
+    height: 100%;
+    font-size: 48px;
+    font-weight: var(--seed-font-weight-bold);
+    color: var(--seed-color-palette-gray-500);
+  }
+}
+
+.info {
+  min-width: 0;
+
+  header {
+    margin-bottom: var(--seed-dimension-x2);
+  }
+}
+
+.hanja {
+  margin-left: var(--seed-dimension-x2);
+  font-size: 0.6em;
+  font-weight: var(--seed-font-weight-regular);
+  color: var(--seed-color-fg-neutral-subtle);
+}
+
+.meta {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--seed-dimension-x3);
+  align-items: center;
+  color: var(--seed-color-fg-neutral);
+}
+
+.timeline {
+  display: grid;
+  gap: var(--seed-dimension-x2);
+  margin: 0;
+  padding: 0 0 0 var(--seed-dimension-x4);
+  border-left: 2px solid var(--seed-color-stroke-neutral-muted);
+  list-style: none;
+
+  li {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--seed-dimension-x3);
+    align-items: center;
+  }
+}
+
+.period {
+  font-size: var(--seed-font-size-t3);
+  color: var(--seed-color-fg-neutral-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.source {
+  margin: var(--seed-dimension-x3) 0 0;
+  font-size: var(--seed-font-size-t2);
+  color: var(--seed-color-fg-neutral-subtle);
+}
+
+.muted {
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+.deviated {
+  font-weight: var(--seed-font-weight-bold);
+  color: var(--seed-color-fg-brand);
+}
+
+.choice {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--seed-dimension-x1);
+}

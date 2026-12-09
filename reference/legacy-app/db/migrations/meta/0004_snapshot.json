@@ -1,0 +1,1067 @@
+{
+  "id": "9d537dea-f8df-4736-9a93-fc270dabe3b6",
+  "prevId": "23f57f90-bf39-4285-b334-61233ab3cc25",
+  "version": "7",
+  "dialect": "postgresql",
+  "tables": {
+    "public.assemblies": {
+      "name": "assemblies",
+      "schema": "",
+      "columns": {
+        "age": {
+          "name": "age",
+          "type": "smallint",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "unit_cd": {
+          "name": "unit_cd",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "start_date": {
+          "name": "start_date",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "end_date": {
+          "name": "end_date",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.bills": {
+      "name": "bills",
+      "schema": "",
+      "columns": {
+        "bill_id": {
+          "name": "bill_id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "age": {
+          "name": "age",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "bill_no": {
+          "name": "bill_no",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "name": {
+          "name": "name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "kind": {
+          "name": "kind",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "committee": {
+          "name": "committee",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "proposer": {
+          "name": "proposer",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "proposed_at": {
+          "name": "proposed_at",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "proc_result": {
+          "name": "proc_result",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "detail_url": {
+          "name": "detail_url",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "summary": {
+          "name": "summary",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "proposer_kind": {
+          "name": "proposer_kind",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "committee_referred_at": {
+          "name": "committee_referred_at",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "committee_presented_at": {
+          "name": "committee_presented_at",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "committee_processed_at": {
+          "name": "committee_processed_at",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "committee_result": {
+          "name": "committee_result",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "law_referred_at": {
+          "name": "law_referred_at",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "law_presented_at": {
+          "name": "law_presented_at",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "law_processed_at": {
+          "name": "law_processed_at",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "law_result": {
+          "name": "law_result",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "plenary_presented_at": {
+          "name": "plenary_presented_at",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "plenary_resolved_at": {
+          "name": "plenary_resolved_at",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "plenary_conf_name": {
+          "name": "plenary_conf_name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "plenary_result": {
+          "name": "plenary_result",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "gov_transferred_at": {
+          "name": "gov_transferred_at",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "promulgated_at": {
+          "name": "promulgated_at",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "promulgation_no": {
+          "name": "promulgation_no",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "promulgated_law_name": {
+          "name": "promulgated_law_name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "details_fetched_at": {
+          "name": "details_fetched_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {
+        "bills_age_idx": {
+          "name": "bills_age_idx",
+          "columns": [
+            {
+              "expression": "age",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "bills_age_assemblies_age_fk": {
+          "name": "bills_age_assemblies_age_fk",
+          "tableFrom": "bills",
+          "tableTo": "assemblies",
+          "columnsFrom": [
+            "age"
+          ],
+          "columnsTo": [
+            "age"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.member_terms": {
+      "name": "member_terms",
+      "schema": "",
+      "columns": {
+        "mona_cd": {
+          "name": "mona_cd",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "age": {
+          "name": "age",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "district": {
+          "name": "district",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "elect_type": {
+          "name": "elect_type",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "elected_party_id": {
+          "name": "elected_party_id",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "reelection": {
+          "name": "reelection",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "term_start": {
+          "name": "term_start",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "term_end": {
+          "name": "term_end",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "member_terms_mona_cd_members_mona_cd_fk": {
+          "name": "member_terms_mona_cd_members_mona_cd_fk",
+          "tableFrom": "member_terms",
+          "tableTo": "members",
+          "columnsFrom": [
+            "mona_cd"
+          ],
+          "columnsTo": [
+            "mona_cd"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        },
+        "member_terms_age_assemblies_age_fk": {
+          "name": "member_terms_age_assemblies_age_fk",
+          "tableFrom": "member_terms",
+          "tableTo": "assemblies",
+          "columnsFrom": [
+            "age"
+          ],
+          "columnsTo": [
+            "age"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        },
+        "member_terms_elected_party_id_parties_id_fk": {
+          "name": "member_terms_elected_party_id_parties_id_fk",
+          "tableFrom": "member_terms",
+          "tableTo": "parties",
+          "columnsFrom": [
+            "elected_party_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "member_terms_mona_cd_age_pk": {
+          "name": "member_terms_mona_cd_age_pk",
+          "columns": [
+            "mona_cd",
+            "age"
+          ]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.members": {
+      "name": "members",
+      "schema": "",
+      "columns": {
+        "mona_cd": {
+          "name": "mona_cd",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "name": {
+          "name": "name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "name_hanja": {
+          "name": "name_hanja",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "name_en": {
+          "name": "name_en",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "birth_date": {
+          "name": "birth_date",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "sex": {
+          "name": "sex",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "photo_url": {
+          "name": "photo_url",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.parties": {
+      "name": "parties",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "serial",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "key": {
+          "name": "key",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "name": {
+          "name": "name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "short_name": {
+          "name": "short_name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "color": {
+          "name": "color",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "logo": {
+          "name": "logo",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "founded": {
+          "name": "founded",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "dissolved": {
+          "name": "dissolved",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "parties_key_unique": {
+          "name": "parties_key_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "key"
+          ]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.party_lineage": {
+      "name": "party_lineage",
+      "schema": "",
+      "columns": {
+        "from_party_id": {
+          "name": "from_party_id",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "to_party_id": {
+          "name": "to_party_id",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "date": {
+          "name": "date",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "kind": {
+          "name": "kind",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "source_url": {
+          "name": "source_url",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "party_lineage_from_party_id_parties_id_fk": {
+          "name": "party_lineage_from_party_id_parties_id_fk",
+          "tableFrom": "party_lineage",
+          "tableTo": "parties",
+          "columnsFrom": [
+            "from_party_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        },
+        "party_lineage_to_party_id_parties_id_fk": {
+          "name": "party_lineage_to_party_id_parties_id_fk",
+          "tableFrom": "party_lineage",
+          "tableTo": "parties",
+          "columnsFrom": [
+            "to_party_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "party_lineage_from_party_id_to_party_id_date_pk": {
+          "name": "party_lineage_from_party_id_to_party_id_date_pk",
+          "columns": [
+            "from_party_id",
+            "to_party_id",
+            "date"
+          ]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.party_memberships": {
+      "name": "party_memberships",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "serial",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "mona_cd": {
+          "name": "mona_cd",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "age": {
+          "name": "age",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "party_id": {
+          "name": "party_id",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "start_date": {
+          "name": "start_date",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "end_date": {
+          "name": "end_date",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "source": {
+          "name": "source",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "source_url": {
+          "name": "source_url",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {
+        "party_memberships_member_idx": {
+          "name": "party_memberships_member_idx",
+          "columns": [
+            {
+              "expression": "mona_cd",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "start_date",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "party_memberships_mona_cd_members_mona_cd_fk": {
+          "name": "party_memberships_mona_cd_members_mona_cd_fk",
+          "tableFrom": "party_memberships",
+          "tableTo": "members",
+          "columnsFrom": [
+            "mona_cd"
+          ],
+          "columnsTo": [
+            "mona_cd"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        },
+        "party_memberships_age_assemblies_age_fk": {
+          "name": "party_memberships_age_assemblies_age_fk",
+          "tableFrom": "party_memberships",
+          "tableTo": "assemblies",
+          "columnsFrom": [
+            "age"
+          ],
+          "columnsTo": [
+            "age"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        },
+        "party_memberships_party_id_parties_id_fk": {
+          "name": "party_memberships_party_id_parties_id_fk",
+          "tableFrom": "party_memberships",
+          "tableTo": "parties",
+          "columnsFrom": [
+            "party_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.raw_responses": {
+      "name": "raw_responses",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "bigserial",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "service": {
+          "name": "service",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "params": {
+          "name": "params",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "body": {
+          "name": "body",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "fetched_at": {
+          "name": "fetched_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {
+        "raw_responses_service_idx": {
+          "name": "raw_responses_service_idx",
+          "columns": [
+            {
+              "expression": "service",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "fetched_at",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.roll_calls": {
+      "name": "roll_calls",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "serial",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "bill_id": {
+          "name": "bill_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "age": {
+          "name": "age",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "kind": {
+          "name": "kind",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'본회의'"
+        },
+        "voted_at": {
+          "name": "voted_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "proc_date": {
+          "name": "proc_date",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "session_cd": {
+          "name": "session_cd",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "currents_cd": {
+          "name": "currents_cd",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "result": {
+          "name": "result",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "member_total": {
+          "name": "member_total",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "vote_total": {
+          "name": "vote_total",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "yea": {
+          "name": "yea",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nay": {
+          "name": "nay",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "abstain": {
+          "name": "abstain",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "absent": {
+          "name": "absent",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {
+        "roll_calls_bill_kind_uq": {
+          "name": "roll_calls_bill_kind_uq",
+          "columns": [
+            {
+              "expression": "bill_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "kind",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "roll_calls_age_date_idx": {
+          "name": "roll_calls_age_date_idx",
+          "columns": [
+            {
+              "expression": "age",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "proc_date",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "roll_calls_bill_id_bills_bill_id_fk": {
+          "name": "roll_calls_bill_id_bills_bill_id_fk",
+          "tableFrom": "roll_calls",
+          "tableTo": "bills",
+          "columnsFrom": [
+            "bill_id"
+          ],
+          "columnsTo": [
+            "bill_id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        },
+        "roll_calls_age_assemblies_age_fk": {
+          "name": "roll_calls_age_assemblies_age_fk",
+          "tableFrom": "roll_calls",
+          "tableTo": "assemblies",
+          "columnsFrom": [
+            "age"
+          ],
+          "columnsTo": [
+            "age"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.votes": {
+      "name": "votes",
+      "schema": "",
+      "columns": {
+        "roll_call_id": {
+          "name": "roll_call_id",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "mona_cd": {
+          "name": "mona_cd",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "choice": {
+          "name": "choice",
+          "type": "vote_choice",
+          "typeSchema": "public",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "party_id_at_vote": {
+          "name": "party_id_at_vote",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "api_party_name": {
+          "name": "api_party_name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {
+        "votes_member_idx": {
+          "name": "votes_member_idx",
+          "columns": [
+            {
+              "expression": "mona_cd",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "votes_roll_call_id_roll_calls_id_fk": {
+          "name": "votes_roll_call_id_roll_calls_id_fk",
+          "tableFrom": "votes",
+          "tableTo": "roll_calls",
+          "columnsFrom": [
+            "roll_call_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        },
+        "votes_mona_cd_members_mona_cd_fk": {
+          "name": "votes_mona_cd_members_mona_cd_fk",
+          "tableFrom": "votes",
+          "tableTo": "members",
+          "columnsFrom": [
+            "mona_cd"
+          ],
+          "columnsTo": [
+            "mona_cd"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        },
+        "votes_party_id_at_vote_parties_id_fk": {
+          "name": "votes_party_id_at_vote_parties_id_fk",
+          "tableFrom": "votes",
+          "tableTo": "parties",
+          "columnsFrom": [
+            "party_id_at_vote"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "votes_roll_call_id_mona_cd_pk": {
+          "name": "votes_roll_call_id_mona_cd_pk",
+          "columns": [
+            "roll_call_id",
+            "mona_cd"
+          ]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    }
+  },
+  "enums": {
+    "public.vote_choice": {
+      "name": "vote_choice",
+      "schema": "public",
+      "values": [
+        "yea",
+        "nay",
+        "abstain",
+        "absent"
+      ]
+    }
+  },
+  "schemas": {},
+  "sequences": {},
+  "roles": {},
+  "policies": {},
+  "views": {},
+  "_meta": {
+    "columns": {},
+    "schemas": {},
+    "tables": {}
+  }
+}

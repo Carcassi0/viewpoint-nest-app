@@ -1,0 +1,56 @@
+.block {
+  display: grid;
+  gap: var(--seed-dimension-x3);
+}
+
+.cutInfo {
+  margin: 0;
+  font-size: var(--seed-font-size-t3);
+  line-height: 1.7;
+  color: var(--seed-color-fg-neutral-muted);
+
+  p {
+    margin: 0;
+  }
+
+  strong {
+    color: var(--seed-color-fg-neutral);
+  }
+
+  h3 {
+    margin: var(--seed-dimension-x3) 0 var(--seed-dimension-x2);
+    font-size: var(--seed-font-size-t4);
+    color: var(--seed-color-fg-neutral);
+  }
+}
+
+.flagged {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--seed-dimension-x1) var(--seed-dimension-x3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  a {
+    color: var(--seed-color-fg-neutral);
+    font-weight: var(--seed-font-weight-medium);
+  }
+
+  span {
+    color: var(--seed-color-fg-neutral-muted);
+  }
+}
+
+// 지도 설정: 1차원·2차원, 집단 불참을 반대로
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--seed-dimension-x2);
+  transition: opacity 0.15s;
+
+  &[aria-busy="true"] {
+    opacity: 0.6;
+  }
+}

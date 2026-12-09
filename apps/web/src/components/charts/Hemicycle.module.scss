@@ -1,0 +1,72 @@
+.figure {
+  margin: 0;
+}
+
+.svg {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  margin: 0 auto;
+
+  a:hover circle,
+  a:focus-visible circle {
+    stroke: var(--seed-color-fg-neutral);
+    stroke-width: 1.5;
+  }
+}
+
+.band {
+  fill: none;
+  stroke-width: 5;
+  stroke-linecap: butt;
+}
+
+circle.yea,
+i.yea {
+  fill: var(--vp-vote-yea);
+  background: var(--vp-vote-yea);
+}
+circle.nay,
+i.nay {
+  fill: var(--vp-vote-nay);
+  background: var(--vp-vote-nay);
+}
+circle.abstain,
+i.abstain {
+  fill: var(--vp-vote-abstain);
+  background: var(--vp-vote-abstain);
+}
+circle.absent,
+i.absent {
+  fill: var(--vp-vote-absent);
+  background: var(--vp-vote-absent);
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--seed-dimension-x2) var(--seed-dimension-x4);
+  margin-top: var(--seed-dimension-x3);
+  font-size: var(--seed-font-size-t3);
+  color: var(--seed-color-fg-neutral-muted);
+
+  span {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--seed-dimension-x1_5);
+  }
+
+  i {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+  }
+}
+
+.hint {
+  flex-basis: 100%;
+  justify-content: center;
+  font-size: var(--seed-font-size-t2);
+  color: var(--seed-color-fg-neutral-subtle);
+}

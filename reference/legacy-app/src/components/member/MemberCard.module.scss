@@ -1,0 +1,187 @@
+@use "@/styles/breakpoints" as bp;
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--seed-dimension-x3);
+
+  @include bp.up(sm) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  @include bp.up(md) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--seed-dimension-x4);
+  }
+
+  @include bp.up(lg) {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  @include bp.up(xl) {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+.card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: var(--seed-radius-r4);
+  isolation: isolate;
+  // 사진 비율(771×1080 ≈ 5:7)
+  aspect-ratio: 5 / 7;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 6%);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgb(0 0 0 / 12%);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--vp-brand-primary);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+
+    &:hover {
+      transform: none;
+    }
+  }
+}
+
+// 겹친 층을 한 덩어리로 합성한 뒤 둥글게 자른다. 층마다 따로 잘리면 모서리에 어두운 사진이 선처럼 비친다.
+.media {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: inherit;
+  mask-image: linear-gradient(#000, #000);
+}
+
+.photo {
+  position: absolute;
+  inset: 0;
+
+  img {
+    object-fit: cover;
+    object-position: center 20%;
+  }
+}
+
+.noPhoto {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  background: var(--seed-color-palette-gray-200);
+  font-size: 48px;
+  font-weight: var(--seed-font-weight-bold);
+  color: var(--seed-color-palette-gray-500);
+}
+
+// 사진 아래쪽이 스크롤 포그처럼 서서히 흐려지는 층. 상자·테두리 없이 마스크로만 경계를 녹인다.
+// backdrop-filter는 브라우저에 따라 마스크·둥근 모서리와 함께 쓰면 적용되지 않거나 가장자리가 새어,
+// 같은 사진을 흐리게 겹치고 아래로 갈수록 드러나게 한다(약한 블러 → 강한 블러).
+.fog {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+
+  img {
+    object-fit: cover;
+    object-position: center 20%;
+    // 흐린 가장자리가 투명해지지 않게 조금 키운다
+    transform: scale(1.12);
+  }
+
+  &:nth-of-type(2) {
+    mask-image: linear-gradient(to bottom, transparent 48%, #000 70%);
+
+    img {
+      filter: blur(4px);
+    }
+  }
+
+  &:nth-of-type(3) {
+    mask-image: linear-gradient(to bottom, transparent 60%, #000 84%);
+
+    img {
+      filter: blur(16px);
+    }
+  }
+}
+
+// 밝은 안개. 여러 단계로 나눠 직선 그라데이션의 띠가 보이지 않게 한다.
+.tint {
+  position: absolute;
+  inset: 45% -1px -1px;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    rgb(255 255 255 / 0%) 0%,
+    rgb(255 255 255 / 6%) 18%,
+    rgb(255 255 255 / 24%) 34%,
+    rgb(255 255 255 / 54%) 48%,
+    rgb(255 255 255 / 76%) 62%,
+    rgb(255 255 255 / 82%) 78%,
+    rgb(255 255 255 / 86%) 100%
+  );
+}
+
+.text {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  flex-direction: column;
+  padding: 0 var(--seed-dimension-x2_5) var(--seed-dimension-x2_5);
+
+  @include bp.up(md) {
+    gap: 2px;
+    padding: 0 var(--seed-dimension-x4) var(--seed-dimension-x3_5);
+  }
+}
+
+.party {
+  display: flex;
+  align-items: center;
+  height: 16px;
+
+  @include bp.up(md) {
+    height: 20px;
+    margin-bottom: 2px;
+  }
+}
+
+.name {
+  overflow: hidden;
+  font-size: var(--seed-font-size-t4);
+  line-height: 1.35;
+  font-weight: var(--seed-font-weight-bold);
+  color: var(--seed-color-fg-neutral);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+
+  @include bp.up(md) {
+    font-size: var(--seed-font-size-t6);
+  }
+}
+
+.district {
+  overflow: hidden;
+  font-size: var(--seed-font-size-t2);
+  line-height: 1.35;
+  color: var(--seed-color-fg-neutral);
+
+  @include bp.up(md) {
+    font-size: var(--seed-font-size-t3);
+  }
+
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}

@@ -1,0 +1,232 @@
+@use '@/styles/breakpoints' as bp;
+
+// 넓은 화면: 로고를 가운데에 두고, 그 아래 줄에 메뉴를 놓는다.
+// 모바일: 한 줄에 로고(왼쪽)와 ☰ 단추(오른쪽)만 둔다.
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--seed-color-bg-layer-default);
+}
+
+// 헤더와 본문의 경계: 선 대신 Scroll Fog (SEED ScrollFog와 같은 곡선). 스크롤했을 때만 보인다.
+.fog {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    height: var(--seed-dimension-x6);
+    pointer-events: none;
+    background: linear-gradient(
+        to bottom,
+        color-mix(in srgb, var(--seed-color-bg-layer-default) 100%, transparent)
+            0%,
+        color-mix(
+                in srgb,
+                var(--seed-color-bg-layer-default) 98.8%,
+                transparent
+            )
+            8%,
+        color-mix(in srgb, var(--seed-color-bg-layer-default) 98%, transparent)
+            16%,
+        color-mix(
+                in srgb,
+                var(--seed-color-bg-layer-default) 94.9%,
+                transparent
+            )
+            22%,
+        color-mix(
+                in srgb,
+                var(--seed-color-bg-layer-default) 92.2%,
+                transparent
+            )
+            29%,
+        color-mix(
+                in srgb,
+                var(--seed-color-bg-layer-default) 87.1%,
+                transparent
+            )
+            35%,
+        color-mix(in srgb, var(--seed-color-bg-layer-default) 82%, transparent)
+            41%,
+        color-mix(
+                in srgb,
+                var(--seed-color-bg-layer-default) 74.9%,
+                transparent
+            )
+            47%,
+        color-mix(
+                in srgb,
+                var(--seed-color-bg-layer-default) 67.8%,
+                transparent
+            )
+            53%,
+        color-mix(in srgb, var(--seed-color-bg-layer-default) 60%, transparent)
+            59%,
+        color-mix(
+                in srgb,
+                var(--seed-color-bg-layer-default) 52.2%,
+                transparent
+            )
+            65%,
+        color-mix(in srgb, var(--seed-color-bg-layer-default) 42%, transparent)
+            71%,
+        color-mix(
+                in srgb,
+                var(--seed-color-bg-layer-default) 32.9%,
+                transparent
+            )
+            78%,
+        color-mix(in srgb, var(--seed-color-bg-layer-default) 22%, transparent)
+            84%,
+        color-mix(in srgb, var(--seed-color-bg-layer-default) 11%, transparent)
+            92%,
+        color-mix(in srgb, var(--seed-color-bg-layer-default) 0%, transparent)
+            100%
+    );
+    opacity: 0;
+    transition: opacity 0.15s ease;
+
+    &[data-on] {
+        opacity: 1;
+    }
+}
+
+.inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: var(--seed-dimension-x2) var(--seed-dimension-x2) var(--seed-dimension-x2) var(--seed-dimension-x4);
+
+    @include bp.up(md) {
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: var(--seed-dimension-x4);
+        padding: var(--seed-dimension-x5) var(--seed-dimension-x6) 0;
+    }
+}
+
+.desktopNav {
+    display: none;
+
+    @include bp.up(md) {
+        display: block;
+        width: 100%;
+    }
+}
+
+.mobileNav {
+    display: flex;
+
+    @include bp.up(md) {
+        display: none;
+    }
+}
+
+// ☰ 단추: 테두리 없이 누를 때만 배경이 깔린다. 손가락으로 누르기 좋게 44px
+.menuButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: none;
+    border-radius: var(--seed-radius-full);
+    background: transparent;
+    color: var(--seed-color-fg-neutral);
+    cursor: pointer;
+    --seed-icon-size: 24px;
+    --seed-icon-color: var(--seed-color-fg-neutral);
+
+    &:active {
+        background: var(--seed-color-bg-transparent-pressed);
+    }
+
+    &:focus-visible {
+        outline: 2px solid var(--seed-color-stroke-focus-ring);
+        outline-offset: 2px;
+    }
+}
+
+// 사이드 메뉴는 화면 전체를 채운다. SEED 기본 폭(80%)보다 앞서도록 선택자를 세 단계로 쓴다
+.menuPanel.menuPanel[data-drawer-direction] {
+    width: 100%;
+    max-width: 100%;
+}
+
+.menuDivider {
+    margin: var(--seed-dimension-x2) var(--seed-dimension-spacing-x-global-gutter);
+}
+
+// 메뉴 맨 아래 출처·방법 링크 (모바일 푸터 대신)
+.menuFoot {
+    margin-top: var(--seed-dimension-x6);
+    padding: var(--seed-dimension-x4) var(--seed-dimension-spacing-x-global-gutter) var(--seed-dimension-x6);
+    font-size: var(--seed-font-size-t2);
+    line-height: 1.6;
+    color: var(--seed-color-fg-neutral-subtle);
+
+    p {
+        margin: 0;
+    }
+
+    a {
+        text-decoration: underline;
+        text-underline-offset: 2px;
+    }
+}
+
+.menuHere {
+    font-weight: var(--seed-font-weight-bold);
+    color: var(--seed-color-fg-brand);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+
+    img {
+        width: auto;
+        height: 20px;
+
+        @include bp.up(md) {
+            height: 30px;
+        }
+    }
+}
+
+// 주 메뉴: SEED Segmented Control. 모바일에서 넘치면 가로 스크롤 + Scroll Fog
+.navWrap {
+    width: 100%;
+    padding-bottom: var(--seed-dimension-x3);
+}
+
+.navScroll {
+    display: flex;
+    // 넘치지 않으면 가운데, 넘치면 왼쪽부터(스크롤 시작점이 잘리지 않게)
+    justify-content: safe center;
+}
+
+// SEED 기본 클래스보다 뒤에 오도록 두 단계 선택자로 쓴다
+.navWrap .nav {
+    flex: none;
+    max-width: none;
+}
+
+// 홈처럼 고른 메뉴가 없을 때 표시기를 숨긴다
+.navNone :global(.seed-segmented-control__indicator) {
+    display: none;
+}
+
+.nav .navItem {
+    min-width: 72px;
+    padding-inline: var(--seed-dimension-x4);
+    white-space: nowrap;
+
+    @include bp.up(md) {
+        min-width: 86px;
+    }
+}

@@ -1,0 +1,195 @@
+@use "@/styles/breakpoints" as bp;
+
+// 선택지 글자 색
+.fg_yea {
+  color: var(--vp-vote-yea-fg);
+}
+.fg_nay {
+  color: var(--vp-vote-nay-fg);
+}
+.fg_abstain {
+  color: var(--vp-vote-abstain-fg);
+}
+.fg_absent {
+  color: var(--vp-vote-absent-fg);
+}
+
+.tally {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 2px var(--seed-dimension-x3);
+  font-size: var(--seed-font-size-t4);
+
+  > span {
+    white-space: nowrap;
+  }
+
+  b {
+    font-weight: var(--seed-font-weight-bold);
+  }
+
+  [data-zero] {
+    opacity: 0.55;
+  }
+}
+
+.compact {
+  gap: 0 var(--seed-dimension-x2);
+  font-size: var(--seed-font-size-t3);
+
+  @include bp.up(md) {
+    flex-wrap: nowrap;
+  }
+}
+
+.counts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--seed-dimension-x2);
+  margin: 0;
+
+  div {
+    padding: var(--seed-dimension-x3);
+    border-radius: var(--seed-radius-r2);
+    background: var(--seed-color-bg-neutral-weak);
+  }
+
+  dt {
+    font-size: var(--seed-font-size-t3);
+    font-weight: var(--seed-font-weight-medium);
+  }
+
+  dd {
+    margin: var(--seed-dimension-x1) 0 0;
+    font-size: var(--seed-font-size-t7);
+    font-weight: var(--seed-font-weight-bold);
+  }
+}
+
+.partyTable {
+  width: 100%;
+  min-width: 340px;
+  border-collapse: collapse;
+  font-size: var(--seed-font-size-t4);
+
+  th,
+  td {
+    padding: var(--seed-dimension-x2_5, 10px) var(--seed-dimension-x1_5, 6px);
+    text-align: end;
+    white-space: nowrap;
+
+    @include bp.up(md) {
+      padding-inline: var(--seed-dimension-x2);
+    }
+  }
+
+  thead th {
+    font-size: var(--seed-font-size-t3);
+    font-weight: var(--seed-font-weight-medium);
+  }
+
+  thead th:first-child,
+  tbody th {
+    text-align: start;
+  }
+
+  thead th:nth-child(-n + 2) {
+    color: var(--seed-color-fg-neutral-muted);
+  }
+
+  thead th {
+    border-bottom: 1px solid var(--seed-color-stroke-neutral-muted);
+  }
+
+  tbody tr + tr > * {
+    border-top: 1px solid var(--seed-color-stroke-neutral-weak);
+  }
+
+  tbody th {
+    font-weight: var(--seed-font-weight-regular);
+  }
+
+  td {
+    font-weight: var(--seed-font-weight-bold);
+  }
+
+  td:nth-child(2) {
+    font-weight: var(--seed-font-weight-regular);
+    color: var(--seed-color-fg-neutral-muted);
+  }
+
+  [data-zero] {
+    font-weight: var(--seed-font-weight-regular);
+    opacity: 0.45;
+  }
+}
+
+.partyCell {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--seed-dimension-x2);
+}
+
+.tag {
+  display: inline-block;
+  padding: 2px var(--seed-dimension-x2);
+  border-radius: var(--seed-radius-r1);
+  font-size: var(--seed-font-size-t3);
+  font-weight: var(--seed-font-weight-bold);
+  white-space: nowrap;
+}
+
+// 글자 대비를 위해 옅은 배경 + 진한 글자
+.tag_yea {
+  background: var(--seed-color-palette-green-100);
+  color: var(--seed-color-palette-green-800);
+}
+.tag_nay {
+  background: var(--seed-color-palette-carrot-100);
+  color: var(--seed-color-palette-carrot-800);
+}
+.tag_abstain {
+  background: var(--seed-color-palette-gray-200);
+  color: var(--seed-color-palette-gray-900);
+}
+.tag_absent {
+  background: var(--seed-color-palette-gray-100);
+  color: var(--seed-color-palette-gray-700);
+}
+
+.result {
+  display: inline-block;
+  padding: 2px var(--seed-dimension-x2);
+  border-radius: var(--seed-radius-r1);
+  font-size: var(--seed-font-size-t3);
+  font-weight: var(--seed-font-weight-medium);
+  white-space: nowrap;
+}
+
+.passed {
+  background: var(--seed-color-bg-brand-weak);
+  color: var(--seed-color-fg-brand);
+}
+
+.rejected {
+  background: var(--seed-color-palette-red-100);
+  color: var(--seed-color-palette-red-800);
+}
+
+.neutral {
+  background: var(--seed-color-bg-neutral-weak);
+  color: var(--seed-color-fg-neutral);
+}
+
+// 정당 집단 불참: 찬반 색과 겹치지 않는 보라 계열
+.boycott {
+  display: inline-block;
+  padding: 2px var(--seed-dimension-x2);
+  border-radius: var(--seed-radius-r1);
+  background: var(--seed-color-palette-purple-100);
+  color: var(--seed-color-palette-purple-800);
+  font-size: var(--seed-font-size-t3);
+  font-weight: var(--seed-font-weight-medium);
+  white-space: nowrap;
+  text-decoration: none;
+}

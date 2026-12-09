@@ -1,0 +1,123 @@
+@use "@/styles/breakpoints" as bp;
+
+.bar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--seed-dimension-x3);
+  align-items: end;
+  margin-bottom: var(--seed-dimension-x5);
+
+  @include bp.up(md) {
+    display: flex;
+    flex-wrap: wrap;
+  }
+}
+
+.search {
+  grid-column: 1 / -1;
+
+  @include bp.up(md) {
+    flex: 1 1 280px;
+    max-width: 420px;
+  }
+}
+
+// ---------- 검색만 늘 보이고 나머지는 접는 필터 줄 (search를 넘긴 FilterBar) ----------
+
+.collapsible {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+
+  @include bp.up(md) {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-end;
+  }
+}
+
+.searchRow {
+  display: flex;
+  align-items: center;
+  gap: var(--seed-dimension-x2);
+
+  .search {
+    flex: 1;
+    min-width: 0;
+  }
+
+  @include bp.up(md) {
+    display: contents;
+
+    .search {
+      flex: 1 1 280px;
+    }
+  }
+}
+
+.filterButton {
+  flex: none;
+  gap: var(--seed-dimension-x1);
+
+  @include bp.up(md) {
+    display: none !important;
+  }
+}
+
+// 모바일: 단추를 누르면 검색창 아래에 펼쳐진다. 칩이 회색 배경이라 판에는 배경을 깔지 않고 여백으로만 나눈다
+.panel {
+  display: none;
+
+  &[data-open] {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--seed-dimension-x3);
+    align-items: end;
+    padding-top: var(--seed-dimension-x1);
+  }
+
+  @include bp.up(md) {
+    display: contents;
+
+    &[data-open] {
+      display: contents;
+    }
+  }
+}
+
+// 켜고 끄는 칩은 고르는 필터 아래 한 줄을 따로 차지한다
+.toggles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--seed-dimension-x2);
+  grid-column: 1 / -1;
+  flex-basis: 100%;
+}
+
+.select {
+  min-width: 0;
+
+  @include bp.up(md) {
+    width: 180px;
+  }
+}
+
+.partyFilter {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x1_5);
+  flex-basis: 100%;
+  grid-column: 1 / -1;
+
+  > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--seed-dimension-x2);
+  }
+}
+
+.partyFilterLabel {
+  font-size: var(--seed-font-size-t3);
+  font-weight: var(--seed-font-weight-bold);
+  color: var(--seed-color-fg-neutral-muted);
+}

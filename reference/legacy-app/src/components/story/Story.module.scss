@@ -1,0 +1,385 @@
+@use "@/styles/breakpoints" as bp;
+
+// ---------- 글 본문 (mdx 요소) ----------
+
+.prose {
+  max-width: 720px;
+  font-size: var(--seed-font-size-t5);
+  line-height: 1.8;
+  word-break: keep-all;
+
+  h2 {
+    margin: var(--seed-dimension-x10) 0 var(--seed-dimension-x3);
+    font-size: var(--seed-font-size-t7);
+    font-weight: var(--seed-font-weight-bold);
+    line-height: 1.4;
+  }
+
+  h3 {
+    margin: var(--seed-dimension-x8) 0 var(--seed-dimension-x2);
+    font-size: var(--seed-font-size-t6);
+    font-weight: var(--seed-font-weight-bold);
+  }
+
+  p {
+    margin: 0 0 var(--seed-dimension-x4);
+  }
+
+  ul,
+  ol {
+    margin: 0 0 var(--seed-dimension-x4);
+    padding-left: var(--seed-dimension-x5);
+  }
+
+  li + li {
+    margin-top: var(--seed-dimension-x1);
+  }
+
+  a {
+    color: var(--seed-color-fg-brand);
+  }
+
+  strong {
+    font-weight: var(--seed-font-weight-bold);
+  }
+
+  blockquote {
+    margin: 0 0 var(--seed-dimension-x4);
+    padding-left: var(--seed-dimension-x4);
+    border-left: 3px solid var(--seed-color-stroke-neutral-muted);
+    color: var(--seed-color-fg-neutral-muted);
+  }
+
+  hr {
+    margin: var(--seed-dimension-x8) 0;
+    border: 0;
+    border-top: 1px solid var(--seed-color-stroke-neutral-muted);
+  }
+}
+
+.mdTable {
+  margin: 0 0 var(--seed-dimension-x4);
+}
+
+// ---------- 그림 ----------
+
+.figure {
+  margin: var(--seed-dimension-x6) 0;
+  font-size: var(--seed-font-size-t4);
+  line-height: 1.6;
+}
+
+.figTitle {
+  margin-bottom: var(--seed-dimension-x3);
+  font-size: var(--seed-font-size-t4);
+  font-weight: var(--seed-font-weight-bold);
+
+  a {
+    color: var(--seed-color-fg-neutral);
+    text-decoration: underline;
+    text-decoration-color: var(--seed-color-stroke-neutral-muted);
+  }
+}
+
+.figMeta {
+  font-weight: var(--seed-font-weight-regular);
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+.figNote {
+  margin: var(--seed-dimension-x2) 0 0 !important;
+  font-size: var(--seed-font-size-t3);
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--seed-font-size-t4);
+
+  th,
+  td {
+    padding: var(--seed-dimension-x2);
+    border-bottom: 1px solid var(--seed-color-stroke-neutral-muted);
+    text-align: left;
+    vertical-align: middle;
+    white-space: nowrap;
+  }
+
+  th {
+    color: var(--seed-color-fg-neutral-muted);
+    font-weight: var(--seed-font-weight-medium);
+    font-size: var(--seed-font-size-t3);
+  }
+}
+
+.num {
+  text-align: right !important;
+  font-variant-numeric: tabular-nums;
+}
+
+.barTable td:nth-child(2) {
+  width: 60%;
+}
+
+.barCell {
+  display: flex;
+  align-items: center;
+  gap: var(--seed-dimension-x2);
+}
+
+.bar {
+  display: block;
+  transform-origin: left center;
+  height: 12px;
+  min-width: 2px;
+  border-radius: 0 4px 4px 0;
+  background: var(--vp-vote-boycott);
+}
+
+.barValue {
+  font-variant-numeric: tabular-nums;
+}
+
+.voteList {
+  margin: 0;
+  padding-left: var(--seed-dimension-x5);
+
+  li + li {
+    margin-top: var(--seed-dimension-x2);
+  }
+
+  a {
+    color: var(--seed-color-fg-brand);
+  }
+
+  .figMeta {
+    display: block;
+    font-size: var(--seed-font-size-t3);
+  }
+}
+
+.stats {
+  margin: var(--seed-dimension-x6) 0;
+  font-size: var(--seed-font-size-t4);
+  line-height: 1.5;
+}
+
+.callout {
+  margin: var(--seed-dimension-x6) 0;
+  padding: var(--seed-dimension-x4);
+  border-radius: var(--seed-radius-r3);
+  background: var(--seed-color-bg-neutral-weak);
+  font-size: var(--seed-font-size-t4);
+
+  > :last-child {
+    margin-bottom: 0;
+  }
+}
+
+.problem {
+  margin: var(--seed-dimension-x4) 0;
+  padding: var(--seed-dimension-x3) var(--seed-dimension-x4);
+  border: 1px solid var(--seed-color-stroke-critical-solid);
+  border-radius: var(--seed-radius-r2);
+  background: var(--seed-color-bg-critical-weak);
+  color: var(--seed-color-fg-critical);
+  font-size: var(--seed-font-size-t4);
+}
+
+// ---------- 의원 카드 ----------
+
+.member {
+  display: flex;
+  gap: var(--seed-dimension-x3);
+  align-items: center;
+  margin: var(--seed-dimension-x4) 0;
+  padding: var(--seed-dimension-x3);
+  border: 1px solid var(--seed-color-stroke-neutral-muted);
+  border-radius: var(--seed-radius-r3);
+  color: inherit !important;
+  text-decoration: none;
+  line-height: 1.5;
+
+  &:hover {
+    background: var(--seed-color-bg-neutral-weak);
+  }
+}
+
+.memberPhoto {
+  position: relative;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 80px;
+  overflow: hidden;
+  border-radius: var(--seed-radius-r2);
+  background: var(--seed-color-bg-neutral-weak);
+  font-weight: var(--seed-font-weight-bold);
+
+  img {
+    object-fit: cover;
+  }
+}
+
+.memberBody {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.memberMeta,
+.memberStats {
+  font-size: var(--seed-font-size-t3);
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+// ---------- 글 머리·끝 ----------
+
+// 글 머리(제목·요약·주·글쓴이·게시일)와 본문을 아래 선 하나로 나눈다
+.head {
+  max-width: 720px;
+  margin-bottom: var(--seed-dimension-x8);
+  padding-bottom: var(--seed-dimension-x6);
+  border-bottom: 1px solid var(--seed-color-stroke-neutral-muted);
+}
+
+.byline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--seed-dimension-x1) var(--seed-dimension-x3);
+  margin-top: var(--seed-dimension-x3);
+  font-size: var(--seed-font-size-t3);
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+.draft {
+  max-width: 720px;
+  margin: var(--seed-dimension-x4) 0 var(--seed-dimension-x6);
+  padding: var(--seed-dimension-x3) var(--seed-dimension-x4);
+  border-radius: var(--seed-radius-r2);
+  background: var(--seed-color-bg-warning-weak);
+  color: var(--seed-color-fg-warning-contrast);
+  font-size: var(--seed-font-size-t4);
+}
+
+.badge {
+  display: inline-block;
+  padding: 0 var(--seed-dimension-x2);
+  border-radius: var(--seed-radius-r1);
+  background: var(--seed-color-bg-warning-weak);
+  color: var(--seed-color-fg-warning-contrast);
+  font-size: var(--seed-font-size-t2);
+  font-weight: var(--seed-font-weight-medium);
+  vertical-align: middle;
+}
+
+.foot {
+  max-width: 720px;
+  margin-top: var(--seed-dimension-x10);
+  padding-top: var(--seed-dimension-x6);
+  border-top: 1px solid var(--seed-color-stroke-neutral-muted);
+  font-size: var(--seed-font-size-t4);
+  line-height: 1.7;
+  color: var(--seed-color-fg-neutral-muted);
+
+  h2 {
+    margin: 0 0 var(--seed-dimension-x2);
+    font-size: var(--seed-font-size-t4);
+    color: var(--seed-color-fg-neutral);
+  }
+
+  ul {
+    margin: 0 0 var(--seed-dimension-x4);
+    padding-left: var(--seed-dimension-x5);
+  }
+
+  a {
+    color: var(--seed-color-fg-brand);
+  }
+}
+
+// ---------- 목록 ----------
+
+.list {
+  display: grid;
+  gap: var(--seed-dimension-x4);
+  max-width: 720px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  display: block;
+  padding: var(--seed-dimension-x5);
+  border: 1px solid var(--seed-color-stroke-neutral-muted);
+  border-radius: var(--seed-radius-r3);
+  color: inherit;
+  text-decoration: none;
+
+  &:hover {
+    background: var(--seed-color-bg-neutral-weak);
+  }
+
+  h2 {
+    margin: 0 0 var(--seed-dimension-x2);
+    font-size: var(--seed-font-size-t6);
+    font-weight: var(--seed-font-weight-bold);
+    line-height: 1.4;
+    word-break: keep-all;
+  }
+
+  p {
+    margin: 0;
+    color: var(--seed-color-fg-neutral-muted);
+    line-height: 1.6;
+  }
+}
+
+/* 주간 브리핑 목록: 브리핑이 없는 주 (본회의 없음·준비 중) */
+.emptyWeek {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--seed-dimension-x3);
+  padding: var(--seed-dimension-x2) var(--seed-dimension-x5);
+  color: var(--seed-color-fg-neutral-muted);
+  font-size: var(--seed-font-size-t3, 0.875rem);
+}
+
+// 기획 글 랜딩: 막대가 화면에 들어올 때 왼쪽부터 차오른다 (src/components/story/landing)
+:global([data-landing]) [data-reveal="pending"] .bar {
+  transform: scaleX(0);
+}
+
+:global([data-landing]) [data-reveal="done"] .bar {
+  transition: transform 1.1s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@for $i from 1 through 16 {
+  :global([data-landing]) [data-reveal="done"] tr:nth-child(#{$i}) .bar {
+    transition-delay: #{0.1 + $i * 0.06}s;
+  }
+}
+
+.callout aside > :last-child {
+  margin-bottom: 0;
+}
+
+// 기획 글 랜딩에서는 그림 제목·설명 상자도 본문 크기에 맞춰 키운다
+:global([data-landing]) .callout {
+  max-width: 760px;
+  padding: var(--seed-dimension-x6);
+  border-radius: var(--seed-radius-r4);
+  font-size: var(--seed-font-size-t6);
+}
+
+:global([data-landing]) .figTitle {
+  margin-bottom: var(--seed-dimension-x4);
+  font-size: var(--seed-font-size-t8);
+}
+
+:global([data-landing]) .figNote {
+  font-size: var(--seed-font-size-t4);
+}

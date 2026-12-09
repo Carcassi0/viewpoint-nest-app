@@ -1,0 +1,19 @@
+.wrap {
+  position: relative;
+}
+
+.labels {
+  position: relative;
+}
+
+.label {
+  position: absolute;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}

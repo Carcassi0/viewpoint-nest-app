@@ -1,0 +1,54 @@
+// ViewPoint 브랜드 테마
+//
+// SEED의 brand 시맨틱 토큰은 기본적으로 carrot(주황) 팔레트를 가리킨다.
+// 여기서 ViewPoint 브랜드 팔레트(#2ba6ff 기반)로 덮어쓴다.
+// 선택자는 @seed-design/css/all.css와 같은 것을 써서, 이 파일이 뒤에 로드되면 이긴다.
+//
+// 라이트 모드 전용으로 운영한다(<html data-seed-color-mode="light-only">).
+//
+// 명암비 (WCAG): 2026-12-02 검증
+//   흰 글자 on bg-brand-solid(700) 5.00:1 · fg-brand(700) on #fff 5.00:1 · fg-brand on brand-weak(100) 4.62:1
+//   원색 #2ba6ff 위의 흰 글자는 2.62:1이라 글자 배경으로 쓰지 않는다. 강조·차트·장식에 쓴다.
+
+$light-selector: ':root, :root[data-seed-color-mode="system"][data-seed-user-color-scheme="light"], :root[data-seed-color-mode="light-only"], :root [data-seed-color-mode="light-only"]';
+
+#{$light-selector} {
+  --vp-brand-100: #eef7ff;
+  --vp-brand-200: #dbeeff;
+  --vp-brand-300: #b8deff;
+  --vp-brand-400: #7cc8ff;
+  --vp-brand-500: #2ba6ff; // 브랜드 원색
+  --vp-brand-600: #0f8ae6;
+  --vp-brand-700: #0a72c2;
+  --vp-brand-800: #075b9c;
+  --vp-brand-900: #064577;
+  --vp-brand-1000: #04304f;
+
+  --vp-brand-primary: var(--vp-brand-500);
+
+  --seed-color-bg-brand-solid: var(--vp-brand-700);
+  --seed-color-bg-brand-solid-pressed: var(--vp-brand-800);
+  --seed-color-bg-brand-weak: var(--vp-brand-100);
+  --seed-color-bg-brand-weak-pressed: var(--vp-brand-200);
+  --seed-color-fg-brand: var(--vp-brand-700);
+  --seed-color-fg-brand-contrast: var(--vp-brand-800);
+  --seed-color-fg-on-brand-solid: var(--seed-color-palette-static-white);
+  --seed-color-stroke-brand-solid: var(--vp-brand-700);
+  --seed-color-stroke-brand-weak: var(--vp-brand-300);
+}
+
+// 표결 선택지 색. 정당 색(파랑·빨강 계열)과 겹치지 않도록
+// 찬성/반대는 초록/주황 계열로 두고, 기권·불참은 회색 단계로 구분한다.
+:root {
+  --vp-vote-yea: var(--seed-color-palette-green-600);
+  --vp-vote-nay: var(--seed-color-palette-carrot-600);
+  --vp-vote-abstain: var(--seed-color-palette-gray-600);
+  --vp-vote-absent: var(--seed-color-palette-gray-400);
+  // 정당 집단 불참 (태그와 같은 보라 계열)
+  --vp-vote-boycott: var(--seed-color-palette-purple-700);
+  // 글자로 쓸 때의 색. 바탕 위에서 읽히도록 한두 단계 진하게
+  --vp-vote-yea-fg: var(--seed-color-palette-green-800);
+  --vp-vote-nay-fg: var(--seed-color-palette-carrot-800);
+  --vp-vote-abstain-fg: var(--seed-color-palette-gray-900);
+  --vp-vote-absent-fg: var(--seed-color-palette-gray-700);
+}

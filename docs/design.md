@@ -1,0 +1,118 @@
+# ViewPoint Nest 전환 설계
+
+기존 ViewPoint(`~/viewpoint-app`, Next.js + postgres.js + drizzle)의 백엔드를 NestJS + TypeORM으로 다시 구현한다.
+프론트(Next)는 최대한 그대로 쓰고, 데이터 조회·수집·분석·브리핑을 Nest가 맡는다.
+
+## 0. 원칙
+
+- **기존 앱과 완전히 분리한다.** `~/viewpoint-app`은 읽기만 한다(코드 복사, 덤프 파일 읽기).
+  그 폴더에서 `npm install`·`next dev`·마이그레이션을 돌리지 않고, 기존 DB 컨테이너(`viewpoint-db`, 5433)에도 접속하지 않는다.
+- 이 저장소에서 만드는 것은 모두 새로 띄운다(compose 프로젝트 `viewpoint-nest`, 볼륨·포트 별도).
+- 지표 숫자는 기존 앱과 같아야 한다. 비교 테스트(5장)로 보증한다.
+
+## 1. 구성
+
+| 서비스 | 포트 | 역할 |
+|---|---|---|
+| postgres | 5434 | `viewpoint`: TypeORM 마이그레이션 + 새 파이프라인으로 채움 · `viewpoint_ref`: 기존 덤프를 복원한 기준 DB |
+| rabbitmq | 5673 · 관리 15673 | 작업 메시지 |
+| api | 4000 | HTTP API + 스케줄러(Cron) + outbox 릴레이 |
+| worker | – | 수집·finalize·브리핑·사진 미리 받기 소비자 |
+| analysis-worker | – | R(W-NOMINATE) 전용 별도 이미지 |
+| web | 3100 | 새 프론트 |
+| legacy-ref | 3200 | 비교용 기존 앱 사본(수정 금지), 테스트 때만 |
+
+```
+viewpoint-nest-app/
+├─ apps/api              Nest. 진입점 main.ts(api) · main.worker.ts · main.analysis.ts
+├─ apps/web              기존 web 사본 + 조회 함수·브리핑·사진 부분만 수정
+├─ packages/contracts    응답 타입·상수·메시지 스키마
+├─ reference/legacy-app  기존 앱 사본(수정 금지): 스냅샷 생성·화면 비교·수집 비교
+└─ docker/               compose.yml · api/analysis/web Dockerfile · 초기화 스크립트
+```
+
+## 2. 데이터 계층 (TypeORM)
+
+- 관계 데코레이터(`@ManyToOne`·`@OneToMany`)는 쓰지 않는다. 엔티티는 외래키 값을 컬럼으로만 가진다(`@Column() partyId: number`).
+- 조인은 QueryBuilder에서 엔티티와 조건을 직접 쓴다: `.innerJoin(Party, 'p', 'p.id = m.partyId')`.
+- FK 제약은 `@ForeignKey()` 데코레이터로 선언한다(관계 없이 제약만). 버전에 없으면 FK는 마이그레이션에서만 관리하고 스키마 비교는 자체 검사로 한다.
+  이유: 메타데이터에 없는 FK는 `migration:generate`가 DROP하려 한다.
+- 기존 테이블 20개 → Entity, materialized view 5개 → `@ViewEntity({ materialized: true })`.
+- `synchronize: false`. 기존 SQL 12개를 합친 `InitialSchema` 기준선 마이그레이션 하나, 이후 변경은 TypeORM 마이그레이션으로만.
+- 스키마 검사: 기준선을 적용한 DB에 `migration:generate`를 돌려 변경분이 비어야 한다(CI).
+- 조회: 목록·상세·필터·페이지는 Repository/QueryBuilder. 윈도 함수·CTE가 많은 집계는 QueryBuilder 서브쿼리, 그래도 무리면 Repository 안에서 `dataSource.query()`.
+- 쓰기: `repository.upsert`, `dataSource.transaction`/QueryRunner로 단계별 트랜잭션.
+- 새 엔티티: `Briefing`, `JobRun`, `PipelineRun`, `OutboxMessage`, `AdminUser`.
+
+## 3. 조회 API
+
+| 모듈 | 엔드포인트 | 기존 함수 |
+|---|---|---|
+| roll-calls | `GET /roll-calls`, `/roll-calls/kinds`, `/roll-calls/:id`, `/roll-calls/:id/cutline` | getRollCalls, getBillKinds, getRollCall, getCutline |
+| members | `GET /members`, `/members/:monaCd`, `/members/:monaCd/votes`, `/members/:monaCd/photo` | getMembers, getMember, getMemberVotes, (사진 중개) |
+| parties | `GET /parties`, `/parties/options`, `/parties/:id` | getParties, getPartyOptions, getParty |
+| map | `GET /map`, `/map/dividing-votes`, `/map/fits` | getVoteMap, getDividingVotes, getMapFits |
+| districts | `GET /districts/places`, `/districts`, `/districts/examples`, `/districts/search` | getPlaceOptions, getPlaceDistricts, getDistrictExamples, searchPlaces |
+| bills · committees | `GET /bills/:id`, `/committees`, `/committees/:id` | getBill, getCommittees, getCommittee |
+| stories | `GET /stories/*` | story/queries.ts 11개 |
+| quiz · stats · seo | `/quiz/data`, `/overview`, `/methodology/stats`, `/seo/sitemap-ids` | getQuizData, getOverview, getMethodologyStats, getSitemapIds |
+| briefings | `GET /briefings`, `/briefings/:week` (공개된 것만) | content/briefings |
+
+공통: DTO + `ValidationPipe`, 전역 예외 필터, 메모리 `CacheInterceptor`(1시간), Swagger, Terminus health(DB·RabbitMQ).
+
+### 사진 중개
+- 국회 이미지 서버는 브라우저 User-Agent가 없으면 400, 연결에 20초 가까이 걸릴 때가 있다.
+- `GET /members/:monaCd/photo`: UA를 붙여 원본을 받고 sharp로 폭 480px WebP로 줄여 응답. 메모리 LRU 캐시 + `Cache-Control`·`ETag`.
+- worker의 `photos.warm`이 수집 뒤 캐시를 미리 채운다. `members.photo`에는 `/members/{id}/photo`를 넣는다.
+
+## 4. 작업 처리 (RabbitMQ)
+
+라이브러리: `@golevelup/nestjs-rabbitmq` (exchange·DLX·routing key 세밀 제어).
+
+- **Outbox**: 작업 생성 시 `job_runs`와 `outbox_messages`를 한 트랜잭션에 넣고, 릴레이가 publisher confirm 뒤 발행 완료로 표시.
+- **토폴로지**: exchange `jobs`(topic). `ingest.*`·`finalize.*`·`briefing.*`·`photos.*` → worker, `analysis.*` → analysis-worker.
+  큐마다 retry 큐 3개(30초·2분·10분 TTL, 만료 시 원래 큐로 DLX), `x-attempt` 한도 초과 시 `*.dlq`.
+  prefetch: ingest 2, finalize·analysis 1.
+- **이벤트**: exchange `events`: `job.completed`, `job.failed`, `pipeline.completed`.
+- **오케스트레이터**: 이전 단계 완료 이벤트를 받아 다음 단계를 발행. 실패하면 멈추고, 관리자가 실패 단계부터 재개.
+  - daily: base → roll-calls → votes → bill-details → committees → committee-bill-details → finalize → photos.warm
+  - weekly: links → analysis(export → Rscript → ideal-points 적재) → briefing.data → briefing.draft
+- **멱등성**: `pipeline_runs(pipeline, run_key)` unique(예: `daily:2026-12-09`). 소비자는 `job_runs.status`로 끝난 메시지를 무시.
+- **스케줄러**: api의 `@nestjs/schedule` Cron은 파이프라인 생성만 한다.
+- **완료 후**: `pipeline.completed` → api 캐시 비우기 + web `/api/revalidate` 호출.
+- **관리자 API** (JWT + RolesGuard): `POST /admin/pipelines/:name`, `GET /admin/pipelines`, `GET /admin/jobs`,
+  `POST /admin/jobs/:id/retry`, `GET/PATCH /admin/briefings/:week`(초안 수정·검증·공개).
+- **analysis-worker**: Node + R + renv 이미지. 같은 코드베이스의 `main.analysis.ts`로 `analysis.*`만 소비.
+
+## 5. 프론트 변경 (apps/web 사본만)
+
+1. `lib/*queries.ts`는 시그니처를 유지하고 안쪽만 API 호출로 교체. `"use cache"`는 유지. web에서 DB 의존성 제거.
+2. 브리핑: MDX import 대신 API에서 받은 MDX 문자열을 RSC에서 렌더링(기존 MDX 컴포넌트 재사용). 기존 브리핑은 시드 마이그레이션으로 DB에.
+3. 사진: `remotePatterns`에 api 주소 추가, `public/member-photos` 의존 제거.
+4. `/api/revalidate` 라우트(비밀 토큰 확인).
+
+## 6. 테스트
+
+1. **조회 비교**: `reference/legacy-app`의 조회 함수와 새 api를 같은 `viewpoint_ref`에 붙여 스냅샷 deep-equal.
+   legacy 함수는 vitest에서 `server-only`·`next/cache`를 가짜 모듈로 alias해 Next 밖에서 실행. JSON 직렬화 후 값끼리 비교.
+2. **수집 비교**: 열린국회 API 응답을 녹화·재생하는 HTTP 계층을 두고, 같은 녹화 응답으로 기존 ingest(사본)와 새 소비자를 각각 빈 DB에서 돌려 두 DB를 비교한다.
+   `raw_responses`에는 표결 요약 3건만 있어(votes 원본은 저장하지 않음, 0단계 확인) 재생 원본으로 쓸 수 없다.
+   덤프 이후 API 데이터가 바뀌어도 영향이 없도록 기준은 덤프가 아니라 "같은 입력에 대한 기존 구현의 출력"이다. 범위는 `--limit`으로 22대 일부.
+3. **메시징**: Testcontainers(Postgres·RabbitMQ)로 재시도 지연·DLQ, 실패 시 뒤 단계 중단, Cron 중복 방지, outbox 재발행, worker 강제 종료 시 재전달.
+4. **화면 비교**: legacy-ref(3200)와 web(3100)의 sitemap URL을 크롤링해 상태 코드·본문 비교. 사진 주소·브리핑 렌더링 차이는 예외 목록.
+5. **기존 단위 테스트 이전**: cutline, quiz, party history, briefing check·week 등.
+
+## 7. 단계
+
+| # | 할 일 | 완료 기준 |
+|---|---|---|
+| 0 | 모노레포, 새 compose, legacy 사본, 덤프 → `viewpoint_ref`, `raw_responses` 범위 확인 | 기존 폴더·DB 변화 없음 |
+| 1 | Nest 골격, Entity·ViewEntity(FK 컬럼만), 기준선 마이그레이션 | 스키마 비교 통과 |
+| 2 | 조회 스냅샷 캡처 | |
+| 3 | 조회 API 모듈, 사진 중개, 브리핑 조회 | 조회 비교 통과 |
+| 4 | 프론트 전환(조회·브리핑 MDX·사진·revalidate) | 화면 비교 통과 |
+| 5 | RabbitMQ 토폴로지, outbox, JobRun·PipelineRun, 관리자 인증·API | 수동 실행·재시도 동작 |
+| 6 | ingest 단계 → 소비자, daily 파이프라인 | 수집 비교 통과 |
+| 7 | analysis-worker(R 이미지), briefing 작업·검토 흐름 | weekly 파이프라인 끝까지 동작 |
+| 8 | Cron, 완료 이벤트로 캐시 비우기·revalidate | 자동 실행 확인 |
+| 9 | Dockerfile 3개, compose, CI(서비스 컨테이너 e2e) | 새 환경 전체 기동 |

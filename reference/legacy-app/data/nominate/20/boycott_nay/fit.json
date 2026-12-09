@@ -1,0 +1,22 @@
+{
+  "age": 20,
+  "variant": "boycott_nay",
+  "dims": 1,
+  "lop": 0.025,
+  "minvotes": 20,
+  "trials": 10,
+  "weights": 0.648423,
+  "polarity": {
+    "dim1": "NTT8182Q",
+    "dim2": "GDN7894V",
+    "rule": "1차원: 마지막 소속 기준 최다 의석 정당(더불어민주당) 중앙값 쪽이 +, 그 정당의 최다 유효표 의원. 2차원: |좌표| 최대 의원"
+  },
+  "legislators": 317,
+  "rollcalls_total": 3491,
+  "rollcalls_used": 644,
+  "correctclass": 97.336716,
+  "apre": 0.897532,
+  "gmp": 0.903001,
+  "eigenvalues": [113.791, 50.214, 25.237, 8.006, 6.661, 3.99, 3.932, 3.649, 3.17, 3.021],
+  "generated_at": "2026-12-05T14:00:36+0900"
+}

@@ -1,0 +1,13 @@
+node_modules/
+.next/
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+# 기존 앱 덤프(개인 데이터 포함 가능, 저장소에 넣지 않음)
+docker/.dump/

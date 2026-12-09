@@ -1,0 +1,366 @@
+@use "@/styles/breakpoints" as bp;
+
+// 기획 글 랜딩 화면. 장마다 한 화면을 차지하고, 지금 읽는 장만 또렷하게 보인다.
+
+$text-w: 760px;
+$wide-w: 1080px;
+$ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+.landing {
+  position: relative;
+}
+
+// ---------- 장 ----------
+
+.section {
+  display: flex;
+  align-items: center;
+  min-height: calc(100svh - var(--header-h, 112px));
+  padding: var(--seed-dimension-x12) 0;
+  scroll-snap-align: start;
+  transition: opacity 0.6s ease;
+
+  @include bp.up(md) {
+    padding: var(--seed-dimension-x16) 0;
+  }
+
+  // 지금 읽는 장 말고는 흐리게 (자바스크립트가 돌 때만)
+  &[data-live]:not([data-active]) {
+    opacity: 0.22;
+  }
+
+  &[data-kind="end"] {
+    min-height: 60svh;
+    background: var(--seed-color-bg-neutral-weak);
+  }
+}
+
+.inner {
+  width: 100%;
+  max-width: $wide-w;
+  margin: 0 auto;
+  padding: 0 var(--seed-dimension-x5);
+
+  @include bp.up(md) {
+    padding: 0 var(--seed-dimension-x8);
+  }
+}
+
+.landing .chapterHead {
+  max-width: $text-w;
+  margin: 0 auto var(--seed-dimension-x8);
+
+  h2 {
+    margin: 0;
+    font-size: var(--seed-font-size-t11);
+    font-weight: var(--seed-font-weight-bold);
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+    word-break: keep-all;
+
+    @include bp.up(md) {
+      font-size: var(--seed-font-size-t13);
+    }
+  }
+}
+
+.chapterNum {
+  display: block;
+  margin-bottom: var(--seed-dimension-x2);
+  font-size: var(--seed-font-size-t5);
+  font-weight: var(--seed-font-weight-bold);
+  color: var(--seed-color-fg-brand);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.08em;
+}
+
+// 글은 가운데 한 단, 그림은 그보다 넓게
+.landing .body > * {
+  max-width: $text-w;
+  margin-inline: auto;
+}
+
+.landing .body > figure,
+.landing .body > div {
+  max-width: $wide-w;
+}
+
+// ---------- 본문 글씨 (기사형) ----------
+
+.landing .prose {
+  max-width: none;
+  font-size: var(--seed-font-size-t6);
+  line-height: 1.85;
+  letter-spacing: -0.005em;
+
+  @include bp.up(md) {
+    font-size: var(--seed-font-size-t7);
+  }
+
+  p {
+    margin-bottom: var(--seed-dimension-x6);
+  }
+
+  figure {
+    margin: var(--seed-dimension-x10) auto;
+  }
+
+  h3 {
+    font-size: var(--seed-font-size-t9);
+  }
+
+  figcaption {
+    font-size: var(--seed-font-size-t6);
+  }
+
+  table {
+    font-size: var(--seed-font-size-t5);
+  }
+
+  th {
+    font-size: var(--seed-font-size-t4);
+  }
+}
+
+// 도입 장: 첫 문단을 크게
+.landing .section[data-kind="intro"] .body > p:first-child {
+  font-size: var(--seed-font-size-t8);
+  line-height: 1.75;
+
+  @include bp.up(md) {
+    font-size: var(--seed-font-size-t10);
+  }
+}
+
+// ---------- 첫 화면 ----------
+
+.hero {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+
+  h1 {
+    margin: 0 0 var(--seed-dimension-x6);
+    font-size: clamp(2.25rem, 5.2vw, 4rem);
+    font-weight: var(--seed-font-weight-bold);
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+    word-break: keep-all;
+  }
+}
+
+
+.summary {
+  max-width: $text-w;
+  margin: 0 auto var(--seed-dimension-x6);
+  font-size: var(--seed-font-size-t7);
+  line-height: 1.7;
+  color: var(--seed-color-fg-neutral-muted);
+  word-break: keep-all;
+
+  @include bp.up(md) {
+    font-size: var(--seed-font-size-t9);
+  }
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--seed-dimension-x2);
+  margin: 0 0 var(--seed-dimension-x6);
+  padding: 0;
+  list-style: none;
+
+  li {
+    padding: var(--seed-dimension-x1) var(--seed-dimension-x3);
+    border-radius: var(--seed-radius-full);
+    background: var(--seed-color-bg-neutral-weak);
+    font-size: var(--seed-font-size-t3);
+    color: var(--seed-color-fg-neutral-muted);
+  }
+}
+
+.byline {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--seed-dimension-x1) var(--seed-dimension-x4);
+  font-size: var(--seed-font-size-t4);
+  color: var(--seed-color-fg-neutral-subtle);
+}
+
+.cue {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--seed-dimension-x1);
+  margin-top: var(--seed-dimension-x12);
+  font-size: var(--seed-font-size-t3);
+  color: var(--seed-color-fg-neutral-subtle);
+
+  &::after {
+    content: "";
+    width: 10px;
+    height: 10px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg);
+    animation: cue 1.6s ease-in-out infinite;
+  }
+}
+
+@keyframes cue {
+  0%,
+  100% {
+    transform: translateY(0) rotate(45deg);
+    opacity: 0.4;
+  }
+  50% {
+    transform: translateY(6px) rotate(45deg);
+    opacity: 1;
+  }
+}
+
+// ---------- 장 목록 (오른쪽) ----------
+
+.nav {
+  display: none;
+
+  @include bp.up(lg) {
+    display: block;
+    position: fixed;
+    top: 50%;
+    right: var(--seed-dimension-x6);
+    z-index: 5;
+    transform: translateY(-50%);
+  }
+
+  ol {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: var(--seed-dimension-x3);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  a {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: var(--seed-dimension-x2);
+    color: var(--seed-color-fg-neutral-subtle);
+    font-size: var(--seed-font-size-t3);
+
+    &[aria-current] {
+      color: var(--seed-color-fg-neutral);
+      font-weight: var(--seed-font-weight-bold);
+    }
+
+    &[aria-current] .navDot {
+      height: 20px;
+      background: var(--seed-color-fg-brand);
+    }
+
+    &:hover .navLabel {
+      opacity: 1;
+      transform: none;
+    }
+
+    // 넓은 화면에서는 지금 읽는 장 이름을 늘 보여 준다
+    @include bp.up(xl) {
+      &[aria-current] .navLabel {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  }
+}
+
+.navDot {
+  width: 4px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--seed-color-stroke-neutral-muted);
+  transition:
+    height 0.3s $ease,
+    background 0.3s;
+}
+
+.navLabel {
+  max-width: 180px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateX(6px);
+  transition:
+    opacity 0.25s,
+    transform 0.25s;
+}
+
+// ---------- 떠오르기 ----------
+// 덩어리마다 화면에 들어올 때 떠오른다 (StorySection이 data-in을 붙인다)
+
+.landing [data-in="0"] {
+  opacity: 0;
+  transform: translateY(28px);
+}
+
+.landing [data-in="1"] {
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s $ease;
+}
+
+// 첫 화면은 위에서부터 차례로
+@for $i from 1 through 8 {
+  .hero > [data-in="1"]:nth-child(#{$i}) {
+    transition-delay: #{0.05 + $i * 0.09}s;
+  }
+}
+
+// 그림 안: 표의 줄, 목록, 의석이 차례로 들어온다
+.landing figure[data-reveal="pending"] :is(tbody tr, ol > li) {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+.landing figure[data-reveal="done"] :is(tbody tr, ol > li) {
+  transition:
+    opacity 0.5s ease,
+    transform 0.5s $ease;
+}
+
+@for $i from 1 through 16 {
+  .landing figure[data-reveal="done"] :is(tbody tr, ol > li):nth-child(#{$i}) {
+    transition-delay: #{$i * 0.05}s;
+  }
+}
+
+.landing figure[data-reveal] svg circle {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.landing figure[data-reveal="pending"] svg circle {
+  opacity: 0;
+  transform: scale(0.2);
+}
+
+.landing figure[data-reveal="done"] svg circle {
+  transition:
+    opacity 0.35s ease,
+    transform 0.35s $ease;
+  transition-delay: calc(var(--i, 0) * 3ms);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .section,
+  .section * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

@@ -1,0 +1,37 @@
+@use "@/styles/breakpoints" as bp;
+
+// 모바일: 색 띠 없이 빈 자리만 둔다(오른쪽 아래 후원 단추가 본문 마지막 줄을 가리지 않게). 출처는 ☰ 메뉴 맨 아래에 있다
+.footer {
+  // 아래쪽 주소창·홈 표시줄 높이(safe-area)만큼 더 비운다
+  padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px));
+
+  @include bp.up(md) {
+    margin-top: var(--seed-dimension-x16);
+    border-top: 1px solid var(--seed-color-stroke-neutral-muted);
+    background: var(--seed-color-bg-neutral-weak);
+  }
+}
+
+.inner {
+  display: none;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: var(--seed-dimension-x6) var(--seed-dimension-x4);
+  font-size: var(--seed-font-size-t3);
+  line-height: 1.6;
+  color: var(--seed-color-fg-neutral-subtle);
+
+  @include bp.up(md) {
+    display: block;
+    padding: var(--seed-dimension-x8) var(--seed-dimension-x6);
+  }
+
+  p {
+    margin: 0 0 var(--seed-dimension-x1);
+  }
+
+  a {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+}

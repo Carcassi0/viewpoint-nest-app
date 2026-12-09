@@ -1,0 +1,125 @@
+@use "@/styles/breakpoints" as bp;
+
+.loading {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x6);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x2);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--seed-dimension-x2);
+}
+
+.filtersSearch {
+  width: min(280px, 100%);
+}
+
+.filtersCollapse {
+  flex-wrap: nowrap;
+
+  .filtersSearch {
+    flex: 1;
+    width: auto;
+  }
+
+  .filtersRest {
+    display: none;
+  }
+
+  @media (min-width: 768px) {
+    flex-wrap: wrap;
+
+    .filtersSearch {
+      flex: 0 1 280px;
+    }
+
+    .filtersButton {
+      display: none;
+    }
+
+    .filtersRest {
+      display: block;
+    }
+  }
+}
+
+.table {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+
+  > :first-child {
+    margin-bottom: var(--seed-dimension-x3);
+  }
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: var(--seed-dimension-x4);
+  border-top: 1px solid var(--seed-color-stroke-neutral-muted);
+}
+
+.cards {
+  display: grid;
+  gap: var(--seed-dimension-x3);
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.lines {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x2);
+}
+
+// 우리 지역: 왼쪽 고르기, 오른쪽 결과
+.district {
+  display: grid;
+  gap: var(--seed-dimension-x8);
+
+  @include bp.up(lg) {
+    grid-template-columns: 340px minmax(0, 1fr);
+    align-items: start;
+    gap: var(--seed-dimension-x10);
+  }
+}
+
+.districtSide {
+  display: grid;
+  gap: var(--seed-dimension-x3);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--seed-dimension-x2);
+  margin-top: var(--seed-dimension-x3);
+}
+
+// 표결 지도 밑 모형 숫자 한 줄
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--seed-dimension-x4) var(--seed-dimension-x8);
+  margin-top: var(--seed-dimension-x6);
+}

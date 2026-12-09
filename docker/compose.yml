@@ -1,0 +1,40 @@
+# 새 환경 전용. 기존 viewpoint-app의 compose(컨테이너 viewpoint-db, 5433)와 이름·볼륨·포트가 겹치지 않는다.
+name: viewpoint-nest
+
+services:
+  postgres:
+    image: postgres:17
+    container_name: viewpoint-nest-db
+    environment:
+      POSTGRES_USER: viewpoint
+      POSTGRES_PASSWORD: viewpoint
+      POSTGRES_DB: viewpoint
+    ports:
+      - "5434:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./postgres/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U viewpoint"]
+      interval: 2s
+      retries: 30
+
+  rabbitmq:
+    image: rabbitmq:4-management
+    container_name: viewpoint-nest-mq
+    environment:
+      RABBITMQ_DEFAULT_USER: viewpoint
+      RABBITMQ_DEFAULT_PASS: viewpoint
+    ports:
+      - "5673:5672"
+      - "15673:15672"
+    volumes:
+      - mqdata:/var/lib/rabbitmq
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 5s
+      retries: 30
+
+volumes:
+  pgdata:
+  mqdata:

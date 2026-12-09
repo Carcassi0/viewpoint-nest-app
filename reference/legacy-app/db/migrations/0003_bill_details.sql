@@ -1,0 +1,19 @@
+ALTER TABLE "bills" ADD COLUMN "summary" text;--> statement-breakpoint
+ALTER TABLE "bills" ADD COLUMN "proposer_kind" text;--> statement-breakpoint
+ALTER TABLE "bills" ADD COLUMN "committee_referred_at" date;--> statement-breakpoint
+ALTER TABLE "bills" ADD COLUMN "committee_presented_at" date;--> statement-breakpoint
+ALTER TABLE "bills" ADD COLUMN "committee_processed_at" date;--> statement-breakpoint
+ALTER TABLE "bills" ADD COLUMN "committee_result" text;--> statement-breakpoint
+ALTER TABLE "bills" ADD COLUMN "law_referred_at" date;--> statement-breakpoint
+ALTER TABLE "bills" ADD COLUMN "law_presented_at" date;--> statement-breakpoint
+ALTER TABLE "bills" ADD COLUMN "law_processed_at" date;--> statement-breakpoint
+ALTER TABLE "bills" ADD COLUMN "law_result" text;--> statement-breakpoint
+ALTER TABLE "bills" ADD COLUMN "plenary_presented_at" date;--> statement-breakpoint
+ALTER TABLE "bills" ADD COLUMN "plenary_resolved_at" date;--> statement-breakpoint
+ALTER TABLE "bills" ADD COLUMN "plenary_conf_name" text;--> statement-breakpoint
+ALTER TABLE "bills" ADD COLUMN "plenary_result" text;--> statement-breakpoint
+ALTER TABLE "bills" ADD COLUMN "gov_transferred_at" date;--> statement-breakpoint
+ALTER TABLE "bills" ADD COLUMN "promulgated_at" date;--> statement-breakpoint
+ALTER TABLE "bills" ADD COLUMN "promulgation_no" text;--> statement-breakpoint
+ALTER TABLE "bills" ADD COLUMN "promulgated_law_name" text;--> statement-breakpoint
+ALTER TABLE "bills" ADD COLUMN "details_fetched_at" timestamp with time zone;

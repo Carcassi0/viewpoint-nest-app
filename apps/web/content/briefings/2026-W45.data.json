@@ -1,0 +1,251 @@
+{
+  "week": "2026-W45",
+  "from": "2026-11-02",
+  "to": "2026-11-08",
+  "generatedAt": "2026-12-05T07:01:27.557Z",
+  "plenaryDays": [
+    "2026-11-05",
+    "2026-11-06"
+  ],
+  "summary": {
+    "rollCalls": 2,
+    "passed": 2,
+    "rejected": 0,
+    "contested": 2,
+    "partySplit": 1,
+    "boycottRollCalls": 2,
+    "deviations": 0,
+    "passedPct": 100,
+    "contestedPct": 100
+  },
+  "votes": [
+    {
+      "id": 6770,
+      "age": 22,
+      "billName": "지방주도성장을 위한 초광역권전략산업특구 특별위원회 구성결의안(국회운영위원장)",
+      "billKind": "결의안",
+      "committee": "국회운영위원회",
+      "date": "2026-11-05",
+      "result": "원안가결",
+      "yea": 145,
+      "nay": 10,
+      "abstain": 8,
+      "absent": 136,
+      "contested": [
+        "dissent",
+        "party_split",
+        "boycott"
+      ],
+      "deviations": 0,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 6769,
+      "age": 22,
+      "billName": "윤석열 정권 검찰청, 국가정보원, 감사원 등의 조작수사ㆍ조작기소 등 의혹의 진상규명을 위한 특별검사 임명 등에 관한 법률안(천준호의원 등 31인)",
+      "billKind": "법률안",
+      "committee": "법제사법위원회",
+      "date": "2026-11-06",
+      "result": "수정가결",
+      "yea": 168,
+      "nay": 1,
+      "abstain": 0,
+      "absent": 130,
+      "contested": [
+        "boycott"
+      ],
+      "deviations": 0,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    }
+  ],
+  "partyVotes": [
+    {
+      "rollCallId": 6769,
+      "partyName": "더불어민주당",
+      "members": 161,
+      "yea": 152,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 9,
+      "majority": "yea",
+      "boycott": false
+    },
+    {
+      "rollCallId": 6769,
+      "partyName": "국민의힘",
+      "members": 109,
+      "yea": 0,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 109,
+      "majority": null,
+      "boycott": true
+    },
+    {
+      "rollCallId": 6769,
+      "partyName": "조국혁신당",
+      "members": 12,
+      "yea": 9,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 3,
+      "majority": "yea",
+      "boycott": false
+    },
+    {
+      "rollCallId": 6769,
+      "partyName": "무소속",
+      "members": 8,
+      "yea": 3,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 5,
+      "majority": "yea",
+      "boycott": false
+    },
+    {
+      "rollCallId": 6769,
+      "partyName": "진보당",
+      "members": 4,
+      "yea": 2,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 2,
+      "majority": "yea",
+      "boycott": false
+    },
+    {
+      "rollCallId": 6769,
+      "partyName": "개혁신당",
+      "members": 3,
+      "yea": 0,
+      "nay": 1,
+      "abstain": 0,
+      "absent": 2,
+      "majority": "nay",
+      "boycott": false
+    },
+    {
+      "rollCallId": 6769,
+      "partyName": "기본소득당",
+      "members": 1,
+      "yea": 1,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 0,
+      "majority": "yea",
+      "boycott": false
+    },
+    {
+      "rollCallId": 6769,
+      "partyName": "사회민주당",
+      "members": 1,
+      "yea": 1,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 0,
+      "majority": "yea",
+      "boycott": false
+    },
+    {
+      "rollCallId": 6770,
+      "partyName": "더불어민주당",
+      "members": 161,
+      "yea": 132,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 29,
+      "majority": "yea",
+      "boycott": false
+    },
+    {
+      "rollCallId": 6770,
+      "partyName": "국민의힘",
+      "members": 109,
+      "yea": 0,
+      "nay": 10,
+      "abstain": 4,
+      "absent": 95,
+      "majority": "nay",
+      "boycott": true
+    },
+    {
+      "rollCallId": 6770,
+      "partyName": "조국혁신당",
+      "members": 12,
+      "yea": 9,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 3,
+      "majority": "yea",
+      "boycott": false
+    },
+    {
+      "rollCallId": 6770,
+      "partyName": "무소속",
+      "members": 8,
+      "yea": 3,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 5,
+      "majority": "yea",
+      "boycott": false
+    },
+    {
+      "rollCallId": 6770,
+      "partyName": "진보당",
+      "members": 4,
+      "yea": 0,
+      "nay": 0,
+      "abstain": 3,
+      "absent": 1,
+      "majority": null,
+      "boycott": false
+    },
+    {
+      "rollCallId": 6770,
+      "partyName": "개혁신당",
+      "members": 3,
+      "yea": 0,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 3,
+      "majority": null,
+      "boycott": false
+    },
+    {
+      "rollCallId": 6770,
+      "partyName": "기본소득당",
+      "members": 1,
+      "yea": 0,
+      "nay": 0,
+      "abstain": 1,
+      "absent": 0,
+      "majority": null,
+      "boycott": false
+    },
+    {
+      "rollCallId": 6770,
+      "partyName": "사회민주당",
+      "members": 1,
+      "yea": 1,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 0,
+      "majority": "yea",
+      "boycott": false
+    }
+  ],
+  "deviators": [],
+  "boycotts": [
+    {
+      "partyName": "국민의힘",
+      "rollCalls": 2
+    }
+  ],
+  "promulgated": []
+}

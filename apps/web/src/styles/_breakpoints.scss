@@ -1,0 +1,22 @@
+@use "sass:map";
+
+// SEED Design과 같은 기준점 (mobile-first, min-width)
+// https://seed-design.io/react/components/concepts/responsive-design
+$breakpoints: (
+  sm: 480px,
+  md: 768px,
+  lg: 1280px,
+  xl: 1440px,
+);
+
+@mixin up($name) {
+  @media (min-width: map.get($breakpoints, $name)) {
+    @content;
+  }
+}
+
+@mixin down($name) {
+  @media (max-width: calc(#{map.get($breakpoints, $name)} - 0.02px)) {
+    @content;
+  }
+}

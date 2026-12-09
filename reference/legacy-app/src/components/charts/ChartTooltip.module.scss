@@ -1,0 +1,40 @@
+// SEED Help Bubble Tooltip과 비슷한 톤: 반전 배경 + 작은 글자
+.tooltip {
+  min-width: 140px;
+  padding: var(--seed-dimension-x2_5) var(--seed-dimension-x3);
+  border-radius: var(--seed-radius-r2);
+  background: var(--seed-color-bg-neutral-inverted);
+  color: var(--seed-color-fg-neutral-inverted);
+  font-size: var(--seed-font-size-t3);
+  box-shadow: 0 4px 16px var(--seed-color-palette-static-black-alpha-200);
+}
+
+.title {
+  margin-bottom: var(--seed-dimension-x1_5);
+  font-weight: var(--seed-font-weight-bold);
+}
+
+.list {
+  display: grid;
+  gap: var(--seed-dimension-x1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 10px 1fr auto;
+  align-items: center;
+  gap: var(--seed-dimension-x2);
+}
+
+.swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+
+.value {
+  font-weight: var(--seed-font-weight-medium);
+}

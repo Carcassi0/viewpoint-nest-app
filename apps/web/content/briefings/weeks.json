@@ -1,0 +1,67 @@
+[
+  {
+    "week": "2026-W48",
+    "rollCalls": 0,
+    "plenaryDays": []
+  },
+  {
+    "week": "2026-W47",
+    "rollCalls": 5,
+    "plenaryDays": [
+      "2026-11-19",
+      "2026-11-20"
+    ]
+  },
+  {
+    "week": "2026-W46",
+    "rollCalls": 0,
+    "plenaryDays": []
+  },
+  {
+    "week": "2026-W45",
+    "rollCalls": 2,
+    "plenaryDays": [
+      "2026-11-05",
+      "2026-11-06"
+    ]
+  },
+  {
+    "week": "2026-W44",
+    "rollCalls": 0,
+    "plenaryDays": []
+  },
+  {
+    "week": "2026-W43",
+    "rollCalls": 0,
+    "plenaryDays": []
+  },
+  {
+    "week": "2026-W42",
+    "rollCalls": 0,
+    "plenaryDays": []
+  },
+  {
+    "week": "2026-W41",
+    "rollCalls": 0,
+    "plenaryDays": []
+  },
+  {
+    "week": "2026-W40",
+    "rollCalls": 64,
+    "plenaryDays": [
+      "2026-10-01"
+    ]
+  },
+  {
+    "week": "2026-W39",
+    "rollCalls": 0,
+    "plenaryDays": []
+  },
+  {
+    "week": "2026-W38",
+    "rollCalls": 70,
+    "plenaryDays": [
+      "2026-09-17"
+    ]
+  }
+]
