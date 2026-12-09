@@ -1,0 +1,3204 @@
+{
+  "version": 1,
+  "status": "draft",
+  "items": [
+    {
+      "rollCall": 8143,
+      "title": "이사의 주주 충실의무",
+      "topic": "기업",
+      "statement": "회사 이사가 회사뿐 아니라 주주 전체의 이익도 지키고 공평하게 대하도록 법에 적어요. 큰 상장회사는 온라인 주주총회도 함께 열어야 해요.",
+      "pro": "소액주주의 권리를 지키고 기업 경영을 더 투명하게 만들 수 있어요.",
+      "con": "소송 걱정 때문에 이사가 과감한 경영 판단을 하기 어려워질 수 있어요.",
+      "id": 8143,
+      "billName": "상법 일부개정법률안(대안)(법제사법위원장)",
+      "date": "2025-03-13",
+      "result": "원안가결",
+      "yea": 186,
+      "nay": 91,
+      "abstain": 3,
+      "absent": 20,
+      "parties": [
+        {
+          "partyId": 25,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 167,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 3
+        },
+        {
+          "partyId": 34,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 2,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 1
+        },
+        {
+          "partyId": 39,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 12,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 0
+        },
+        {
+          "partyId": 40,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 2,
+          "nay": 0,
+          "abstain": 1,
+          "absent": 0
+        },
+        {
+          "partyId": 9,
+          "majority": "nay",
+          "boycott": false,
+          "yea": 0,
+          "nay": 91,
+          "abstain": 2,
+          "absent": 15
+        }
+      ]
+    },
+    {
+      "rollCall": 8434,
+      "title": "상속세·증여세 인하",
+      "topic": "세금",
+      "statement": "상속세·증여세 최고세율을 50%에서 40%로 낮추고, 자녀 한 명당 상속 공제를 5천만 원에서 5억 원으로 늘리는 정부 법안이에요.",
+      "pro": "물가와 집값이 오른 만큼 세 부담을 덜고, 기업 승계를 쉽게 할 수 있어요.",
+      "con": "재산이 많은 사람의 세금이 크게 줄어 세수가 줄고 불평등이 커질 수 있어요.",
+      "id": 8434,
+      "billName": "상속세 및 증여세법 일부개정법률안(정부)",
+      "date": "2024-12-10",
+      "result": "부결",
+      "yea": 97,
+      "nay": 181,
+      "abstain": 3,
+      "absent": 19,
+      "parties": [
+        {
+          "partyId": 25,
+          "majority": "nay",
+          "boycott": false,
+          "yea": 0,
+          "nay": 165,
+          "abstain": 1,
+          "absent": 4
+        },
+        {
+          "partyId": 34,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 3,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 0
+        },
+        {
+          "partyId": 39,
+          "majority": "nay",
+          "boycott": false,
+          "yea": 0,
+          "nay": 10,
+          "abstain": 0,
+          "absent": 2
+        },
+        {
+          "partyId": 40,
+          "majority": "nay",
+          "boycott": false,
+          "yea": 0,
+          "nay": 3,
+          "abstain": 0,
+          "absent": 0
+        },
+        {
+          "partyId": 9,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 93,
+          "nay": 0,
+          "abstain": 2,
+          "absent": 13
+        }
+      ]
+    },
+    {
+      "rollCall": 8441,
+      "title": "금융투자소득세 폐지",
+      "topic": "세금",
+      "statement": "주식·펀드로 번 소득에 매기기로 했던 금융투자소득세를 시행 전에 없애고, 회사가 주는 출산지원금에는 세금을 매기지 않는 정부 법안이에요.",
+      "pro": "투자자 부담을 줄이고 국내 주식시장에서 돈이 빠져나가는 것을 막을 수 있어요.",
+      "con": "소득이 있는 곳에 세금이 있다는 원칙에 어긋나고, 혜택이 큰손 투자자에게 몰려요.",
+      "id": 8441,
+      "billName": "소득세법 일부개정법률안(정부)",
+      "date": "2024-12-10",
+      "result": "원안가결",
+      "yea": 204,
+      "nay": 33,
+      "abstain": 37,
+      "absent": 26,
+      "parties": [
+        {
+          "partyId": 25,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 106,
+          "nay": 15,
+          "abstain": 35,
+          "absent": 14
+        },
+        {
+          "partyId": 34,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 3,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 0
+        },
+        {
+          "partyId": 39,
+          "majority": "nay",
+          "boycott": false,
+          "yea": 0,
+          "nay": 11,
+          "abstain": 0,
+          "absent": 1
+        },
+        {
+          "partyId": 40,
+          "majority": "nay",
+          "boycott": false,
+          "yea": 0,
+          "nay": 3,
+          "abstain": 0,
+          "absent": 0
+        },
+        {
+          "partyId": 9,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 95,
+          "nay": 1,
+          "abstain": 1,
+          "absent": 11
+        }
+      ]
+    },
+    {
+      "rollCall": 8481,
+      "title": "쌀값 안정 의무화",
+      "topic": "농업",
+      "statement": "쌀값이 기준가격보다 떨어지면 정부가 농민에게 차액을 주고, 쌀값이 크게 흔들리면 남는 쌀을 사들이는 등 대응하도록 해요.",
+      "pro": "농가 소득을 안정시키고 식량안보를 지킬 수 있어요.",
+      "con": "쌀이 계속 남게 만들고 나라 재정 부담이 커질 수 있어요.",
+      "id": 8481,
+      "billName": "양곡관리법 일부개정법률안(대안)(농림축산식품해양수산위원장)",
+      "date": "2024-11-28",
+      "result": "원안가결",
+      "yea": 171,
+      "nay": 83,
+      "abstain": 1,
+      "absent": 45,
+      "parties": [
+        {
+          "partyId": 25,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 153,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 17
+        },
+        {
+          "partyId": 34,
+          "majority": "nay",
+          "boycott": false,
+          "yea": 0,
+          "nay": 3,
+          "abstain": 0,
+          "absent": 0
+        },
+        {
+          "partyId": 39,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 12,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 0
+        },
+        {
+          "partyId": 40,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 3,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 0
+        },
+        {
+          "partyId": 9,
+          "majority": "nay",
+          "boycott": false,
+          "yea": 0,
+          "nay": 80,
+          "abstain": 1,
+          "absent": 27
+        }
+      ]
+    },
+    {
+      "rollCall": 7895,
+      "title": "국민연금공단 노동이사",
+      "topic": "노동",
+      "statement": "국민연금공단 이사회에 공단 직원 대표를 이사로 넣도록 해요.",
+      "pro": "경영을 투명하게 하고 현장 의견을 의사결정에 반영할 수 있어요.",
+      "con": "국민 노후 자금을 다루는 기관의 결정이 직원 이해관계에 영향받을 수 있어요.",
+      "id": 7895,
+      "billName": "국민연금법 일부개정법률안(이수진의원 등 12인)",
+      "date": "2025-10-26",
+      "result": "수정가결",
+      "yea": 199,
+      "nay": 42,
+      "abstain": 18,
+      "absent": 39,
+      "parties": [
+        {
+          "partyId": 25,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 147,
+          "nay": 0,
+          "abstain": 2,
+          "absent": 17
+        },
+        {
+          "partyId": 34,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 3,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 0
+        },
+        {
+          "partyId": 39,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 11,
+          "nay": 0,
+          "abstain": 1,
+          "absent": 0
+        },
+        {
+          "partyId": 40,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 4,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 0
+        },
+        {
+          "partyId": 9,
+          "majority": "nay",
+          "boycott": false,
+          "yea": 28,
+          "nay": 42,
+          "abstain": 15,
+          "absent": 22
+        }
+      ]
+    },
+    {
+      "rollCall": 8396,
+      "title": "TV 수신료 통합 징수",
+      "topic": "방송",
+      "statement": "TV 수신료를 전기요금과 함께 걷을 수 있도록 법에 정해요.",
+      "pro": "징수 비용을 줄이고 공영방송 재원을 안정적으로 지킬 수 있어요.",
+      "con": "TV를 보지 않는 사람도 사실상 내게 되고, 따로 낼지 고를 수 없어요.",
+      "id": 8396,
+      "billName": "방송법 일부개정법률안(김현의원 등 17인)",
+      "date": "2024-12-26",
+      "result": "수정가결",
+      "yea": 161,
+      "nay": 94,
+      "abstain": 6,
+      "absent": 39,
+      "parties": [
+        {
+          "partyId": 25,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 144,
+          "nay": 0,
+          "abstain": 3,
+          "absent": 23
+        },
+        {
+          "partyId": 34,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 1,
+          "nay": 0,
+          "abstain": 2,
+          "absent": 0
+        },
+        {
+          "partyId": 39,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 10,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 2
+        },
+        {
+          "partyId": 40,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 2,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 1
+        },
+        {
+          "partyId": 9,
+          "majority": "nay",
+          "boycott": false,
+          "yea": 0,
+          "nay": 94,
+          "abstain": 1,
+          "absent": 13
+        }
+      ]
+    },
+    {
+      "rollCall": 7939,
+      "title": "지역사랑상품권 국비 지원",
+      "topic": "지역경제",
+      "statement": "지역사랑상품권에 대한 나라의 지원을 '할 수 있다'에서 '해야 한다'로 바꾸고, 해마다 국비 예산을 반영하도록 해요.",
+      "pro": "동네 가게와 지역경제를 꾸준히 도울 수 있어요.",
+      "con": "해마다 나랏돈을 의무로 써야 하고, 효과에 비해 비용이 크다는 지적이 있어요.",
+      "id": 7939,
+      "billName": "지역사랑상품권 이용 활성화에 관한 법률 일부개정법률안(대안)(행정안전위원장)",
+      "date": "2025-08-04",
+      "result": "원안가결",
+      "yea": 161,
+      "nay": 61,
+      "abstain": 14,
+      "absent": 62,
+      "parties": [
+        {
+          "partyId": 25,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 141,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 26
+        },
+        {
+          "partyId": 34,
+          "majority": "nay",
+          "boycott": false,
+          "yea": 0,
+          "nay": 3,
+          "abstain": 0,
+          "absent": 0
+        },
+        {
+          "partyId": 39,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 11,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 1
+        },
+        {
+          "partyId": 40,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 4,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 0
+        },
+        {
+          "partyId": 9,
+          "majority": "nay",
+          "boycott": false,
+          "yea": 0,
+          "nay": 58,
+          "abstain": 14,
+          "absent": 35
+        }
+      ]
+    },
+    {
+      "rollCall": 8300,
+      "title": "국가범죄 공소시효 배제",
+      "topic": "사법",
+      "statement": "국가 권력이 저지른 고문·살인 같은 반인권적 범죄는 공소시효 없이 처벌할 수 있게 하고, 피해자의 손해배상 청구 기한도 없애요.",
+      "pro": "국가 폭력이 되풀이되지 않게 하고 피해자의 권리를 지킬 수 있어요.",
+      "con": "시효 제도의 원칙과 맞지 않고, 오래된 사건은 증거가 부족해 공정한 재판이 어려울 수 있어요.",
+      "id": 8300,
+      "billName": "반인권적 국가범죄의 시효 등에 관한 특례법안(대안)(법제사법위원장)",
+      "date": "2024-12-31",
+      "result": "원안가결",
+      "yea": 179,
+      "nay": 105,
+      "abstain": 5,
+      "absent": 11,
+      "parties": [
+        {
+          "partyId": 25,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 160,
+          "nay": 1,
+          "abstain": 2,
+          "absent": 7
+        },
+        {
+          "partyId": 34,
+          "majority": "nay",
+          "boycott": false,
+          "yea": 0,
+          "nay": 3,
+          "abstain": 0,
+          "absent": 0
+        },
+        {
+          "partyId": 39,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 12,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 0
+        },
+        {
+          "partyId": 40,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 3,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 0
+        },
+        {
+          "partyId": 9,
+          "majority": "nay",
+          "boycott": false,
+          "yea": 1,
+          "nay": 101,
+          "abstain": 3,
+          "absent": 3
+        }
+      ]
+    },
+    {
+      "rollCall": 8378,
+      "title": "AI 디지털교과서",
+      "topic": "교육",
+      "statement": "AI 디지털교과서를 교과서가 아닌 '교육 자료'로 정해, 학교가 학교운영위원회 심의를 거쳐 쓸지 고르게 해요.",
+      "pro": "충분히 검증되지 않은 디지털 교재를 한꺼번에 들이는 것을 막고 학교가 고를 수 있어요.",
+      "con": "디지털 교육 전환이 늦어지고, 이미 준비한 학교 현장에 혼란이 생길 수 있어요.",
+      "id": 8378,
+      "billName": "초·중등교육법 일부개정법률안(대안)(교육위원장)",
+      "date": "2024-12-26",
+      "result": "원안가결",
+      "yea": 178,
+      "nay": 93,
+      "abstain": 5,
+      "absent": 24,
+      "parties": [
+        {
+          "partyId": 25,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 158,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 12
+        },
+        {
+          "partyId": 34,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 1,
+          "nay": 0,
+          "abstain": 2,
+          "absent": 0
+        },
+        {
+          "partyId": 39,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 9,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 3
+        },
+        {
+          "partyId": 40,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 3,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 0
+        },
+        {
+          "partyId": 9,
+          "majority": "nay",
+          "boycott": false,
+          "yea": 3,
+          "nay": 93,
+          "abstain": 3,
+          "absent": 9
+        }
+      ]
+    },
+    {
+      "rollCall": 8077,
+      "title": "의료인력 수급추계위원회",
+      "topic": "보건",
+      "statement": "의사 등 보건의료 인력이 얼마나 필요한지 전문가 위원회가 추계하도록 법적 근거를 만들어요.",
+      "pro": "의대 정원 같은 결정을 과학적 근거와 사회적 합의로 정할 수 있어요.",
+      "con": "위원회가 특정 직역 중심으로 꾸려지면 공익보다 이해관계가 반영될 수 있어요.",
+      "id": 8077,
+      "billName": "보건의료기본법 일부개정법률안(대안)(보건복지위원장)",
+      "date": "2025-04-02",
+      "result": "원안가결",
+      "yea": 246,
+      "nay": 12,
+      "abstain": 8,
+      "absent": 34,
+      "parties": [
+        {
+          "partyId": 25,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 163,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 7
+        },
+        {
+          "partyId": 34,
+          "majority": "nay",
+          "boycott": false,
+          "yea": 0,
+          "nay": 3,
+          "abstain": 0,
+          "absent": 0
+        },
+        {
+          "partyId": 39,
+          "majority": "nay",
+          "boycott": false,
+          "yea": 1,
+          "nay": 9,
+          "abstain": 1,
+          "absent": 1
+        },
+        {
+          "partyId": 40,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 2,
+          "nay": 0,
+          "abstain": 1,
+          "absent": 0
+        },
+        {
+          "partyId": 9,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 78,
+          "nay": 0,
+          "abstain": 5,
+          "absent": 25
+        }
+      ]
+    },
+    {
+      "rollCall": 7015,
+      "title": "토지거래허가구역 지정 권한",
+      "topic": "부동산",
+      "statement": "투기 우려가 있다고 보면 국토교통부 장관이 한 시·도 안의 지역도 토지거래허가구역으로 지정할 수 있게 해요.",
+      "pro": "부동산 시장이 흔들릴 때 정부가 빠르게 대응할 수 있어요.",
+      "con": "지방자치단체의 권한이 줄고, 재산권을 제한하는 범위가 넓어질 수 있어요.",
+      "id": 7015,
+      "billName": "부동산 거래신고 등에 관한 법률 일부개정법률안(천준호의원 등 11인)",
+      "date": "2026-08-20",
+      "result": "수정가결",
+      "yea": 125,
+      "nay": 54,
+      "abstain": 2,
+      "absent": 118,
+      "parties": [
+        {
+          "partyId": 25,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 107,
+          "nay": 0,
+          "abstain": 1,
+          "absent": 53
+        },
+        {
+          "partyId": 34,
+          "majority": "nay",
+          "boycott": false,
+          "yea": 0,
+          "nay": 2,
+          "abstain": 0,
+          "absent": 1
+        },
+        {
+          "partyId": 39,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 10,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 2
+        },
+        {
+          "partyId": 40,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 4,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 0
+        },
+        {
+          "partyId": 9,
+          "majority": "nay",
+          "boycott": false,
+          "yea": 0,
+          "nay": 52,
+          "abstain": 1,
+          "absent": 56
+        }
+      ]
+    },
+    {
+      "rollCall": 6993,
+      "title": "사회연대경제기본법",
+      "topic": "사회적경제",
+      "statement": "사회적기업·협동조합 같은 사회연대경제 조직을 한데 모아 지원할 수 있도록 기본법을 만들어요.",
+      "pro": "흩어진 지원을 모아 사회 문제를 푸는 기업을 키울 수 있어요.",
+      "con": "특정 조직에 나랏돈이 쏠리고 일반 기업과의 형평성 문제가 생길 수 있어요.",
+      "id": 6993,
+      "billName": "사회연대경제기본법안(대안)(행정안전위원장)",
+      "date": "2026-08-20",
+      "result": "원안가결",
+      "yea": 144,
+      "nay": 25,
+      "abstain": 12,
+      "absent": 118,
+      "parties": [
+        {
+          "partyId": 25,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 119,
+          "nay": 0,
+          "abstain": 1,
+          "absent": 41
+        },
+        {
+          "partyId": 34,
+          "majority": "nay",
+          "boycott": false,
+          "yea": 0,
+          "nay": 2,
+          "abstain": 0,
+          "absent": 1
+        },
+        {
+          "partyId": 39,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 11,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 1
+        },
+        {
+          "partyId": 40,
+          "majority": "yea",
+          "boycott": false,
+          "yea": 4,
+          "nay": 0,
+          "abstain": 0,
+          "absent": 0
+        },
+        {
+          "partyId": 9,
+          "majority": "nay",
+          "boycott": false,
+          "yea": 5,
+          "nay": 22,
+          "abstain": 11,
+          "absent": 71
+        }
+      ]
+    }
+  ],
+  "parties": [
+    {
+      "id": 25,
+      "name": "더불어민주당",
+      "color": "#152484",
+      "logo": "/party-logos/democratic.svg"
+    },
+    {
+      "id": 34,
+      "name": "개혁신당",
+      "color": "#FF7210",
+      "logo": "/party-logos/reform.svg"
+    },
+    {
+      "id": 39,
+      "name": "조국혁신당",
+      "color": "#0073CF",
+      "logo": "/party-logos/rebuilding-korea.svg"
+    },
+    {
+      "id": 40,
+      "name": "진보당",
+      "color": "#D6001C",
+      "logo": "/party-logos/progressive.svg"
+    },
+    {
+      "id": 9,
+      "name": "국민의힘",
+      "color": "#E61E2B",
+      "logo": "/party-logos/people-power.svg"
+    }
+  ],
+  "members": [
+    {
+      "monaCd": "TQP7167T",
+      "name": "김건",
+      "photo": "/member-photos/TQP7167T.webp",
+      "district": "비례대표",
+      "partyId": 9,
+      "choices": "nyynynnnnyxx"
+    },
+    {
+      "monaCd": "5N65159P",
+      "name": "김윤",
+      "photo": "/member-photos/5N65159P.webp",
+      "district": "비례대표",
+      "partyId": 25,
+      "choices": "ynaxyyyyyyxx"
+    },
+    {
+      "monaCd": "7YL9580G",
+      "name": "김현",
+      "photo": "/member-photos/7YL9580G.webp",
+      "district": "경기 안산시을",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyxy"
+    },
+    {
+      "monaCd": "4019850M",
+      "name": "박정",
+      "photo": "/member-photos/4019850M.webp",
+      "district": "경기 파주시을",
+      "partyId": 25,
+      "choices": "ynyxyyyyyyyy"
+    },
+    {
+      "monaCd": "2KM3589W",
+      "name": "손솔",
+      "photo": "/member-photos/2KM3589W.webp",
+      "district": "비례대표",
+      "partyId": 40,
+      "choices": "----y-y---yy"
+    },
+    {
+      "monaCd": "FU53642G",
+      "name": "허영",
+      "photo": "/member-photos/FU53642G.webp",
+      "district": "강원 춘천시철원군화천군양구군갑",
+      "partyId": 25,
+      "choices": "ynyxyyyyyyyy"
+    },
+    {
+      "monaCd": "0VU8517U",
+      "name": "황희",
+      "photo": "/member-photos/0VU8517U.webp",
+      "district": "서울 양천구갑",
+      "partyId": 25,
+      "choices": "yayxyxxyxyxx"
+    },
+    {
+      "monaCd": "T2T8225E",
+      "name": "강경숙",
+      "photo": "/member-photos/T2T8225E.webp",
+      "district": "비례대표",
+      "partyId": 39,
+      "choices": "ynnyayyyynyy"
+    },
+    {
+      "monaCd": "L2I9861C",
+      "name": "강대식",
+      "photo": "/member-photos/L2I9861C.webp",
+      "district": "대구 동구군위군을",
+      "partyId": 9,
+      "choices": "nyxnaxnnnyxx"
+    },
+    {
+      "monaCd": "8P37634C",
+      "name": "강득구",
+      "photo": "/member-photos/8P37634C.webp",
+      "district": "경기 안양시만안구",
+      "partyId": 25,
+      "choices": "xnayyyyyyyyy"
+    },
+    {
+      "monaCd": "9901388T",
+      "name": "강명구",
+      "photo": "/member-photos/9901388T.webp",
+      "district": "경북 구미시을",
+      "partyId": 9,
+      "choices": "nxxnynnnxynx"
+    },
+    {
+      "monaCd": "GX22581L",
+      "name": "강민국",
+      "photo": "/member-photos/GX22581L.webp",
+      "district": "경남 진주시을",
+      "partyId": 9,
+      "choices": "nyyxnxxnnxxn"
+    },
+    {
+      "monaCd": "NQO7187X",
+      "name": "강선영",
+      "photo": "/member-photos/NQO7187X.webp",
+      "district": "비례대표",
+      "partyId": 9,
+      "choices": "nyynnnxnnynx"
+    },
+    {
+      "monaCd": "MNZ4401T",
+      "name": "강선우",
+      "photo": "/member-photos/MNZ4401T.webp",
+      "district": "서울 강서구갑",
+      "partyId": 1,
+      "choices": "ynyyxyxyyyxx"
+    },
+    {
+      "monaCd": "42K7317Y",
+      "name": "강승규",
+      "photo": "/member-photos/42K7317Y.webp",
+      "district": "충남 홍성군예산군",
+      "partyId": 9,
+      "choices": "nyyxynannxxx"
+    },
+    {
+      "monaCd": "5KV96424",
+      "name": "강준현",
+      "photo": "/member-photos/5KV96424.webp",
+      "district": "세종특별자치시을",
+      "partyId": 25,
+      "choices": "xnyyyyxyyyxx"
+    },
+    {
+      "monaCd": "HS39431V",
+      "name": "고동진",
+      "photo": "/member-photos/HS39431V.webp",
+      "district": "서울 강남구병",
+      "partyId": 9,
+      "choices": "nyynnnnnnyxx"
+    },
+    {
+      "monaCd": "WCD5518S",
+      "name": "고민정",
+      "photo": "/member-photos/WCD5518S.webp",
+      "district": "서울 광진구을",
+      "partyId": 25,
+      "choices": "ynayyyyyyyxx"
+    },
+    {
+      "monaCd": "REG96285",
+      "name": "곽규택",
+      "photo": "/member-photos/REG96285.webp",
+      "district": "부산 서구동구",
+      "partyId": 9,
+      "choices": "nxynnnnnnyna"
+    },
+    {
+      "monaCd": "FIE6569O",
+      "name": "곽상언",
+      "photo": "/member-photos/FIE6569O.webp",
+      "district": "서울 종로구",
+      "partyId": 25,
+      "choices": "ynayxxyxyyxx"
+    },
+    {
+      "monaCd": "7469929V",
+      "name": "구자근",
+      "photo": "/member-photos/7469929V.webp",
+      "district": "경북 구미시갑",
+      "partyId": 9,
+      "choices": "nyyxxnxnnyxx"
+    },
+    {
+      "monaCd": "LG63087O",
+      "name": "권영세",
+      "photo": "/member-photos/LG63087O.webp",
+      "district": "서울 용산구",
+      "partyId": 9,
+      "choices": "nxyxynxnnyxx"
+    },
+    {
+      "monaCd": "LYY5513O",
+      "name": "권영진",
+      "photo": "/member-photos/LYY5513O.webp",
+      "district": "대구 달서구병",
+      "partyId": 9,
+      "choices": "ayyxanxanyny"
+    },
+    {
+      "monaCd": "C7E79345",
+      "name": "권칠승",
+      "photo": "/member-photos/C7E79345.webp",
+      "district": "경기 화성시병",
+      "partyId": 25,
+      "choices": "ynyyyxyyyyxx"
+    },
+    {
+      "monaCd": "EFU76868",
+      "name": "권향엽",
+      "photo": "/member-photos/EFU76868.webp",
+      "district": "전남광주통합특별시 순천시광양시곡성군구례군을",
+      "partyId": 25,
+      "choices": "ynayayyyyyyy"
+    },
+    {
+      "monaCd": "X1K3667J",
+      "name": "김교흥",
+      "photo": "/member-photos/X1K3667J.webp",
+      "district": "인천 서구갑",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyxx"
+    },
+    {
+      "monaCd": "HE08888N",
+      "name": "김기웅",
+      "photo": "/member-photos/HE08888N.webp",
+      "district": "대구 중구남구",
+      "partyId": 9,
+      "choices": "nyynannnnxxx"
+    },
+    {
+      "monaCd": "3CC88975",
+      "name": "김기표",
+      "photo": "/member-photos/3CC88975.webp",
+      "district": "경기 부천시을",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "X7I4680R",
+      "name": "김기현",
+      "photo": "/member-photos/X7I4680R.webp",
+      "district": "울산 남구을",
+      "partyId": 9,
+      "choices": "xyyxynxnnynn"
+    },
+    {
+      "monaCd": "QHL3248U",
+      "name": "김남국",
+      "photo": "/member-photos/QHL3248U.webp",
+      "district": "경기 안산시갑",
+      "partyId": 25,
+      "choices": "----------yy"
+    },
+    {
+      "monaCd": "IUX1829H",
+      "name": "김남근",
+      "photo": "/member-photos/IUX1829H.webp",
+      "district": "서울 성북구을",
+      "partyId": 25,
+      "choices": "ynnyyyyyyyyy"
+    },
+    {
+      "monaCd": "SKP6181Y",
+      "name": "김남준",
+      "photo": "/member-photos/SKP6181Y.webp",
+      "district": "인천 계양구을",
+      "partyId": 25,
+      "choices": "----------yy"
+    },
+    {
+      "monaCd": "NXB3178C",
+      "name": "김남희",
+      "photo": "/member-photos/NXB3178C.webp",
+      "district": "경기 광명시을",
+      "partyId": 25,
+      "choices": "ynayyyyyyyyy"
+    },
+    {
+      "monaCd": "ANS8383S",
+      "name": "김대식",
+      "photo": "/member-photos/ANS8383S.webp",
+      "district": "부산 사상구",
+      "partyId": 9,
+      "choices": "nyynynxnnxnx"
+    },
+    {
+      "monaCd": "LH97552Q",
+      "name": "김도읍",
+      "photo": "/member-photos/LH97552Q.webp",
+      "district": "부산 강서구",
+      "partyId": 9,
+      "choices": "nyynynnnnynx"
+    },
+    {
+      "monaCd": "MIS62075",
+      "name": "김동아",
+      "photo": "/member-photos/MIS62075.webp",
+      "district": "서울 서대문구갑",
+      "partyId": 25,
+      "choices": "ynnyyyyyyyyy"
+    },
+    {
+      "monaCd": "86R9476S",
+      "name": "김문수",
+      "photo": "/member-photos/86R9476S.webp",
+      "district": "전남광주통합특별시 순천시광양시곡성군구례군갑",
+      "partyId": 25,
+      "choices": "yxxyyxyyxyyy"
+    },
+    {
+      "monaCd": "3BC6890E",
+      "name": "김미애",
+      "photo": "/member-photos/3BC6890E.webp",
+      "district": "부산 해운대구을",
+      "partyId": 9,
+      "choices": "nyynxnnnnynx"
+    },
+    {
+      "monaCd": "MLH1404S",
+      "name": "김민석",
+      "photo": "/member-photos/MLH1404S.webp",
+      "district": "서울 영등포구을",
+      "partyId": 25,
+      "choices": "ynyyxyxyyyxx"
+    },
+    {
+      "monaCd": "TCP9838Y",
+      "name": "김민전",
+      "photo": "/member-photos/TCP9838Y.webp",
+      "district": "비례대표",
+      "partyId": 9,
+      "choices": "nyynnnnnnxxa"
+    },
+    {
+      "monaCd": "8Q88373R",
+      "name": "김병기",
+      "photo": "/member-photos/8Q88373R.webp",
+      "district": "서울 동작구갑",
+      "partyId": 1,
+      "choices": "ynyxyxxyyyxx"
+    },
+    {
+      "monaCd": "GF286398",
+      "name": "김병주",
+      "photo": "/member-photos/GF286398.webp",
+      "district": "경기 남양주시을",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "VDN5593C",
+      "name": "김상욱",
+      "photo": "/member-photos/VDN5593C.webp",
+      "district": "울산 남구갑",
+      "partyId": 25,
+      "choices": "xxnxyayyyy--"
+    },
+    {
+      "monaCd": "1Y73132H",
+      "name": "김상훈",
+      "photo": "/member-photos/1Y73132H.webp",
+      "district": "대구 서구",
+      "partyId": 9,
+      "choices": "nyxnyxxxxynx"
+    },
+    {
+      "monaCd": "ZYP7962W",
+      "name": "김석기",
+      "photo": "/member-photos/ZYP7962W.webp",
+      "district": "경북 경주시",
+      "partyId": 9,
+      "choices": "nyyxxnxnnynx"
+    },
+    {
+      "monaCd": "JNL7001A",
+      "name": "김선교",
+      "photo": "/member-photos/JNL7001A.webp",
+      "district": "경기 여주시양평군",
+      "partyId": 9,
+      "choices": "nyynnnnnnyxx"
+    },
+    {
+      "monaCd": "7GW5372Y",
+      "name": "김선민",
+      "photo": "/member-photos/7GW5372Y.webp",
+      "district": "비례대표",
+      "partyId": 39,
+      "choices": "ynnyyxyyxnxy"
+    },
+    {
+      "monaCd": "DOZ1588B",
+      "name": "김성범",
+      "photo": "/member-photos/DOZ1588B.webp",
+      "district": "제주 서귀포시",
+      "partyId": 25,
+      "choices": "----------yy"
+    },
+    {
+      "monaCd": "9D939735",
+      "name": "김성원",
+      "photo": "/member-photos/9D939735.webp",
+      "district": "경기 동두천시양주시연천군을",
+      "partyId": 9,
+      "choices": "nxxnxnannxxx"
+    },
+    {
+      "monaCd": "XSP20229",
+      "name": "김성환",
+      "photo": "/member-photos/XSP20229.webp",
+      "district": "서울 노원구을",
+      "partyId": 25,
+      "choices": "ynnyxyxyyyxx"
+    },
+    {
+      "monaCd": "88O1334C",
+      "name": "김성회",
+      "photo": "/member-photos/88O1334C.webp",
+      "district": "경기 고양시갑",
+      "partyId": 25,
+      "choices": "ynxyyyyxyyyy"
+    },
+    {
+      "monaCd": "1SR94244",
+      "name": "김소희",
+      "photo": "/member-photos/1SR94244.webp",
+      "district": "비례대표",
+      "partyId": 9,
+      "choices": "naynnxnnnxnx"
+    },
+    {
+      "monaCd": "5K93695T",
+      "name": "김승수",
+      "photo": "/member-photos/5K93695T.webp",
+      "district": "대구 북구을",
+      "partyId": 9,
+      "choices": "nyynnnannxxy"
+    },
+    {
+      "monaCd": "ATB59635",
+      "name": "김승원",
+      "photo": "/member-photos/ATB59635.webp",
+      "district": "경기 수원시갑",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "B7D7534L",
+      "name": "김영배",
+      "photo": "/member-photos/B7D7534L.webp",
+      "district": "서울 성북구갑",
+      "partyId": 25,
+      "choices": "ynayyyyyxyyy"
+    },
+    {
+      "monaCd": "5765663F",
+      "name": "김영진",
+      "photo": "/member-photos/5765663F.webp",
+      "district": "경기 수원시병",
+      "partyId": 25,
+      "choices": "ynayyayyyyyy"
+    },
+    {
+      "monaCd": "7BM2933Y",
+      "name": "김영호",
+      "photo": "/member-photos/7BM2933Y.webp",
+      "district": "서울 서대문구을",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "8O34202I",
+      "name": "김영환",
+      "photo": "/member-photos/8O34202I.webp",
+      "district": "경기 고양시정",
+      "partyId": 25,
+      "choices": "ynyyyyxyyyyy"
+    },
+    {
+      "monaCd": "CNZ51556",
+      "name": "김예지",
+      "photo": "/member-photos/CNZ51556.webp",
+      "district": "비례대표",
+      "partyId": 9,
+      "choices": "xxxxxnxnyyny"
+    },
+    {
+      "monaCd": "NB64509Z",
+      "name": "김용만",
+      "photo": "/member-photos/NB64509Z.webp",
+      "district": "경기 하남시을",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "OFE45081",
+      "name": "김용민",
+      "photo": "/member-photos/OFE45081.webp",
+      "district": "경기 남양주시병",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "EPI69383",
+      "name": "김용태",
+      "photo": "/member-photos/EPI69383.webp",
+      "district": "경기 포천시가평군",
+      "partyId": 9,
+      "choices": "nyynnnnnnynx"
+    },
+    {
+      "monaCd": "3UI95829",
+      "name": "김우영",
+      "photo": "/member-photos/3UI95829.webp",
+      "district": "서울 은평구을",
+      "partyId": 25,
+      "choices": "ynyyyxyyyyyy"
+    },
+    {
+      "monaCd": "4L695580",
+      "name": "김원이",
+      "photo": "/member-photos/4L695580.webp",
+      "district": "전남광주통합특별시 목포시",
+      "partyId": 25,
+      "choices": "ynnyyyyyyyyy"
+    },
+    {
+      "monaCd": "LCZ1711I",
+      "name": "김위상",
+      "photo": "/member-photos/LCZ1711I.webp",
+      "district": "비례대표",
+      "partyId": 9,
+      "choices": "nyynyxnnnyxx"
+    },
+    {
+      "monaCd": "JZY9937U",
+      "name": "김윤덕",
+      "photo": "/member-photos/JZY9937U.webp",
+      "district": "전북 전주시갑",
+      "partyId": 25,
+      "choices": "ynxyxxxyyyxx"
+    },
+    {
+      "monaCd": "L5P27909",
+      "name": "김은혜",
+      "photo": "/member-photos/L5P27909.webp",
+      "district": "경기 성남시분당구을",
+      "partyId": 9,
+      "choices": "xyynnnnnnxnn"
+    },
+    {
+      "monaCd": "FIC9046Z",
+      "name": "김의겸",
+      "photo": "/member-photos/FIC9046Z.webp",
+      "district": "전북 군산시김제시부안군갑",
+      "partyId": 25,
+      "choices": "----------yy"
+    },
+    {
+      "monaCd": "X7E7893P",
+      "name": "김장겸",
+      "photo": "/member-photos/X7E7893P.webp",
+      "district": "비례대표",
+      "partyId": 9,
+      "choices": "nyynnnnnnynx"
+    },
+    {
+      "monaCd": "57B28032",
+      "name": "김재섭",
+      "photo": "/member-photos/57B28032.webp",
+      "district": "서울 도봉구갑",
+      "partyId": 9,
+      "choices": "ayynnnnnyynx"
+    },
+    {
+      "monaCd": "DMP1439I",
+      "name": "김재원",
+      "photo": "/member-photos/DMP1439I.webp",
+      "district": "비례대표",
+      "partyId": 39,
+      "choices": "ynnyyyyyynyy"
+    },
+    {
+      "monaCd": "E1J8836Y",
+      "name": "김정재",
+      "photo": "/member-photos/E1J8836Y.webp",
+      "district": "경북 포항시북구",
+      "partyId": 9,
+      "choices": "nyyxanannynn"
+    },
+    {
+      "monaCd": "9LD2641Q",
+      "name": "김정호",
+      "photo": "/member-photos/9LD2641Q.webp",
+      "district": "경남 김해시을",
+      "partyId": 25,
+      "choices": "ynyyyyxyyyxy"
+    },
+    {
+      "monaCd": "M2Q9024I",
+      "name": "김종민",
+      "photo": "/member-photos/M2Q9024I.webp",
+      "district": "세종특별자치시갑",
+      "partyId": 1,
+      "choices": "xynxyyyxyxxy"
+    },
+    {
+      "monaCd": "N378078V",
+      "name": "김종양",
+      "photo": "/member-photos/N378078V.webp",
+      "district": "경남 창원시의창구",
+      "partyId": 9,
+      "choices": "nyynxnxnnyxn"
+    },
+    {
+      "monaCd": "D6U6678O",
+      "name": "김주영",
+      "photo": "/member-photos/D6U6678O.webp",
+      "district": "경기 김포시갑",
+      "partyId": 25,
+      "choices": "ynxyyyyyyyyy"
+    },
+    {
+      "monaCd": "YM42715P",
+      "name": "김준혁",
+      "photo": "/member-photos/YM42715P.webp",
+      "district": "경기 수원시정",
+      "partyId": 25,
+      "choices": "ynyyyxyyxyxy"
+    },
+    {
+      "monaCd": "8A05621B",
+      "name": "김준형",
+      "photo": "/member-photos/8A05621B.webp",
+      "district": "비례대표",
+      "partyId": 39,
+      "choices": "yxxyyyyyxnxx"
+    },
+    {
+      "monaCd": "WMT66995",
+      "name": "김준환",
+      "photo": "/member-photos/WMT66995.webp",
+      "district": "비례대표",
+      "partyId": 25,
+      "choices": "----------xy"
+    },
+    {
+      "monaCd": "7ZS19508",
+      "name": "김태규",
+      "photo": "/member-photos/7ZS19508.webp",
+      "district": "울산 남구갑",
+      "partyId": 9,
+      "choices": "----------nn"
+    },
+    {
+      "monaCd": "1WE5693J",
+      "name": "김태년",
+      "photo": "/member-photos/1WE5693J.webp",
+      "district": "경기 성남시수정구",
+      "partyId": 25,
+      "choices": "ynyyyxyyyyyy"
+    },
+    {
+      "monaCd": "6WK3815W",
+      "name": "김태선",
+      "photo": "/member-photos/6WK3815W.webp",
+      "district": "울산 동구",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "P0F1530P",
+      "name": "김태호",
+      "photo": "/member-photos/P0F1530P.webp",
+      "district": "경남 양산시을",
+      "partyId": 9,
+      "choices": "xyyxyxxxnynx"
+    },
+    {
+      "monaCd": "NUB4941Z",
+      "name": "김한규",
+      "photo": "/member-photos/NUB4941Z.webp",
+      "district": "제주 제주시을",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "6VC83722",
+      "name": "김현정",
+      "photo": "/member-photos/6VC83722.webp",
+      "district": "경기 평택시병 ",
+      "partyId": 25,
+      "choices": "ynyyyyxyyyyy"
+    },
+    {
+      "monaCd": "JEZ3130Q",
+      "name": "김형동",
+      "photo": "/member-photos/JEZ3130Q.webp",
+      "district": "경북 안동시예천군",
+      "partyId": 9,
+      "choices": "nyynynannynx"
+    },
+    {
+      "monaCd": "KBZ59750",
+      "name": "김형연",
+      "photo": "/member-photos/KBZ59750.webp",
+      "district": "비례대표",
+      "partyId": 39,
+      "choices": "------------"
+    },
+    {
+      "monaCd": "HRG9655C",
+      "name": "김희정",
+      "photo": "/member-photos/HRG9655C.webp",
+      "district": "부산 연제구",
+      "partyId": 9,
+      "choices": "nyynnnxnnyxx"
+    },
+    {
+      "monaCd": "SLW27496",
+      "name": "나경원",
+      "photo": "/member-photos/SLW27496.webp",
+      "district": "서울 동작구을",
+      "partyId": 9,
+      "choices": "nyynnnnnnaxx"
+    },
+    {
+      "monaCd": "04T3751T",
+      "name": "남인순",
+      "photo": "/member-photos/04T3751T.webp",
+      "district": "서울 송파구병",
+      "partyId": 25,
+      "choices": "ynxyyyyyyyxx"
+    },
+    {
+      "monaCd": "RUZ25800",
+      "name": "노종면",
+      "photo": "/member-photos/RUZ25800.webp",
+      "district": "인천 부평구갑",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "FJK3396E",
+      "name": "맹성규",
+      "photo": "/member-photos/FJK3396E.webp",
+      "district": "인천 남동구갑",
+      "partyId": 25,
+      "choices": "ynyyyyyyxyyy"
+    },
+    {
+      "monaCd": "J1G57517",
+      "name": "모경종",
+      "photo": "/member-photos/J1G57517.webp",
+      "district": "인천 서구병",
+      "partyId": 25,
+      "choices": "ynyyyxyyyyxx"
+    },
+    {
+      "monaCd": "GRP3908I",
+      "name": "문금주",
+      "photo": "/member-photos/GRP3908I.webp",
+      "district": "전남광주통합특별시 고흥군보성군장흥군강진군",
+      "partyId": 25,
+      "choices": "ynayyyyyyyyy"
+    },
+    {
+      "monaCd": "D9I3309M",
+      "name": "문대림",
+      "photo": "/member-photos/D9I3309M.webp",
+      "district": "제주 제주시갑",
+      "partyId": 25,
+      "choices": "ynayyyyyyyyy"
+    },
+    {
+      "monaCd": "GOC54665",
+      "name": "문정복",
+      "photo": "/member-photos/GOC54665.webp",
+      "district": "경기 시흥시갑",
+      "partyId": 25,
+      "choices": "ynyyyxyyxyxx"
+    },
+    {
+      "monaCd": "4U29186R",
+      "name": "문진석",
+      "photo": "/member-photos/4U29186R.webp",
+      "district": "충남 천안시갑",
+      "partyId": 25,
+      "choices": "ynyyxyyyyyyy"
+    },
+    {
+      "monaCd": "TZ228122",
+      "name": "민병덕",
+      "photo": "/member-photos/TZ228122.webp",
+      "district": "경기 안양시동안구갑",
+      "partyId": 25,
+      "choices": "ynyyyxyyyyyy"
+    },
+    {
+      "monaCd": "O6D8329R",
+      "name": "민홍철",
+      "photo": "/member-photos/O6D8329R.webp",
+      "district": "경남 김해시갑",
+      "partyId": 25,
+      "choices": "ynyyyxyayyyx"
+    },
+    {
+      "monaCd": "IWR8966I",
+      "name": "박균택",
+      "photo": "/member-photos/IWR8966I.webp",
+      "district": "전남광주통합특별시 광산구갑",
+      "partyId": 25,
+      "choices": "ynyyyyxyyyyy"
+    },
+    {
+      "monaCd": "W4X85128",
+      "name": "박대출",
+      "photo": "/member-photos/W4X85128.webp",
+      "district": "경남 진주시갑",
+      "partyId": 9,
+      "choices": "xyyxnnnnnxnx"
+    },
+    {
+      "monaCd": "N4R2421C",
+      "name": "박덕흠",
+      "photo": "/member-photos/N4R2421C.webp",
+      "district": "충북 보은군옥천군영동군괴산군",
+      "partyId": 9,
+      "choices": "nyyxynannaxx"
+    },
+    {
+      "monaCd": "M4O5221T",
+      "name": "박민규",
+      "photo": "/member-photos/M4O5221T.webp",
+      "district": "서울 관악구갑",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "7R156073",
+      "name": "박범계",
+      "photo": "/member-photos/7R156073.webp",
+      "district": "대전 서구을",
+      "partyId": 25,
+      "choices": "yxxxyyyyyyxy"
+    },
+    {
+      "monaCd": "VA04150X",
+      "name": "박상웅",
+      "photo": "/member-photos/VA04150X.webp",
+      "district": "경남 밀양시의령군함안군창녕군",
+      "partyId": 9,
+      "choices": "nyyannannyxx"
+    },
+    {
+      "monaCd": "HXT76735",
+      "name": "박상혁",
+      "photo": "/member-photos/HXT76735.webp",
+      "district": "경기 김포시을",
+      "partyId": 25,
+      "choices": "ynayyyyyyyyy"
+    },
+    {
+      "monaCd": "VZA76236",
+      "name": "박선원",
+      "photo": "/member-photos/VZA76236.webp",
+      "district": "인천 부평구을",
+      "partyId": 25,
+      "choices": "yxyyyyyyyyyy"
+    },
+    {
+      "monaCd": "X3170462",
+      "name": "박성민",
+      "photo": "/member-photos/X3170462.webp",
+      "district": "울산 중구",
+      "partyId": 9,
+      "choices": "nyynynxnnxxn"
+    },
+    {
+      "monaCd": "IL74008M",
+      "name": "박성준",
+      "photo": "/member-photos/IL74008M.webp",
+      "district": "서울 중구성동구을",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "NX534083",
+      "name": "박성훈",
+      "photo": "/member-photos/NX534083.webp",
+      "district": "부산 북구을",
+      "partyId": 9,
+      "choices": "nyynnnnnnynn"
+    },
+    {
+      "monaCd": "Y0X4618N",
+      "name": "박수민",
+      "photo": "/member-photos/Y0X4618N.webp",
+      "district": "서울 강남구을",
+      "partyId": 9,
+      "choices": "nyynnnxnnyxx"
+    },
+    {
+      "monaCd": "FU87526G",
+      "name": "박수영",
+      "photo": "/member-photos/FU87526G.webp",
+      "district": "부산 남구",
+      "partyId": 9,
+      "choices": "nyynnnnnnynx"
+    },
+    {
+      "monaCd": "1JI2689F",
+      "name": "박용갑",
+      "photo": "/member-photos/1JI2689F.webp",
+      "district": "대전 중구",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "1A82234K",
+      "name": "박은정",
+      "photo": "/member-photos/1A82234K.webp",
+      "district": "비례대표",
+      "partyId": 39,
+      "choices": "ynnyyyyyyyyy"
+    },
+    {
+      "monaCd": "6RD62559",
+      "name": "박정하",
+      "photo": "/member-photos/6RD62559.webp",
+      "district": "강원 원주시갑",
+      "partyId": 9,
+      "choices": "nyynynnnnynn"
+    },
+    {
+      "monaCd": "HVV5250J",
+      "name": "박정현",
+      "photo": "/member-photos/HVV5250J.webp",
+      "district": "대전 대덕구",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "AEJ19639",
+      "name": "박정훈",
+      "photo": "/member-photos/AEJ19639.webp",
+      "district": "서울 송파구갑",
+      "partyId": 9,
+      "choices": "nxxxynnnnyxx"
+    },
+    {
+      "monaCd": "6AU2417B",
+      "name": "박주민",
+      "photo": "/member-photos/6AU2417B.webp",
+      "district": "서울 은평구갑",
+      "partyId": 25,
+      "choices": "ynaxyyyyyyyy"
+    },
+    {
+      "monaCd": "G6W8250J",
+      "name": "박준태",
+      "photo": "/member-photos/G6W8250J.webp",
+      "district": "비례대표",
+      "partyId": 9,
+      "choices": "nyynxnnnnyxx"
+    },
+    {
+      "monaCd": "8BF5855P",
+      "name": "박지원",
+      "photo": "/member-photos/8BF5855P.webp",
+      "district": "전남광주통합특별시 해남군완도군진도군",
+      "partyId": 25,
+      "choices": "ynxyyyyxyxxy"
+    },
+    {
+      "monaCd": "H7X3372O",
+      "name": "박지원",
+      "photo": "/member-photos/H7X3372O.webp",
+      "district": "전북 군산시김제시부안군을",
+      "partyId": 25,
+      "choices": "----------yy"
+    },
+    {
+      "monaCd": "EMH4976E",
+      "name": "박지혜",
+      "photo": "/member-photos/EMH4976E.webp",
+      "district": "경기 의정부시갑",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "GP21946O",
+      "name": "박충권",
+      "photo": "/member-photos/GP21946O.webp",
+      "district": "비례대표",
+      "partyId": 9,
+      "choices": "nyynannnnanx"
+    },
+    {
+      "monaCd": "E2B3753X",
+      "name": "박해철",
+      "photo": "/member-photos/E2B3753X.webp",
+      "district": "경기 안산시병",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "6U243644",
+      "name": "박형수",
+      "photo": "/member-photos/6U243644.webp",
+      "district": "경북 의성군청송군영덕군울진군",
+      "partyId": 9,
+      "choices": "nyynannnnynx"
+    },
+    {
+      "monaCd": "S824682L",
+      "name": "박홍근",
+      "photo": "/member-photos/S824682L.webp",
+      "district": "서울 중랑구을",
+      "partyId": 25,
+      "choices": "ynxyyyyyyyxx"
+    },
+    {
+      "monaCd": "ZW43496R",
+      "name": "박홍배",
+      "photo": "/member-photos/ZW43496R.webp",
+      "district": "비례대표",
+      "partyId": 25,
+      "choices": "ynayyyyyyyyy"
+    },
+    {
+      "monaCd": "43Q3892U",
+      "name": "박희승",
+      "photo": "/member-photos/43Q3892U.webp",
+      "district": "전북 남원시장수군임실군순창군",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyx"
+    },
+    {
+      "monaCd": "QQP4727N",
+      "name": "배준영",
+      "photo": "/member-photos/QQP4727N.webp",
+      "district": "인천 중구강화군옹진군",
+      "partyId": 9,
+      "choices": "nyynxnxnnyna"
+    },
+    {
+      "monaCd": "4X525582",
+      "name": "배현진",
+      "photo": "/member-photos/4X525582.webp",
+      "district": "서울 송파구을",
+      "partyId": 9,
+      "choices": "nxxxynxnnyxx"
+    },
+    {
+      "monaCd": "YN160848",
+      "name": "백선희",
+      "photo": "/member-photos/YN160848.webp",
+      "district": "비례대표",
+      "partyId": 39,
+      "choices": "y---yyyyynyy"
+    },
+    {
+      "monaCd": "MDC3257K",
+      "name": "백승아",
+      "photo": "/member-photos/MDC3257K.webp",
+      "district": "비례대표",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyxy"
+    },
+    {
+      "monaCd": "CAA7713A",
+      "name": "백종헌",
+      "photo": "/member-photos/CAA7713A.webp",
+      "district": "부산 금정구",
+      "partyId": 9,
+      "choices": "nyynnnnnnyna"
+    },
+    {
+      "monaCd": "HSS7466Y",
+      "name": "백혜련",
+      "photo": "/member-photos/HSS7466Y.webp",
+      "district": "경기 수원시을",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyxy"
+    },
+    {
+      "monaCd": "GJ56729D",
+      "name": "복기왕",
+      "photo": "/member-photos/GJ56729D.webp",
+      "district": "충남 아산시갑",
+      "partyId": 25,
+      "choices": "ynayxyyyyyyy"
+    },
+    {
+      "monaCd": "6I88973D",
+      "name": "부승찬",
+      "photo": "/member-photos/6I88973D.webp",
+      "district": "경기 용인시병",
+      "partyId": 25,
+      "choices": "ynxyyxyyxyxy"
+    },
+    {
+      "monaCd": "QQ429063",
+      "name": "서명옥",
+      "photo": "/member-photos/QQ429063.webp",
+      "district": "서울 강남구갑",
+      "partyId": 9,
+      "choices": "nyynnnnnnyna"
+    },
+    {
+      "monaCd": "51A45980",
+      "name": "서미화",
+      "photo": "/member-photos/51A45980.webp",
+      "district": "비례대표",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "L7J93733",
+      "name": "서범수",
+      "photo": "/member-photos/L7J93733.webp",
+      "district": "울산 울주군",
+      "partyId": 9,
+      "choices": "nyynannnnyxx"
+    },
+    {
+      "monaCd": "FOK3459D",
+      "name": "서삼석",
+      "photo": "/member-photos/FOK3459D.webp",
+      "district": "전남광주통합특별시 영암군무안군신안군",
+      "partyId": 25,
+      "choices": "ynayxyyyyyxx"
+    },
+    {
+      "monaCd": "TKJ4800F",
+      "name": "서영교",
+      "photo": "/member-photos/TKJ4800F.webp",
+      "district": "서울 중랑구갑",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyx"
+    },
+    {
+      "monaCd": "XR24352K",
+      "name": "서영석",
+      "photo": "/member-photos/XR24352K.webp",
+      "district": "경기 부천시갑",
+      "partyId": 25,
+      "choices": "ynayyyyyyyyy"
+    },
+    {
+      "monaCd": "80C5885Z",
+      "name": "서왕진",
+      "photo": "/member-photos/80C5885Z.webp",
+      "district": "비례대표",
+      "partyId": 39,
+      "choices": "ynnyyxyyyxyy"
+    },
+    {
+      "monaCd": "MR210505",
+      "name": "서일준",
+      "photo": "/member-photos/MR210505.webp",
+      "district": "경남 거제시",
+      "partyId": 9,
+      "choices": "nyynyxxnxxna"
+    },
+    {
+      "monaCd": "P7U7800Z",
+      "name": "서지영",
+      "photo": "/member-photos/P7U7800Z.webp",
+      "district": "부산 동래구",
+      "partyId": 9,
+      "choices": "naynnnnnnynx"
+    },
+    {
+      "monaCd": "JP222486",
+      "name": "서천호",
+      "photo": "/member-photos/JP222486.webp",
+      "district": "경남 사천시남해군하동군",
+      "partyId": 9,
+      "choices": "nyynynxnnxnx"
+    },
+    {
+      "monaCd": "7XY7109I",
+      "name": "성일종",
+      "photo": "/member-photos/7XY7109I.webp",
+      "district": "충남 서산시태안군",
+      "partyId": 9,
+      "choices": "nyxxnxxxnxxn"
+    },
+    {
+      "monaCd": "ZDR63255",
+      "name": "소병훈",
+      "photo": "/member-photos/ZDR63255.webp",
+      "district": "경기 광주시갑",
+      "partyId": 25,
+      "choices": "ynnyyyyyyyyy"
+    },
+    {
+      "monaCd": "JSA8739I",
+      "name": "손명수",
+      "photo": "/member-photos/JSA8739I.webp",
+      "district": "경기 용인시을",
+      "partyId": 25,
+      "choices": "ynyyyayyyyxx"
+    },
+    {
+      "monaCd": "SQ36001H",
+      "name": "송기헌",
+      "photo": "/member-photos/SQ36001H.webp",
+      "district": "강원 원주시을",
+      "partyId": 25,
+      "choices": "ynyyyyxayyxx"
+    },
+    {
+      "monaCd": "CNW5754J",
+      "name": "송석준",
+      "photo": "/member-photos/CNW5754J.webp",
+      "district": "경기 이천시",
+      "partyId": 9,
+      "choices": "nyynnnxnnyxx"
+    },
+    {
+      "monaCd": "6EN68926",
+      "name": "송언석",
+      "photo": "/member-photos/6EN68926.webp",
+      "district": "경북 김천시",
+      "partyId": 9,
+      "choices": "nyynxnxnxxxx"
+    },
+    {
+      "monaCd": "PAO22428",
+      "name": "송영길",
+      "photo": "/member-photos/PAO22428.webp",
+      "district": "인천 연수구갑",
+      "partyId": 25,
+      "choices": "----------xx"
+    },
+    {
+      "monaCd": "3249208I",
+      "name": "송옥주",
+      "photo": "/member-photos/3249208I.webp",
+      "district": "경기 화성시갑",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyxy"
+    },
+    {
+      "monaCd": "RG972910",
+      "name": "송재봉",
+      "photo": "/member-photos/RG972910.webp",
+      "district": "충북 청주시청원구",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "OWD1018N",
+      "name": "신동욱",
+      "photo": "/member-photos/OWD1018N.webp",
+      "district": "서울 서초구을",
+      "partyId": 9,
+      "choices": "nyynnnnnnxxx"
+    },
+    {
+      "monaCd": "RMC1840P",
+      "name": "신성범",
+      "photo": "/member-photos/RMC1840P.webp",
+      "district": "경남 산청군함양군거창군합천군",
+      "partyId": 9,
+      "choices": "xxyxnnxnayay"
+    },
+    {
+      "monaCd": "NPD75153",
+      "name": "신장식",
+      "photo": "/member-photos/NPD75153.webp",
+      "district": "비례대표",
+      "partyId": 39,
+      "choices": "ynnyyyyyxnyy"
+    },
+    {
+      "monaCd": "M7O7878U",
+      "name": "신정훈",
+      "photo": "/member-photos/M7O7878U.webp",
+      "district": "전남광주통합특별시 나주시화순군",
+      "partyId": 25,
+      "choices": "ynayyxyyxyyx"
+    },
+    {
+      "monaCd": "TST4507I",
+      "name": "안규백",
+      "photo": "/member-photos/TST4507I.webp",
+      "district": "서울 동대문구갑",
+      "partyId": 25,
+      "choices": "ynyyxyxyxyxx"
+    },
+    {
+      "monaCd": "EB16073M",
+      "name": "안도걸",
+      "photo": "/member-photos/EB16073M.webp",
+      "district": "전남광주통합특별시 동구남구을",
+      "partyId": 25,
+      "choices": "ynyyxyxyyyay"
+    },
+    {
+      "monaCd": "PYA8594I",
+      "name": "안상훈",
+      "photo": "/member-photos/PYA8594I.webp",
+      "district": "비례대표",
+      "partyId": 9,
+      "choices": "nyynnxnnxyxx"
+    },
+    {
+      "monaCd": "YOG1280B",
+      "name": "안철수",
+      "photo": "/member-photos/YOG1280B.webp",
+      "district": "경기 성남시분당구갑",
+      "partyId": 9,
+      "choices": "xyynnnnnnyxx"
+    },
+    {
+      "monaCd": "W8L9421K",
+      "name": "안태준",
+      "photo": "/member-photos/W8L9421K.webp",
+      "district": "경기 광주시을",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "XEF29171",
+      "name": "안호영",
+      "photo": "/member-photos/XEF29171.webp",
+      "district": "전북 완주군진안군무주군",
+      "partyId": 25,
+      "choices": "ynayyyyyyyyx"
+    },
+    {
+      "monaCd": "CK143054",
+      "name": "양부남",
+      "photo": "/member-photos/CK143054.webp",
+      "district": "전남광주통합특별시 서구을",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "8FB1535Y",
+      "name": "어기구",
+      "photo": "/member-photos/8FB1535Y.webp",
+      "district": "충남 당진시",
+      "partyId": 25,
+      "choices": "ynnyyyyyyyyy"
+    },
+    {
+      "monaCd": "8348421R",
+      "name": "엄태영",
+      "photo": "/member-photos/8348421R.webp",
+      "district": "충북 제천시단양군",
+      "partyId": 9,
+      "choices": "nyynxnannxxx"
+    },
+    {
+      "monaCd": "URX8075K",
+      "name": "염태영",
+      "photo": "/member-photos/URX8075K.webp",
+      "district": "경기 수원시무",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "OIA3741M",
+      "name": "오기형",
+      "photo": "/member-photos/OIA3741M.webp",
+      "district": "서울 도봉구을",
+      "partyId": 25,
+      "choices": "ynxyyyxyyyyy"
+    },
+    {
+      "monaCd": "BRU2690F",
+      "name": "오세희",
+      "photo": "/member-photos/BRU2690F.webp",
+      "district": "비례대표",
+      "partyId": 25,
+      "choices": "ynayyyyyyxyy"
+    },
+    {
+      "monaCd": "GE71932C",
+      "name": "용혜인",
+      "photo": "/member-photos/GE71932C.webp",
+      "district": "비례대표",
+      "partyId": 12,
+      "choices": "ynnyyyyyyyyy"
+    },
+    {
+      "monaCd": "XBT9550Q",
+      "name": "우원식",
+      "photo": "/member-photos/XBT9550Q.webp",
+      "district": "서울 노원구갑",
+      "partyId": 25,
+      "choices": "ynayyyyyyyxy"
+    },
+    {
+      "monaCd": "8UC4779G",
+      "name": "우재준",
+      "photo": "/member-photos/8UC4779G.webp",
+      "district": "대구 북구갑",
+      "partyId": 9,
+      "choices": "xxynxnxnnyxn"
+    },
+    {
+      "monaCd": "GX38539O",
+      "name": "유동수",
+      "photo": "/member-photos/GX38539O.webp",
+      "district": "인천 계양구갑",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "MU69217P",
+      "name": "유상범",
+      "photo": "/member-photos/MU69217P.webp",
+      "district": "강원 홍천군횡성군영월군평창군",
+      "partyId": 9,
+      "choices": "nyynnnnnnynn"
+    },
+    {
+      "monaCd": "JZV5283U",
+      "name": "유영하",
+      "photo": "/member-photos/JZV5283U.webp",
+      "district": "대구 달서구갑",
+      "partyId": 9,
+      "choices": "nyyxannnnynn"
+    },
+    {
+      "monaCd": "KBK8836C",
+      "name": "유용원",
+      "photo": "/member-photos/KBK8836C.webp",
+      "district": "비례대표",
+      "partyId": 9,
+      "choices": "nyynynnnnyxx"
+    },
+    {
+      "monaCd": "MRK4871S",
+      "name": "유의동",
+      "photo": "/member-photos/MRK4871S.webp",
+      "district": "경기 평택시을",
+      "partyId": 9,
+      "choices": "----------nx"
+    },
+    {
+      "monaCd": "GP07421U",
+      "name": "윤건영",
+      "photo": "/member-photos/GP07421U.webp",
+      "district": "서울 구로구을",
+      "partyId": 25,
+      "choices": "ynayyyyyyxyy"
+    },
+    {
+      "monaCd": "MSY7784L",
+      "name": "윤상현",
+      "photo": "/member-photos/MSY7784L.webp",
+      "district": "인천 동구미추홀구을",
+      "partyId": 9,
+      "choices": "nyynynxnnxxx"
+    },
+    {
+      "monaCd": "9VR65006",
+      "name": "윤영석",
+      "photo": "/member-photos/9VR65006.webp",
+      "district": "경남 양산시갑",
+      "partyId": 9,
+      "choices": "nyyxnxnnxynn"
+    },
+    {
+      "monaCd": "W0154979",
+      "name": "윤용근",
+      "photo": "/member-photos/W0154979.webp",
+      "district": "충남 공주시부여군청양군",
+      "partyId": 9,
+      "choices": "----------nn"
+    },
+    {
+      "monaCd": "ZRF3039U",
+      "name": "윤재옥",
+      "photo": "/member-photos/ZRF3039U.webp",
+      "district": "대구 달서구을",
+      "partyId": 9,
+      "choices": "xyynnnnnnyxy"
+    },
+    {
+      "monaCd": "MQK9493H",
+      "name": "윤종군",
+      "photo": "/member-photos/MQK9493H.webp",
+      "district": "경기 안성시",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "3TP65086",
+      "name": "윤종오",
+      "photo": "/member-photos/3TP65086.webp",
+      "district": "울산 북구",
+      "partyId": 40,
+      "choices": "ynnyyyyyyyyy"
+    },
+    {
+      "monaCd": "JC14718Q",
+      "name": "윤준병",
+      "photo": "/member-photos/JC14718Q.webp",
+      "district": "전북 정읍시고창군",
+      "partyId": 25,
+      "choices": "ynnyyyyyyyxy"
+    },
+    {
+      "monaCd": "8X15119P",
+      "name": "윤한홍",
+      "photo": "/member-photos/8X15119P.webp",
+      "district": "경남 창원시마산회원구",
+      "partyId": 9,
+      "choices": "nyyxnnxnxxxx"
+    },
+    {
+      "monaCd": "M0A1658U",
+      "name": "윤호중",
+      "photo": "/member-photos/M0A1658U.webp",
+      "district": "경기 구리시",
+      "partyId": 25,
+      "choices": "ynyyxyxyyyxx"
+    },
+    {
+      "monaCd": "O7R5461J",
+      "name": "윤후덕",
+      "photo": "/member-photos/O7R5461J.webp",
+      "district": "경기 파주시갑",
+      "partyId": 25,
+      "choices": "ynnyyyyyyyyy"
+    },
+    {
+      "monaCd": "AEO5706C",
+      "name": "이강일",
+      "photo": "/member-photos/AEO5706C.webp",
+      "district": "충북 청주시상당구",
+      "partyId": 25,
+      "choices": "ynayyyyyyyyy"
+    },
+    {
+      "monaCd": "I7R13867",
+      "name": "이개호",
+      "photo": "/member-photos/I7R13867.webp",
+      "district": "전남광주통합특별시 담양군함평군영광군장성군",
+      "partyId": 25,
+      "choices": "ynyyyyxyyyyy"
+    },
+    {
+      "monaCd": "7YC6702R",
+      "name": "이건태",
+      "photo": "/member-photos/7YC6702R.webp",
+      "district": "경기 부천시병",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "4A067125",
+      "name": "이광재",
+      "photo": "/member-photos/4A067125.webp",
+      "district": "경기 하남시갑",
+      "partyId": 25,
+      "choices": "----------yx"
+    },
+    {
+      "monaCd": "95J3282H",
+      "name": "이광희",
+      "photo": "/member-photos/95J3282H.webp",
+      "district": "충북 청주시서원구",
+      "partyId": 25,
+      "choices": "ynnyyxyyxxyy"
+    },
+    {
+      "monaCd": "W3U3344O",
+      "name": "이기헌",
+      "photo": "/member-photos/W3U3344O.webp",
+      "district": "경기 고양시병",
+      "partyId": 25,
+      "choices": "ynyyyyyyyxyy"
+    },
+    {
+      "monaCd": "ROS6754L",
+      "name": "이달희",
+      "photo": "/member-photos/ROS6754L.webp",
+      "district": "비례대표",
+      "partyId": 9,
+      "choices": "nyynannnnyxx"
+    },
+    {
+      "monaCd": "OSV9142K",
+      "name": "이만희",
+      "photo": "/member-photos/OSV9142K.webp",
+      "district": "경북 영천시청도군",
+      "partyId": 9,
+      "choices": "nyynanannynn"
+    },
+    {
+      "monaCd": "W8W95421",
+      "name": "이상식",
+      "photo": "/member-photos/W8W95421.webp",
+      "district": "경기 용인시갑",
+      "partyId": 25,
+      "choices": "ynyxyyyyyyyy"
+    },
+    {
+      "monaCd": "8L52480G",
+      "name": "이상휘",
+      "photo": "/member-photos/8L52480G.webp",
+      "district": "경북 포항시남구울릉군",
+      "partyId": 9,
+      "choices": "nyyxynnnnyxn"
+    },
+    {
+      "monaCd": "WXJ8352N",
+      "name": "이성권",
+      "photo": "/member-photos/WXJ8352N.webp",
+      "district": "부산 사하구갑",
+      "partyId": 9,
+      "choices": "nyyxxnxnnyxx"
+    },
+    {
+      "monaCd": "N2P9317N",
+      "name": "이성윤",
+      "photo": "/member-photos/N2P9317N.webp",
+      "district": "전북 전주시을",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "WTR5885Y",
+      "name": "이소영",
+      "photo": "/member-photos/WTR5885Y.webp",
+      "district": "경기 의왕시과천시",
+      "partyId": 25,
+      "choices": "ynyyyyxnyyxy"
+    },
+    {
+      "monaCd": "MRS4949T",
+      "name": "이소희",
+      "photo": "/member-photos/MRS4949T.webp",
+      "district": "비례대표",
+      "partyId": 9,
+      "choices": "----------xx"
+    },
+    {
+      "monaCd": "0R68099X",
+      "name": "이수진",
+      "photo": "/member-photos/0R68099X.webp",
+      "district": "경기 성남시중원구",
+      "partyId": 25,
+      "choices": "ynnyyyyyyyxy"
+    },
+    {
+      "monaCd": "S9U45255",
+      "name": "이양수",
+      "photo": "/member-photos/S9U45255.webp",
+      "district": "강원 속초시인제군고성군양양군",
+      "partyId": 9,
+      "choices": "xyynxnxnnynx"
+    },
+    {
+      "monaCd": "JG77046J",
+      "name": "이언주",
+      "photo": "/member-photos/JG77046J.webp",
+      "district": "경기 용인시정",
+      "partyId": 25,
+      "choices": "ynyyyxyyyxxa"
+    },
+    {
+      "monaCd": "EBH1101V",
+      "name": "이연희",
+      "photo": "/member-photos/EBH1101V.webp",
+      "district": "충북 청주시흥덕구",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyxx"
+    },
+    {
+      "monaCd": "9JF4562W",
+      "name": "이용선",
+      "photo": "/member-photos/9JF4562W.webp",
+      "district": "서울 양천구을",
+      "partyId": 25,
+      "choices": "ynaxyyyyyyxx"
+    },
+    {
+      "monaCd": "6K79158C",
+      "name": "이용우",
+      "photo": "/member-photos/6K79158C.webp",
+      "district": "인천 서구을",
+      "partyId": 25,
+      "choices": "ynayyyyyyyyy"
+    },
+    {
+      "monaCd": "DWK26447",
+      "name": "이인선",
+      "photo": "/member-photos/DWK26447.webp",
+      "district": "대구 수성구을",
+      "partyId": 9,
+      "choices": "xyynxnnnnyna"
+    },
+    {
+      "monaCd": "3ZR4438W",
+      "name": "이인영",
+      "photo": "/member-photos/3ZR4438W.webp",
+      "district": "서울 구로구갑",
+      "partyId": 25,
+      "choices": "ynnyyyyyyyxx"
+    },
+    {
+      "monaCd": "3LP22204",
+      "name": "이재강",
+      "photo": "/member-photos/3LP22204.webp",
+      "district": "경기 의정부시을",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "RKS3658I",
+      "name": "이재관",
+      "photo": "/member-photos/RKS3658I.webp",
+      "district": "충남 천안시을",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "UQ282145",
+      "name": "이재정",
+      "photo": "/member-photos/UQ282145.webp",
+      "district": "경기 안양시동안구을",
+      "partyId": 25,
+      "choices": "ynaxyxxxyyxx"
+    },
+    {
+      "monaCd": "O0I2045I",
+      "name": "이정문",
+      "photo": "/member-photos/O0I2045I.webp",
+      "district": "충남 천안시병",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyxx"
+    },
+    {
+      "monaCd": "5762459L",
+      "name": "이정헌",
+      "photo": "/member-photos/5762459L.webp",
+      "district": "서울 광진구갑",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "HSW1214Q",
+      "name": "이종배",
+      "photo": "/member-photos/HSW1214Q.webp",
+      "district": "충북 충주시",
+      "partyId": 9,
+      "choices": "nyynanxnnynx"
+    },
+    {
+      "monaCd": "NLS46526",
+      "name": "이종욱",
+      "photo": "/member-photos/NLS46526.webp",
+      "district": "경남 창원시진해구",
+      "partyId": 9,
+      "choices": "nyynnnnnnxnn"
+    },
+    {
+      "monaCd": "WI719547",
+      "name": "이주영",
+      "photo": "/member-photos/WI719547.webp",
+      "district": "비례대표",
+      "partyId": 34,
+      "choices": "yyynyannynnn"
+    },
+    {
+      "monaCd": "RBM5454A",
+      "name": "이주희",
+      "photo": "/member-photos/RBM5454A.webp",
+      "district": "비례대표",
+      "partyId": 25,
+      "choices": "----y-y---yy"
+    },
+    {
+      "monaCd": "QWL7778X",
+      "name": "이준석",
+      "photo": "/member-photos/QWL7778X.webp",
+      "district": "경기 화성시을",
+      "partyId": 34,
+      "choices": "xyynyynnanxx"
+    },
+    {
+      "monaCd": "29V4537Y",
+      "name": "이진숙",
+      "photo": "/member-photos/29V4537Y.webp",
+      "district": "대구 달성군",
+      "partyId": 9,
+      "choices": "----------nn"
+    },
+    {
+      "monaCd": "TZP9391O",
+      "name": "이철규",
+      "photo": "/member-photos/TZP9391O.webp",
+      "district": "강원 동해시태백시삼척시정선군",
+      "partyId": 9,
+      "choices": "nyynnnannyxx"
+    },
+    {
+      "monaCd": "V2R7430Z",
+      "name": "이춘석",
+      "photo": "/member-photos/V2R7430Z.webp",
+      "district": "전북 익산시갑",
+      "partyId": 1,
+      "choices": "ynyyyyyyyyxx"
+    },
+    {
+      "monaCd": "K5F2023J",
+      "name": "이학영",
+      "photo": "/member-photos/K5F2023J.webp",
+      "district": "경기 군포시",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "CCU1009B",
+      "name": "이해식",
+      "photo": "/member-photos/CCU1009B.webp",
+      "district": "서울 강동구을",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "EVH1507C",
+      "name": "이헌승",
+      "photo": "/member-photos/EVH1507C.webp",
+      "district": "부산 부산진구을",
+      "partyId": 9,
+      "choices": "nyynannnnynn"
+    },
+    {
+      "monaCd": "2S73768V",
+      "name": "이훈기",
+      "photo": "/member-photos/2S73768V.webp",
+      "district": "인천 남동구을",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "CST4991F",
+      "name": "임광현",
+      "photo": "/member-photos/CST4991F.webp",
+      "district": "비례대표",
+      "partyId": 1,
+      "choices": "ynyy-y-yyy--"
+    },
+    {
+      "monaCd": "JVK71445",
+      "name": "임문영",
+      "photo": "/member-photos/JVK71445.webp",
+      "district": "전남광주통합특별시 광산구을",
+      "partyId": 25,
+      "choices": "----------yy"
+    },
+    {
+      "monaCd": "X639721U",
+      "name": "임미애",
+      "photo": "/member-photos/X639721U.webp",
+      "district": "비례대표",
+      "partyId": 25,
+      "choices": "ynnyyyyyyyyy"
+    },
+    {
+      "monaCd": "4T026790",
+      "name": "임오경",
+      "photo": "/member-photos/4T026790.webp",
+      "district": "경기 광명시갑",
+      "partyId": 25,
+      "choices": "ynayyyyyyyxy"
+    },
+    {
+      "monaCd": "EH27538E",
+      "name": "임이자",
+      "photo": "/member-photos/EH27538E.webp",
+      "district": "경북 상주시문경시 ",
+      "partyId": 9,
+      "choices": "nyyxnnannyxx"
+    },
+    {
+      "monaCd": "RAJ1024Z",
+      "name": "임종득",
+      "photo": "/member-photos/RAJ1024Z.webp",
+      "district": "경북 영주시영양군봉화군",
+      "partyId": 9,
+      "choices": "nyynynnnnynn"
+    },
+    {
+      "monaCd": "FH777496",
+      "name": "임호선",
+      "photo": "/member-photos/FH777496.webp",
+      "district": "충북 증평군진천군음성군",
+      "partyId": 25,
+      "choices": "ynyyyxyyxyyy"
+    },
+    {
+      "monaCd": "RPN2293B",
+      "name": "장경태",
+      "photo": "/member-photos/RPN2293B.webp",
+      "district": "서울 동대문구을",
+      "partyId": 1,
+      "choices": "ynayyyyyyxxx"
+    },
+    {
+      "monaCd": "KFM1081G",
+      "name": "장동혁",
+      "photo": "/member-photos/KFM1081G.webp",
+      "district": "충남 보령시서천군",
+      "partyId": 9,
+      "choices": "nyyxxxxnnyxx"
+    },
+    {
+      "monaCd": "CIZ8557P",
+      "name": "장종태",
+      "photo": "/member-photos/CIZ8557P.webp",
+      "district": "대전 서구갑",
+      "partyId": 25,
+      "choices": "ynyxyyyyyyxy"
+    },
+    {
+      "monaCd": "2NV6751W",
+      "name": "장철민",
+      "photo": "/member-photos/2NV6751W.webp",
+      "district": "대전 동구",
+      "partyId": 25,
+      "choices": "ynayyxyyyyxy"
+    },
+    {
+      "monaCd": "TJW93720",
+      "name": "전용기",
+      "photo": "/member-photos/TJW93720.webp",
+      "district": "경기 화성시정",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "FYG6302V",
+      "name": "전은수",
+      "photo": "/member-photos/FYG6302V.webp",
+      "district": "충남 아산시을",
+      "partyId": 25,
+      "choices": "----------yy"
+    },
+    {
+      "monaCd": "P8A4624C",
+      "name": "전종덕",
+      "photo": "/member-photos/P8A4624C.webp",
+      "district": "비례대표",
+      "partyId": 40,
+      "choices": "ynnyyxyyyayy"
+    },
+    {
+      "monaCd": "QUR40502",
+      "name": "전진숙",
+      "photo": "/member-photos/QUR40502.webp",
+      "district": "전남광주통합특별시 북구을",
+      "partyId": 25,
+      "choices": "ynayyyyyyyxx"
+    },
+    {
+      "monaCd": "25G2571T",
+      "name": "전현희",
+      "photo": "/member-photos/25G2571T.webp",
+      "district": "서울 중구성동구갑",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "DAY6557K",
+      "name": "정동만",
+      "photo": "/member-photos/DAY6557K.webp",
+      "district": "부산 기장군",
+      "partyId": 9,
+      "choices": "nyynynannyxa"
+    },
+    {
+      "monaCd": "ARP89147",
+      "name": "정동영",
+      "photo": "/member-photos/ARP89147.webp",
+      "district": "전북 전주시병",
+      "partyId": 25,
+      "choices": "ynnxxyxxyyxx"
+    },
+    {
+      "monaCd": "CGW7415Z",
+      "name": "정성국",
+      "photo": "/member-photos/CGW7415Z.webp",
+      "district": "부산 부산진구갑",
+      "partyId": 9,
+      "choices": "nyynynnnnyxx"
+    },
+    {
+      "monaCd": "V429892C",
+      "name": "정성호",
+      "photo": "/member-photos/V429892C.webp",
+      "district": "경기 동두천시양주시연천군갑",
+      "partyId": 25,
+      "choices": "ynyyxyxyyyxx"
+    },
+    {
+      "monaCd": "8XE7026P",
+      "name": "정연욱",
+      "photo": "/member-photos/8XE7026P.webp",
+      "district": "부산 수영구",
+      "partyId": 9,
+      "choices": "nyynannnnyxx"
+    },
+    {
+      "monaCd": "LT72093S",
+      "name": "정일영",
+      "photo": "/member-photos/LT72093S.webp",
+      "district": "인천 연수구을",
+      "partyId": 25,
+      "choices": "ynyxyyxyyyyx"
+    },
+    {
+      "monaCd": "LJK4960Z",
+      "name": "정점식",
+      "photo": "/member-photos/LJK4960Z.webp",
+      "district": "경남 통영시고성군",
+      "partyId": 9,
+      "choices": "nyynnnnnnxxx"
+    },
+    {
+      "monaCd": "IC499858",
+      "name": "정준호",
+      "photo": "/member-photos/IC499858.webp",
+      "district": "전남광주통합특별시 북구갑",
+      "partyId": 25,
+      "choices": "ynyyyyyxyyyy"
+    },
+    {
+      "monaCd": "9HE7226N",
+      "name": "정진욱",
+      "photo": "/member-photos/9HE7226N.webp",
+      "district": "전남광주통합특별시 동구남구갑",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "2385336L",
+      "name": "정청래",
+      "photo": "/member-photos/2385336L.webp",
+      "district": "서울 마포구을",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "XG348314",
+      "name": "정춘생",
+      "photo": "/member-photos/XG348314.webp",
+      "district": "비례대표",
+      "partyId": 39,
+      "choices": "ynnyyyyyynyy"
+    },
+    {
+      "monaCd": "UHB5553T",
+      "name": "정태호",
+      "photo": "/member-photos/UHB5553T.webp",
+      "district": "서울 관악구을",
+      "partyId": 25,
+      "choices": "ynxyyxxyyyyy"
+    },
+    {
+      "monaCd": "BNV6535N",
+      "name": "정혜경",
+      "photo": "/member-photos/BNV6535N.webp",
+      "district": "비례대표",
+      "partyId": 40,
+      "choices": "annyyyyyyyyy"
+    },
+    {
+      "monaCd": "PFG2137X",
+      "name": "정희용",
+      "photo": "/member-photos/PFG2137X.webp",
+      "district": "경북 고령군성주군칠곡군",
+      "partyId": 9,
+      "choices": "nyynxnannyxx"
+    },
+    {
+      "monaCd": "5KV82250",
+      "name": "조경태",
+      "photo": "/member-photos/5KV82250.webp",
+      "district": "부산 사하구을",
+      "partyId": 9,
+      "choices": "nxynaxxnxyxx"
+    },
+    {
+      "monaCd": "8TU8443O",
+      "name": "조계원",
+      "photo": "/member-photos/8TU8443O.webp",
+      "district": "전남광주통합특별시 여수시을",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "IWK63872",
+      "name": "조배숙",
+      "photo": "/member-photos/IWK63872.webp",
+      "district": "비례대표",
+      "partyId": 9,
+      "choices": "nyynnnnnnynx"
+    },
+    {
+      "monaCd": "FYI20317",
+      "name": "조승래",
+      "photo": "/member-photos/FYI20317.webp",
+      "district": "대전 유성구갑",
+      "partyId": 25,
+      "choices": "ynyyyyxyyyyy"
+    },
+    {
+      "monaCd": "ME83002L",
+      "name": "조승환",
+      "photo": "/member-photos/ME83002L.webp",
+      "district": "부산 중구영도구",
+      "partyId": 9,
+      "choices": "nyynannnnxna"
+    },
+    {
+      "monaCd": "MQU41854",
+      "name": "조은희",
+      "photo": "/member-photos/MQU41854.webp",
+      "district": "서울 서초구갑",
+      "partyId": 9,
+      "choices": "nyyxynnnnyxx"
+    },
+    {
+      "monaCd": "ZKB18611",
+      "name": "조인철",
+      "photo": "/member-photos/ZKB18611.webp",
+      "district": "전남광주통합특별시 서구갑",
+      "partyId": 25,
+      "choices": "ynayxyyyyyxx"
+    },
+    {
+      "monaCd": "IN328264",
+      "name": "조정식",
+      "photo": "/member-photos/IN328264.webp",
+      "district": "경기 시흥시을",
+      "partyId": 1,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "WJL30106",
+      "name": "조정훈",
+      "photo": "/member-photos/WJL30106.webp",
+      "district": "서울 마포구갑",
+      "partyId": 9,
+      "choices": "nyannnannxnx"
+    },
+    {
+      "monaCd": "3NI5978A",
+      "name": "조지연",
+      "photo": "/member-photos/3NI5978A.webp",
+      "district": "경북 경산시",
+      "partyId": 9,
+      "choices": "nyynxnnnnanx"
+    },
+    {
+      "monaCd": "GJK57930",
+      "name": "주진우",
+      "photo": "/member-photos/GJK57930.webp",
+      "district": "부산 해운대구갑",
+      "partyId": 9,
+      "choices": "nyxnyxxnnxxx"
+    },
+    {
+      "monaCd": "T465023H",
+      "name": "주철현",
+      "photo": "/member-photos/T465023H.webp",
+      "district": "전남광주통합특별시 여수시갑",
+      "partyId": 25,
+      "choices": "ynyyyxyyyyyy"
+    },
+    {
+      "monaCd": "8SV6917G",
+      "name": "주호영",
+      "photo": "/member-photos/8SV6917G.webp",
+      "district": "대구 수성구갑",
+      "partyId": 9,
+      "choices": "nyyxxnxnnynn"
+    },
+    {
+      "monaCd": "68P7228G",
+      "name": "진선미",
+      "photo": "/member-photos/68P7228G.webp",
+      "district": "서울 강동구갑",
+      "partyId": 25,
+      "choices": "xnxxyyyyyyyy"
+    },
+    {
+      "monaCd": "3C23171A",
+      "name": "진성준",
+      "photo": "/member-photos/3C23171A.webp",
+      "district": "서울 강서구을",
+      "partyId": 25,
+      "choices": "ynnyyyyyyyyy"
+    },
+    {
+      "monaCd": "QDU1100U",
+      "name": "진종오",
+      "photo": "/member-photos/QDU1100U.webp",
+      "district": "비례대표",
+      "partyId": 9,
+      "choices": "xxxnynxnaxxa"
+    },
+    {
+      "monaCd": "KNP22261",
+      "name": "차규근",
+      "photo": "/member-photos/KNP22261.webp",
+      "district": "비례대표",
+      "partyId": 39,
+      "choices": "ynnyyyyyynyy"
+    },
+    {
+      "monaCd": "RC885085",
+      "name": "차지호",
+      "photo": "/member-photos/RC885085.webp",
+      "district": "경기 오산시",
+      "partyId": 25,
+      "choices": "ynayyyyxyyxx"
+    },
+    {
+      "monaCd": "1S05899F",
+      "name": "채현일",
+      "photo": "/member-photos/1S05899F.webp",
+      "district": "서울 영등포구갑",
+      "partyId": 25,
+      "choices": "ynyyxayyyyyy"
+    },
+    {
+      "monaCd": "A494529E",
+      "name": "천준호",
+      "photo": "/member-photos/A494529E.webp",
+      "district": "서울 강북구갑",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "YGB8604T",
+      "name": "천하람",
+      "photo": "/member-photos/YGB8604T.webp",
+      "district": "비례대표",
+      "partyId": 34,
+      "choices": "yyynyannannn"
+    },
+    {
+      "monaCd": "I5I2468R",
+      "name": "최기상",
+      "photo": "/member-photos/I5I2468R.webp",
+      "district": "서울 금천구",
+      "partyId": 25,
+      "choices": "ynxyyyyyyyxx"
+    },
+    {
+      "monaCd": "YS38221N",
+      "name": "최민희",
+      "photo": "/member-photos/YS38221N.webp",
+      "district": "경기 남양주시갑",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "UOS16250",
+      "name": "최보윤",
+      "photo": "/member-photos/UOS16250.webp",
+      "district": "비례대표",
+      "partyId": 9,
+      "choices": "nyynxnnnnyxx"
+    },
+    {
+      "monaCd": "WJG74792",
+      "name": "최수진",
+      "photo": "/member-photos/WJG74792.webp",
+      "district": "비례대표",
+      "partyId": 9,
+      "choices": "nyynnnxnnyxx"
+    },
+    {
+      "monaCd": "UF53617M",
+      "name": "최은석",
+      "photo": "/member-photos/UF53617M.webp",
+      "district": "대구 동구군위군갑",
+      "partyId": 9,
+      "choices": "nyynnnnnnyxx"
+    },
+    {
+      "monaCd": "CC78321E",
+      "name": "최혁진",
+      "photo": "/member-photos/CC78321E.webp",
+      "district": "비례대표",
+      "partyId": 1,
+      "choices": "----y-y---yy"
+    },
+    {
+      "monaCd": "A0P4646G",
+      "name": "최형두",
+      "photo": "/member-photos/A0P4646G.webp",
+      "district": "경남 창원시마산합포구",
+      "partyId": 9,
+      "choices": "nyynxnnanynx"
+    },
+    {
+      "monaCd": "JQA21112",
+      "name": "한기호",
+      "photo": "/member-photos/JQA21112.webp",
+      "district": "강원 춘천시철원군화천군양구군을",
+      "partyId": 9,
+      "choices": "nyynnnnnnaxx"
+    },
+    {
+      "monaCd": "5DC8083A",
+      "name": "한동훈",
+      "photo": "/member-photos/5DC8083A.webp",
+      "district": "부산 북구갑",
+      "partyId": 1,
+      "choices": "----------xn"
+    },
+    {
+      "monaCd": "8JG4358H",
+      "name": "한민수",
+      "photo": "/member-photos/8JG4358H.webp",
+      "district": "서울 강북구을",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "H5476989",
+      "name": "한병도",
+      "photo": "/member-photos/H5476989.webp",
+      "district": "전북 익산시을 ",
+      "partyId": 25,
+      "choices": "yxxyyyyyyyyy"
+    },
+    {
+      "monaCd": "XPP2564T",
+      "name": "한정애",
+      "photo": "/member-photos/XPP2564T.webp",
+      "district": "서울 강서구병",
+      "partyId": 25,
+      "choices": "ynyxyyxyyyxx"
+    },
+    {
+      "monaCd": "BCQ55105",
+      "name": "한준호",
+      "photo": "/member-photos/BCQ55105.webp",
+      "district": "경기 고양시을",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyxx"
+    },
+    {
+      "monaCd": "Q918403D",
+      "name": "한지아",
+      "photo": "/member-photos/Q918403D.webp",
+      "district": "비례대표",
+      "partyId": 9,
+      "choices": "xyynnnnaayna"
+    },
+    {
+      "monaCd": "T4I4862D",
+      "name": "한창민",
+      "photo": "/member-photos/T4I4862D.webp",
+      "district": "비례대표",
+      "partyId": 41,
+      "choices": "ynnyyyyyyayy"
+    },
+    {
+      "monaCd": "HHB5652A",
+      "name": "허성무",
+      "photo": "/member-photos/HHB5652A.webp",
+      "district": "경남 창원시성산구",
+      "partyId": 25,
+      "choices": "ynayyyyyyyyy"
+    },
+    {
+      "monaCd": "VCP96419",
+      "name": "허종식",
+      "photo": "/member-photos/VCP96419.webp",
+      "district": "인천 동구미추홀구갑",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyxx"
+    },
+    {
+      "monaCd": "5MD4184K",
+      "name": "홍기원",
+      "photo": "/member-photos/5MD4184K.webp",
+      "district": "경기 평택시갑",
+      "partyId": 25,
+      "choices": "ynayyyyyyyyy"
+    },
+    {
+      "monaCd": "RJH6314D",
+      "name": "황명선",
+      "photo": "/member-photos/RJH6314D.webp",
+      "district": "충남 논산시계룡시금산군",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyyy"
+    },
+    {
+      "monaCd": "0YT3774N",
+      "name": "황운하",
+      "photo": "/member-photos/0YT3774N.webp",
+      "district": "비례대표",
+      "partyId": 39,
+      "choices": "yxnyyyxyyayy"
+    },
+    {
+      "monaCd": "T6A6557F",
+      "name": "황정아",
+      "photo": "/member-photos/T6A6557F.webp",
+      "district": "대전 유성구을",
+      "partyId": 25,
+      "choices": "ynyyyyyyyyxy"
+    }
+  ]
+}

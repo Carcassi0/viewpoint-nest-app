@@ -1,0 +1,636 @@
+{
+  "id": "9700590",
+  "name": "재정경제기획위원회",
+  "age": 22,
+  "seatsLimit": 26,
+  "fetchedAt": "2026-12-06T04:28:25.937Z",
+  "members": [
+    {
+      "monaCd": "FYI20317",
+      "name": "조승래",
+      "role": "위원장",
+      "district": "대전 유성구갑",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/FYI20317.webp"
+    },
+    {
+      "monaCd": "OIA3741M",
+      "name": "오기형",
+      "role": "간사",
+      "district": "서울 도봉구을",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/OIA3741M.webp"
+    },
+    {
+      "monaCd": "QQP4727N",
+      "name": "배준영",
+      "role": "간사",
+      "district": "인천 중구강화군옹진군",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/QQP4727N.webp"
+    },
+    {
+      "monaCd": "SKP6181Y",
+      "name": "김남준",
+      "role": "위원",
+      "district": "인천 계양구을",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/SKP6181Y.webp"
+    },
+    {
+      "monaCd": "XSP20229",
+      "name": "김성환",
+      "role": "위원",
+      "district": "서울 노원구을",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/XSP20229.webp"
+    },
+    {
+      "monaCd": "8O34202I",
+      "name": "김영환",
+      "role": "위원",
+      "district": "경기 고양시정",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/8O34202I.webp"
+    },
+    {
+      "monaCd": "1WE5693J",
+      "name": "김태년",
+      "role": "위원",
+      "district": "경기 성남시수정구",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/1WE5693J.webp"
+    },
+    {
+      "monaCd": "4U29186R",
+      "name": "문진석",
+      "role": "위원",
+      "district": "충남 천안시갑",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/4U29186R.webp"
+    },
+    {
+      "monaCd": "EB16073M",
+      "name": "안도걸",
+      "role": "위원",
+      "district": "전남광주통합특별시 동구남구을",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/EB16073M.webp"
+    },
+    {
+      "monaCd": "O7R5461J",
+      "name": "윤후덕",
+      "role": "위원",
+      "district": "경기 파주시갑",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/O7R5461J.webp"
+    },
+    {
+      "monaCd": "4A067125",
+      "name": "이광재",
+      "role": "위원",
+      "district": "경기 하남시갑",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/4A067125.webp"
+    },
+    {
+      "monaCd": "V429892C",
+      "name": "정성호",
+      "role": "위원",
+      "district": "경기 동두천시양주시연천군갑",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/V429892C.webp"
+    },
+    {
+      "monaCd": "UHB5553T",
+      "name": "정태호",
+      "role": "위원",
+      "district": "서울 관악구을",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/UHB5553T.webp"
+    },
+    {
+      "monaCd": "GX22581L",
+      "name": "강민국",
+      "role": "위원",
+      "district": "경남 진주시을",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/GX22581L.webp"
+    },
+    {
+      "monaCd": "1Y73132H",
+      "name": "김상훈",
+      "role": "위원",
+      "district": "대구 서구",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/1Y73132H.webp"
+    },
+    {
+      "monaCd": "FU87526G",
+      "name": "박수영",
+      "role": "위원",
+      "district": "부산 남구",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/FU87526G.webp"
+    },
+    {
+      "monaCd": "PYA8594I",
+      "name": "안상훈",
+      "role": "위원",
+      "district": "비례대표",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/PYA8594I.webp"
+    },
+    {
+      "monaCd": "9VR65006",
+      "name": "윤영석",
+      "role": "위원",
+      "district": "경남 양산시갑",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/9VR65006.webp"
+    },
+    {
+      "monaCd": "NLS46526",
+      "name": "이종욱",
+      "role": "위원",
+      "district": "경남 창원시진해구",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/NLS46526.webp"
+    },
+    {
+      "monaCd": "EH27538E",
+      "name": "임이자",
+      "role": "위원",
+      "district": "경북 상주시문경시 ",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/EH27538E.webp"
+    },
+    {
+      "monaCd": "QWL7778X",
+      "name": "이준석",
+      "role": "위원",
+      "district": "경기 화성시을",
+      "partyName": "개혁신당",
+      "color": "#FF7210",
+      "partyLogo": "/party-logos/reform.svg",
+      "photo": "/member-photos/QWL7778X.webp"
+    },
+    {
+      "monaCd": "V2R7430Z",
+      "name": "이춘석",
+      "role": "위원",
+      "district": "전북 익산시갑",
+      "partyName": "무소속",
+      "color": "#9AA0A6",
+      "partyLogo": null,
+      "photo": "/member-photos/V2R7430Z.webp"
+    }
+  ],
+  "pendingTotal": 1283,
+  "processedTotal": 932,
+  "passedTotal": 92,
+  "pending": [
+    {
+      "billId": "PRC_3ACE35D2E94E48B8BBF4BC7F0EEE39",
+      "name": "소득세법 일부개정법률안",
+      "proposer": "나경원의원 등 19인",
+      "proposedAt": "2026-12-02",
+      "referredAt": "2026-12-03",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_I2G5F0G6N0O5M1N7L2M6K4G3G0F7F9",
+      "name": "국가재정법 일부개정법률안",
+      "proposer": "주호영의원 등 10인",
+      "proposedAt": "2026-12-02",
+      "referredAt": "2026-12-03",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_C0CDC63954AE4200AACF109D611ED5",
+      "name": "국가를 당사자로 하는 계약에 관한 법률 일부개정법률안",
+      "proposer": "서왕진의원 등 10인",
+      "proposedAt": "2026-12-02",
+      "referredAt": "2026-12-03",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_50517128DB554AE5B43161DEFC1296",
+      "name": "공공기관의 운영에 관한 법률 일부개정법률안",
+      "proposer": "김위상의원 등 12인",
+      "proposedAt": "2026-12-01",
+      "referredAt": "2026-12-02",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_5D844B04B6AA4A34B79CA38C1B7F28",
+      "name": "관세법 일부개정법률안",
+      "proposer": "박수영의원 등 10인",
+      "proposedAt": "2026-12-01",
+      "referredAt": "2026-12-02",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_D5F35534FFA54696ABD668A082DD07",
+      "name": "종합부동산세법 일부개정법률안",
+      "proposer": "이종욱의원 등 11인",
+      "proposedAt": "2026-11-30",
+      "referredAt": "2026-12-01",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_43363D0FBB5547D8AA168B02D1BC9B",
+      "name": "조세특례제한법 일부개정법률안",
+      "proposer": "김예지의원 등 11인",
+      "proposedAt": "2026-11-30",
+      "referredAt": "2026-12-01",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_21E0558400704B958D73B86D16050D",
+      "name": "세무사법 일부개정법률안",
+      "proposer": "김태호의원 등 10인",
+      "proposedAt": "2026-11-26",
+      "referredAt": "2026-11-27",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_D4F5F54501774AA5BEDE2976BF7B55",
+      "name": "관세사법 일부개정법률안",
+      "proposer": "김태호의원 등 10인",
+      "proposedAt": "2026-11-26",
+      "referredAt": "2026-11-27",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_5729F8B4112B48ABA45B1891C1BADF",
+      "name": "대한민국과 미합중국 간 전략적투자의 운영 및 관리를 위한 특별법 일부개정법률안",
+      "proposer": "차규근의원 등 10인",
+      "proposedAt": "2026-11-26",
+      "referredAt": "2026-11-27",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_E182263F9C52498BA4958C20D71C39",
+      "name": "관세사법 일부개정법률안",
+      "proposer": "이광희의원 등 11인",
+      "proposedAt": "2026-11-25",
+      "referredAt": "2026-11-26",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_18BB5F5550384986B82E9106BC568B",
+      "name": "세무사법 일부개정법률안",
+      "proposer": "이광희의원 등 11인",
+      "proposedAt": "2026-11-25",
+      "referredAt": "2026-11-26",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_E8DA759E1F4E4565B656BBDEAED36C",
+      "name": "부담금관리 기본법 일부개정법률안",
+      "proposer": "허영의원 등 10인",
+      "proposedAt": "2026-11-23",
+      "referredAt": "2026-11-24",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_FD5D545F40DA4B7980217EBD51A23C",
+      "name": "조세특례제한법 일부개정법률안",
+      "proposer": "안상훈의원 등 10인",
+      "proposedAt": "2026-11-23",
+      "referredAt": "2026-11-24",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_E9A1368B778B4B61B8215419554F94",
+      "name": "조세특례제한법 일부개정법률안",
+      "proposer": "이건태의원 등 13인",
+      "proposedAt": "2026-11-23",
+      "referredAt": "2026-11-24",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_9DE572A152694529BD96414E42E013",
+      "name": "담배사업법 일부개정법률안",
+      "proposer": "정진욱의원 등 21인",
+      "proposedAt": "2026-11-20",
+      "referredAt": "2026-11-23",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_514A2247CDAD400EB0EB0D4B383108",
+      "name": "조세특례제한법 일부개정법률안",
+      "proposer": "김석기의원 등 12인",
+      "proposedAt": "2026-11-20",
+      "referredAt": "2026-11-23",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_6E9EB032A80844F99112EE731D2AE8",
+      "name": "조세특례제한법 일부개정법률안",
+      "proposer": "송재봉의원 등 16인",
+      "proposedAt": "2026-11-20",
+      "referredAt": "2026-11-23",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_559DFF9C723247069376E32EBB969F",
+      "name": "국유재산특례제한법 일부개정법률안",
+      "proposer": "복기왕의원 등 10인",
+      "proposedAt": "2026-11-20",
+      "referredAt": "2026-11-23",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_AE298569096E4A3FA09F47E7D871F7",
+      "name": "개별소비세법 일부개정법률안",
+      "proposer": "윤건영의원 등 10인",
+      "proposedAt": "2026-11-20",
+      "referredAt": "2026-11-23",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    }
+  ],
+  "processed": [
+    {
+      "billId": "PRC_5B83297D2E854B25B3BF27CC4F510B",
+      "name": "조세특례제한법 일부개정법률안(대안)",
+      "proposer": "재정경제기획위원장",
+      "proposedAt": "2026-12-01",
+      "referredAt": null,
+      "processedAt": "2026-12-02",
+      "result": "원안가결",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_4BECB1B42D2D4A4585C1EF6A956843",
+      "name": "농어촌특별세법 일부개정법률안(대안)",
+      "proposer": "재정경제기획위원장",
+      "proposedAt": "2026-12-01",
+      "referredAt": null,
+      "processedAt": "2026-12-02",
+      "result": "원안가결",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_598BE529D2F245D490503A877AB907",
+      "name": "종합부동산세법 일부개정법률안(대안)",
+      "proposer": "재정경제기획위원장",
+      "proposedAt": "2026-12-01",
+      "referredAt": null,
+      "processedAt": "2026-12-02",
+      "result": "원안가결",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_268145733FEB442382832A44369A39",
+      "name": "상속세 및 증여세법 일부개정법률안(대안)",
+      "proposer": "재정경제기획위원장",
+      "proposedAt": "2026-12-01",
+      "referredAt": null,
+      "processedAt": "2026-12-02",
+      "result": "원안가결",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_48EF2FA475A54563B98769FE325F66",
+      "name": "법인세법 일부개정법률안(대안)",
+      "proposer": "재정경제기획위원장",
+      "proposedAt": "2026-12-01",
+      "referredAt": null,
+      "processedAt": "2026-12-02",
+      "result": "원안가결",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_947B313C51A749D7A6E736ABB483DD",
+      "name": "소득세법 일부개정법률안(대안)",
+      "proposer": "재정경제기획위원장",
+      "proposedAt": "2026-12-01",
+      "referredAt": null,
+      "processedAt": "2026-12-02",
+      "result": "원안가결",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_542B8546F65D4124BC378520B5AF51",
+      "name": "국세기본법 일부개정법률안(대안)",
+      "proposer": "재정경제기획위원장",
+      "proposedAt": "2026-12-01",
+      "referredAt": null,
+      "processedAt": "2026-12-02",
+      "result": "원안가결",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_3A36F335E7C14BE1BBCC79BDF1FAF7",
+      "name": "관세법 일부개정법률안(대안)",
+      "proposer": "재정경제기획위원장",
+      "proposedAt": "2026-12-01",
+      "referredAt": null,
+      "processedAt": "2026-12-02",
+      "result": "원안가결",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_527728A2252749D782606AD848062B",
+      "name": "부가가치세법 일부개정법률안(대안)",
+      "proposer": "재정경제기획위원장",
+      "proposedAt": "2026-12-01",
+      "referredAt": null,
+      "processedAt": "2026-12-02",
+      "result": "원안가결",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_6474A0F7E42640FD8BCFE6374A3A25",
+      "name": "국유재산특례제한법 일부개정법률안(대안)",
+      "proposer": "재정경제기획위원장",
+      "proposedAt": "2026-11-30",
+      "referredAt": null,
+      "processedAt": "2026-12-02",
+      "result": "원안가결",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_8DDA1D8047394196B5D9B177138806",
+      "name": "소득세법 일부개정법률안",
+      "proposer": "안도걸의원 등 10인",
+      "proposedAt": "2026-11-09",
+      "referredAt": "2026-11-10",
+      "processedAt": "2026-12-02",
+      "result": "대안반영폐기",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_B81C5A651CD74C07AFAB2855FA3899",
+      "name": "법인세법 일부개정법률안",
+      "proposer": "안도걸의원 등 10인",
+      "proposedAt": "2026-11-09",
+      "referredAt": "2026-11-10",
+      "processedAt": "2026-12-02",
+      "result": "대안반영폐기",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_3395C236CEE945E781C767FDA820A0",
+      "name": "조세특례제한법 일부개정법률안",
+      "proposer": "안도걸의원 등 10인",
+      "proposedAt": "2026-11-09",
+      "referredAt": "2026-11-10",
+      "processedAt": "2026-12-02",
+      "result": "대안반영폐기",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_0F138FBEB4E344EBA9BD58C2D41C37",
+      "name": "조세특례제한법 일부개정법률안",
+      "proposer": "배준영의원 등 13인",
+      "proposedAt": "2026-11-09",
+      "referredAt": "2026-11-10",
+      "processedAt": "2026-12-02",
+      "result": "대안반영폐기",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_CECEA288D5FC416E9056CBD4B54511",
+      "name": "조세특례제한법 일부개정법률안",
+      "proposer": "오기형의원 등 10인",
+      "proposedAt": "2026-11-02",
+      "referredAt": "2026-11-03",
+      "processedAt": "2026-12-02",
+      "result": "대안반영폐기",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_974F5E9BB1444132804E4850332AD9",
+      "name": "조세특례제한법 일부개정법률안",
+      "proposer": "김영환의원 등 11인",
+      "proposedAt": "2026-11-02",
+      "referredAt": "2026-11-03",
+      "processedAt": "2026-12-02",
+      "result": "대안반영폐기",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_6C91C9A0C59449B68A8FB074053635",
+      "name": "조세특례제한법 일부개정법률안",
+      "proposer": "정태호의원 등 13인",
+      "proposedAt": "2026-10-29",
+      "referredAt": "2026-10-30",
+      "processedAt": "2026-12-02",
+      "result": "대안반영폐기",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_62B696FAC8074FB489F5DBB8B96650",
+      "name": "조세특례제한법 일부개정법률안",
+      "proposer": "조승래의원 등 13인",
+      "proposedAt": "2026-10-29",
+      "referredAt": "2026-10-30",
+      "processedAt": "2026-12-02",
+      "result": "대안반영폐기",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_60498D6AA0024FF9A442C311BD8AED",
+      "name": "조세특례제한법 일부개정법률안",
+      "proposer": "윤후덕의원 등 10인",
+      "proposedAt": "2026-10-28",
+      "referredAt": "2026-10-29",
+      "processedAt": "2026-12-02",
+      "result": "대안반영폐기",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_F6F39CB507EF47A2970A7D31302A86",
+      "name": "조세특례제한법 일부개정법률안",
+      "proposer": "이춘석의원 등 10인",
+      "proposedAt": "2026-10-28",
+      "referredAt": "2026-10-29",
+      "processedAt": "2026-12-02",
+      "result": "대안반영폐기",
+      "predecessor": null
+    }
+  ]
+}

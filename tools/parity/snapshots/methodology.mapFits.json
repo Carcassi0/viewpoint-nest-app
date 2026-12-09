@@ -1,0 +1,254 @@
+[
+  {
+    "age": 22,
+    "variant": "base",
+    "dims": 1,
+    "legislators": 320,
+    "rollCallsUsed": 231,
+    "rollCallsTotal": 1918,
+    "correctClass": [
+      97.185867
+    ],
+    "apre": [
+      0.84495
+    ],
+    "r1": 1,
+    "r2": null
+  },
+  {
+    "age": 22,
+    "variant": "boycott_nay",
+    "dims": 1,
+    "legislators": 320,
+    "rollCallsUsed": 469,
+    "rollCallsTotal": 1918,
+    "correctClass": [
+      98.610291
+    ],
+    "apre": [
+      0.954703
+    ],
+    "r1": 0.9950414323653037,
+    "r2": null
+  },
+  {
+    "age": 22,
+    "variant": "lop05",
+    "dims": 1,
+    "legislators": 318,
+    "rollCallsUsed": 163,
+    "rollCallsTotal": 1918,
+    "correctClass": [
+      97.305092
+    ],
+    "apre": [
+      0.887174
+    ],
+    "r1": 0.9968505004567955,
+    "r2": null
+  },
+  {
+    "age": 22,
+    "variant": "base_2d",
+    "dims": 2,
+    "legislators": 320,
+    "rollCallsUsed": 231,
+    "rollCallsTotal": 1918,
+    "correctClass": [
+      97.199768,
+      97.696266
+    ],
+    "apre": [
+      0.845716,
+      0.873071
+    ],
+    "r1": 0.9993064801150304,
+    "r2": null
+  },
+  {
+    "age": 22,
+    "variant": "boycott_nay_2d",
+    "dims": 2,
+    "legislators": 320,
+    "rollCallsUsed": 469,
+    "rollCallsTotal": 1918,
+    "correctClass": [
+      98.605995,
+      98.833603
+    ],
+    "apre": [
+      0.954563,
+      0.961982
+    ],
+    "r1": 0.9937699236723491,
+    "r2": 0.015516078687113204
+  },
+  {
+    "age": 21,
+    "variant": "base",
+    "dims": 1,
+    "legislators": 318,
+    "rollCallsUsed": 329,
+    "rollCallsTotal": 3272,
+    "correctClass": [
+      95.975288
+    ],
+    "apre": [
+      0.609314
+    ],
+    "r1": 1,
+    "r2": null
+  },
+  {
+    "age": 21,
+    "variant": "boycott_nay",
+    "dims": 1,
+    "legislators": 322,
+    "rollCallsUsed": 435,
+    "rollCallsTotal": 3272,
+    "correctClass": [
+      97.06675
+    ],
+    "apre": [
+      0.839466
+    ],
+    "r1": 0.9842305310219703,
+    "r2": null
+  },
+  {
+    "age": 21,
+    "variant": "lop05",
+    "dims": 1,
+    "legislators": 317,
+    "rollCallsUsed": 174,
+    "rollCallsTotal": 3272,
+    "correctClass": [
+      95.049271
+    ],
+    "apre": [
+      0.697377
+    ],
+    "r1": 0.9886694594663493,
+    "r2": null
+  },
+  {
+    "age": 21,
+    "variant": "base_2d",
+    "dims": 2,
+    "legislators": 318,
+    "rollCallsUsed": 329,
+    "rollCallsTotal": 3272,
+    "correctClass": [
+      95.978073,
+      96.357399
+    ],
+    "apre": [
+      0.609584,
+      0.646406
+    ],
+    "r1": 0.9990010109138608,
+    "r2": null
+  },
+  {
+    "age": 21,
+    "variant": "boycott_nay_2d",
+    "dims": 2,
+    "legislators": 322,
+    "rollCallsUsed": 435,
+    "rollCallsTotal": 3272,
+    "correctClass": [
+      97.069695,
+      97.363609
+    ],
+    "apre": [
+      0.839628,
+      0.855713
+    ],
+    "r1": 0.9823079190201087,
+    "r2": 0.8942975888105302
+  },
+  {
+    "age": 20,
+    "variant": "base",
+    "dims": 1,
+    "legislators": 317,
+    "rollCallsUsed": 269,
+    "rollCallsTotal": 3491,
+    "correctClass": [
+      94.796478
+    ],
+    "apre": [
+      0.41817
+    ],
+    "r1": 1,
+    "r2": null
+  },
+  {
+    "age": 20,
+    "variant": "boycott_nay",
+    "dims": 1,
+    "legislators": 317,
+    "rollCallsUsed": 644,
+    "rollCallsTotal": 3491,
+    "correctClass": [
+      97.336716
+    ],
+    "apre": [
+      0.897532
+    ],
+    "r1": 0.8394201143127527,
+    "r2": null
+  },
+  {
+    "age": 20,
+    "variant": "lop05",
+    "dims": 1,
+    "legislators": 312,
+    "rollCallsUsed": 157,
+    "rollCallsTotal": 3491,
+    "correctClass": [
+      93.381393
+    ],
+    "apre": [
+      0.483248
+    ],
+    "r1": 0.9921454358965311,
+    "r2": null
+  },
+  {
+    "age": 20,
+    "variant": "base_2d",
+    "dims": 2,
+    "legislators": 317,
+    "rollCallsUsed": 269,
+    "rollCallsTotal": 3491,
+    "correctClass": [
+      94.746696,
+      95.377968
+    ],
+    "apre": [
+      0.412603,
+      0.483189
+    ],
+    "r1": 0.9989108245931567,
+    "r2": null
+  },
+  {
+    "age": 20,
+    "variant": "boycott_nay_2d",
+    "dims": 2,
+    "legislators": 317,
+    "rollCallsUsed": 644,
+    "rollCallsTotal": 3491,
+    "correctClass": [
+      97.249924,
+      97.856079
+    ],
+    "apre": [
+      0.894193,
+      0.917515
+    ],
+    "r1": 0.8696009246986599,
+    "r2": 0.1651734471665486
+  }
+]

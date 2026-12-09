@@ -1,0 +1,87 @@
+[
+  {
+    "date": "2020-01-09",
+    "parties": [
+      {
+        "name": "자유한국당",
+        "color": "#C9151E",
+        "logo": "/party-logos/liberty-korea.svg"
+      }
+    ],
+    "boycottRollCalls": 200,
+    "rollCalls": 200,
+    "firstRollCallId": 436
+  },
+  {
+    "date": "2018-12-07",
+    "parties": [
+      {
+        "name": "정의당",
+        "color": "#FFCC00",
+        "logo": "/party-logos/justice.svg"
+      },
+      {
+        "name": "민주평화당",
+        "color": "#3DB54A",
+        "logo": "/party-logos/democracy-peace.png"
+      },
+      {
+        "name": "바른미래당",
+        "color": "#00B5E2",
+        "logo": "/party-logos/bareunmirae.svg"
+      }
+    ],
+    "boycottRollCalls": 119,
+    "rollCalls": 199,
+    "firstRollCallId": 1376
+  },
+  {
+    "date": "2018-12-08",
+    "parties": [
+      {
+        "name": "정의당",
+        "color": "#FFCC00",
+        "logo": "/party-logos/justice.svg"
+      },
+      {
+        "name": "민주평화당",
+        "color": "#3DB54A",
+        "logo": "/party-logos/democracy-peace.png"
+      },
+      {
+        "name": "바른미래당",
+        "color": "#00B5E2",
+        "logo": "/party-logos/bareunmirae.svg"
+      }
+    ],
+    "boycottRollCalls": 28,
+    "rollCalls": 29,
+    "firstRollCallId": 1343
+  },
+  {
+    "date": "2019-12-27",
+    "parties": [
+      {
+        "name": "자유한국당",
+        "color": "#C9151E",
+        "logo": "/party-logos/liberty-korea.svg"
+      }
+    ],
+    "boycottRollCalls": 28,
+    "rollCalls": 28,
+    "firstRollCallId": 641
+  },
+  {
+    "date": "2018-07-26",
+    "parties": [
+      {
+        "name": "정의당",
+        "color": "#FFCC00",
+        "logo": "/party-logos/justice.svg"
+      }
+    ],
+    "boycottRollCalls": 14,
+    "rollCalls": 43,
+    "firstRollCallId": 1836
+  }
+]

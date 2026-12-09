@@ -1,0 +1,39 @@
+{
+  "monaCd": "6N28669V",
+  "name": "서형수",
+  "nameHanja": "徐炯洙",
+  "nameEn": "SEO HYUNGSOO",
+  "birthDate": "1957-04-05",
+  "photo": "/member-photos/6N28669V.webp",
+  "links": [],
+  "terms": [
+    {
+      "age": 20,
+      "district": "경남 양산시을",
+      "electType": "지역구",
+      "reelection": "초선",
+      "termStart": "2016-05-30",
+      "termEnd": "2020-05-30",
+      "total": 3491,
+      "participation": 0.8865654540246348,
+      "deviationRate": 0.0036231884057971015,
+      "deviations": 11,
+      "yea": 3009,
+      "nay": 27,
+      "abstain": 59,
+      "absent": 396,
+      "boycottAbsent": 0
+    }
+  ],
+  "memberships": [
+    {
+      "age": 20,
+      "partyId": 25,
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "logo": "/party-logos/democratic.svg",
+      "start": "2016-05-30",
+      "end": "2020-05-29"
+    }
+  ]
+}

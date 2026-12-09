@@ -1,0 +1,65 @@
+[
+  {
+    "id": 25,
+    "name": "더불어민주당",
+    "color": "#152484",
+    "logo": "/party-logos/democratic.svg",
+    "members": 185
+  },
+  {
+    "id": 9,
+    "name": "국민의힘",
+    "color": "#E61E2B",
+    "logo": "/party-logos/people-power.svg",
+    "members": 113
+  },
+  {
+    "id": 39,
+    "name": "조국혁신당",
+    "color": "#0073CF",
+    "logo": "/party-logos/rebuilding-korea.svg",
+    "members": 14
+  },
+  {
+    "id": 1,
+    "name": "무소속",
+    "color": "#9AA0A6",
+    "logo": null,
+    "members": 12
+  },
+  {
+    "id": 40,
+    "name": "진보당",
+    "color": "#D6001C",
+    "logo": "/party-logos/progressive.svg",
+    "members": 4
+  },
+  {
+    "id": 34,
+    "name": "개혁신당",
+    "color": "#FF7210",
+    "logo": "/party-logos/reform.svg",
+    "members": 3
+  },
+  {
+    "id": 12,
+    "name": "기본소득당",
+    "color": "#00D2C3",
+    "logo": "/party-logos/basic-income.svg",
+    "members": 1
+  },
+  {
+    "id": 41,
+    "name": "사회민주당",
+    "color": "#F58400",
+    "logo": "/party-logos/social-democratic.svg",
+    "members": 1
+  },
+  {
+    "id": 38,
+    "name": "새로운미래",
+    "color": "#45BABD",
+    "logo": "/party-logos/new-future.svg",
+    "members": 1
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "needsDong": true,
+  "districtsByAge": {
+    "20": 2,
+    "21": 2,
+    "22": 2
+  },
+  "dong": {
+    "code": "32020110",
+    "sido": "강원",
+    "sigungu": "원주시",
+    "emd": "문막읍"
+  },
+  "results": [
+    {
+      "age": 22,
+      "district": "강원 원주시갑",
+      "label": "원주시 갑",
+      "share": 1,
+      "partial": false,
+      "approx": false,
+      "members": [
+        {
+          "monaCd": "6RD62559",
+          "name": "박정하",
+          "photo": "/member-photos/6RD62559.webp",
+          "partyName": "국민의힘",
+          "color": "#E61E2B",
+          "partyLogo": "/party-logos/people-power.svg",
+          "termStart": "2024-05-30",
+          "termEnd": "2028-05-30"
+        }
+      ]
+    },
+    {
+      "age": 21,
+      "district": "강원 원주시갑",
+      "label": "원주시 갑",
+      "share": 1,
+      "partial": false,
+      "approx": false,
+      "members": [
+        {
+          "monaCd": "4A067125",
+          "name": "이광재",
+          "photo": "/member-photos/4A067125.webp",
+          "partyName": "더불어민주당",
+          "color": "#152484",
+          "partyLogo": "/party-logos/democratic.svg",
+          "termStart": "2020-05-30",
+          "termEnd": "2022-04-29"
+        },
+        {
+          "monaCd": "6RD62559",
+          "name": "박정하",
+          "photo": "/member-photos/6RD62559.webp",
+          "partyName": "국민의힘",
+          "color": "#E61E2B",
+          "partyLogo": "/party-logos/people-power.svg",
+          "termStart": "2022-06-01",
+          "termEnd": "2024-05-30"
+        }
+      ]
+    },
+    {
+      "age": 20,
+      "district": "강원 원주시갑",
+      "label": "원주시 갑",
+      "share": 1,
+      "partial": false,
+      "approx": false,
+      "members": [
+        {
+          "monaCd": "NNP30098",
+          "name": "김기선",
+          "photo": "/member-photos/NNP30098.webp",
+          "partyName": "미래통합당",
+          "color": "#EF426F",
+          "partyLogo": "/party-logos/united-future.svg",
+          "termStart": "2016-05-30",
+          "termEnd": "2020-05-30"
+        }
+      ]
+    }
+  ]
+}

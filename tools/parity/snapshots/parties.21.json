@@ -1,0 +1,155 @@
+[
+  {
+    "id": 25,
+    "name": "더불어민주당",
+    "color": "#152484",
+    "logo": "/party-logos/democratic.svg",
+    "members": 183,
+    "rollCalls": 3272,
+    "cohesion": 0.9945752586989965
+  },
+  {
+    "id": 9,
+    "name": "국민의힘",
+    "color": "#E61E2B",
+    "logo": "/party-logos/people-power.svg",
+    "members": 129,
+    "rollCalls": 3211,
+    "cohesion": 0.9621163846514503
+  },
+  {
+    "id": 8,
+    "name": "미래통합당",
+    "color": "#EF426F",
+    "logo": "/party-logos/united-future.svg",
+    "members": 103,
+    "rollCalls": 61,
+    "cohesion": 0.9894637198007984
+  },
+  {
+    "id": 36,
+    "name": "더불어민주연합",
+    "color": "#152484",
+    "logo": "/party-logos/democratic-alliance.svg",
+    "members": 14,
+    "rollCalls": 3,
+    "cohesion": 1
+  },
+  {
+    "id": 10,
+    "name": "정의당",
+    "color": "#FFCC00",
+    "logo": "/party-logos/justice.svg",
+    "members": 8,
+    "rollCalls": 3164,
+    "cohesion": 0.9966426858513189
+  },
+  {
+    "id": 11,
+    "name": "녹색정의당",
+    "color": "#FFCC00",
+    "logo": "/party-logos/green-justice.svg",
+    "members": 6,
+    "rollCalls": 108,
+    "cohesion": 1
+  },
+  {
+    "id": 34,
+    "name": "개혁신당",
+    "color": "#FF7210",
+    "logo": "/party-logos/reform.svg",
+    "members": 5,
+    "rollCalls": 77,
+    "cohesion": 1
+  },
+  {
+    "id": 38,
+    "name": "새로운미래",
+    "color": "#45BABD",
+    "logo": "/party-logos/new-future.svg",
+    "members": 5,
+    "rollCalls": 77,
+    "cohesion": 1
+  },
+  {
+    "id": 27,
+    "name": "열린민주당",
+    "color": "#003E9B",
+    "logo": "/party-logos/open-democratic.svg",
+    "members": 4,
+    "rollCalls": 1518,
+    "cohesion": 0.9945232760766742
+  },
+  {
+    "id": 30,
+    "name": "국민의당",
+    "color": "#006241",
+    "logo": "/party-logos/peoples-2020.svg",
+    "members": 3,
+    "rollCalls": 1550,
+    "cohesion": 0.9670710571923743
+  },
+  {
+    "id": 40,
+    "name": "진보당",
+    "color": "#D6001C",
+    "logo": "/party-logos/progressive.svg",
+    "members": 1,
+    "rollCalls": 1111,
+    "cohesion": null
+  },
+  {
+    "id": 32,
+    "name": "시대전환",
+    "color": "#5A147E",
+    "logo": null,
+    "members": 1,
+    "rollCalls": 2928,
+    "cohesion": null
+  },
+  {
+    "id": 12,
+    "name": "기본소득당",
+    "color": "#00D2C3",
+    "logo": "/party-logos/basic-income.svg",
+    "members": 1,
+    "rollCalls": 3211,
+    "cohesion": null
+  },
+  {
+    "id": 13,
+    "name": "새진보연합",
+    "color": "#00D2C3",
+    "logo": "/party-logos/new-progressive-alliance.svg",
+    "members": 1,
+    "rollCalls": 61,
+    "cohesion": null
+  },
+  {
+    "id": 37,
+    "name": "자유통일당",
+    "color": "#9AA0A6",
+    "logo": "/party-logos/liberty-unification.svg",
+    "members": 1,
+    "rollCalls": 19,
+    "cohesion": null
+  },
+  {
+    "id": 39,
+    "name": "조국혁신당",
+    "color": "#0073CF",
+    "logo": "/party-logos/rebuilding-korea.svg",
+    "members": 1,
+    "rollCalls": 19,
+    "cohesion": null
+  },
+  {
+    "id": 33,
+    "name": "한국의희망",
+    "color": "#9AA0A6",
+    "logo": null,
+    "members": 1,
+    "rollCalls": 685,
+    "cohesion": null
+  }
+]

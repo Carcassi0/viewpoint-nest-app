@@ -1,0 +1,696 @@
+[
+  {
+    "id": 6836,
+    "billName": "장애인복지법 일부개정법률안(대안)(보건복지위원장)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 154,
+    "nay": 49,
+    "abstain": 1,
+    "absent": 95,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6837,
+    "billName": "노인복지법 일부개정법률안(대안)(보건복지위원장)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 157,
+    "nay": 37,
+    "abstain": 4,
+    "absent": 101,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6838,
+    "billName": "아동·청소년의 성보호에 관한 법률 일부개정법률안(대안)(성평등가족위원장)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 152,
+    "nay": 34,
+    "abstain": 3,
+    "absent": 110,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6839,
+    "billName": "성폭력범죄의 처벌 등에 관한 특례법 일부개정법률안(대안)(법제사법위원장)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 150,
+    "nay": 0,
+    "abstain": 0,
+    "absent": 149,
+    "contested": [
+      "boycott"
+    ]
+  },
+  {
+    "id": 6840,
+    "billName": "군사기밀 보호법 일부개정법률안(대안)(국방위원장)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 155,
+    "nay": 49,
+    "abstain": 0,
+    "absent": 95,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6841,
+    "billName": "스토킹범죄의 처벌 등에 관한 법률 일부개정법률안(대안)(법제사법위원장)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 149,
+    "nay": 3,
+    "abstain": 0,
+    "absent": 147,
+    "contested": [
+      "boycott"
+    ]
+  },
+  {
+    "id": 6842,
+    "billName": "형사사법절차 전자화 촉진법 일부개정법률안(대안)(법제사법위원장)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 149,
+    "nay": 1,
+    "abstain": 0,
+    "absent": 149,
+    "contested": [
+      "boycott"
+    ]
+  },
+  {
+    "id": 6843,
+    "billName": "전기통신금융사기 피해 방지 및 피해금 환급에 관한 특별법 일부개정법률안(대안)(정무위원장)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 151,
+    "nay": 18,
+    "abstain": 0,
+    "absent": 130,
+    "contested": [
+      "dissent",
+      "party_split",
+      "boycott"
+    ]
+  },
+  {
+    "id": 6844,
+    "billName": "전자금융거래법 일부개정법률안(대안)(정무위원장)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 152,
+    "nay": 3,
+    "abstain": 0,
+    "absent": 144,
+    "contested": [
+      "boycott"
+    ]
+  },
+  {
+    "id": 6845,
+    "billName": "제9회 전국동시지방선거 투표용지 부족 사태 등 국민참정권 침해 의혹 진상규명을 위한 특별검사의 임명 등에 관한 법률 일부개정법률안(김용민의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "수정가결",
+    "yea": 151,
+    "nay": 1,
+    "abstain": 0,
+    "absent": 147,
+    "contested": [
+      "boycott"
+    ]
+  },
+  {
+    "id": 6846,
+    "billName": "공직자 등의 병역사항 신고 및 공개에 관한 법률 일부개정법률안(김병주의원 등 11인)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 153,
+    "nay": 47,
+    "abstain": 0,
+    "absent": 99,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6847,
+    "billName": "국세기본법 일부개정법률안(오기형의원 등 11인)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 154,
+    "nay": 46,
+    "abstain": 1,
+    "absent": 98,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6848,
+    "billName": "민사소송법 일부개정법률안(김의겸의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "수정가결",
+    "yea": 151,
+    "nay": 0,
+    "abstain": 0,
+    "absent": 148,
+    "contested": [
+      "boycott"
+    ]
+  },
+  {
+    "id": 6849,
+    "billName": "법원조직법 일부개정법률안(김의겸의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 152,
+    "nay": 1,
+    "abstain": 0,
+    "absent": 146,
+    "contested": [
+      "boycott"
+    ]
+  },
+  {
+    "id": 6850,
+    "billName": "특정중대범죄 피의자 등 신상정보 공개에 관한 법률 일부개정법률안(서영교의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 156,
+    "nay": 1,
+    "abstain": 0,
+    "absent": 142,
+    "contested": [
+      "boycott"
+    ]
+  },
+  {
+    "id": 6851,
+    "billName": "경범죄 처벌법 일부개정법률안(이해식의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "수정가결",
+    "yea": 154,
+    "nay": 45,
+    "abstain": 1,
+    "absent": 99,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6852,
+    "billName": "집회 및 시위에 관한 법률 일부개정법률안(이해식의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 152,
+    "nay": 48,
+    "abstain": 1,
+    "absent": 98,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6865,
+    "billName": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 일부개정법률안(한준호의원 등 11인)",
+    "date": "2026-09-17",
+    "result": "수정가결",
+    "yea": 156,
+    "nay": 49,
+    "abstain": 0,
+    "absent": 94,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6866,
+    "billName": "대통령 등의 경호에 관한 법률 일부개정법률안(천준호의원 등 15인)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 162,
+    "nay": 77,
+    "abstain": 0,
+    "absent": 60,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6867,
+    "billName": "방문판매 등에 관한 법률 일부개정법률안(유동수의원 외 34인)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 151,
+    "nay": 11,
+    "abstain": 1,
+    "absent": 136,
+    "contested": [
+      "party_split",
+      "boycott"
+    ]
+  },
+  {
+    "id": 6868,
+    "billName": "독점규제 및 공정거래에 관한 법률 일부개정법률안(유동수의원 외 34인)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 150,
+    "nay": 15,
+    "abstain": 2,
+    "absent": 132,
+    "contested": [
+      "dissent",
+      "party_split",
+      "boycott"
+    ]
+  },
+  {
+    "id": 6869,
+    "billName": "금융위원회의 설치 등에 관한 법률 일부개정법률안(박상혁의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 148,
+    "nay": 21,
+    "abstain": 2,
+    "absent": 128,
+    "contested": [
+      "dissent",
+      "party_split",
+      "boycott"
+    ]
+  },
+  {
+    "id": 6870,
+    "billName": "석유 및 석유대체연료 사업법 일부개정법률안(장철민의원 등 12인)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 157,
+    "nay": 72,
+    "abstain": 1,
+    "absent": 69,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6871,
+    "billName": "국가경찰과 자치경찰의 조직 및 운영에 관한 법률 일부개정법률안(이해식의원 등 12인)",
+    "date": "2026-09-17",
+    "result": "수정가결",
+    "yea": 154,
+    "nay": 49,
+    "abstain": 0,
+    "absent": 96,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6872,
+    "billName": "공직선거법 일부개정법률안(이해식의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "수정가결",
+    "yea": 155,
+    "nay": 47,
+    "abstain": 0,
+    "absent": 97,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6873,
+    "billName": "공무원 재해보상법 일부개정법률안(이해식의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "수정가결",
+    "yea": 154,
+    "nay": 49,
+    "abstain": 0,
+    "absent": 96,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6874,
+    "billName": "아동복지법 일부개정법률안(서영석의원 등 11인)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 155,
+    "nay": 34,
+    "abstain": 3,
+    "absent": 107,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6875,
+    "billName": "의료사고 피해구제 및 의료분쟁 조정 등에 관한 법률 일부개정법률안(서영석의원 등 11인)",
+    "date": "2026-09-17",
+    "result": "수정가결",
+    "yea": 154,
+    "nay": 38,
+    "abstain": 3,
+    "absent": 104,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6876,
+    "billName": "지방세기본법 일부개정법률안(이해식의원 등 11인)",
+    "date": "2026-09-17",
+    "result": "수정가결",
+    "yea": 157,
+    "nay": 47,
+    "abstain": 0,
+    "absent": 95,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6877,
+    "billName": "인신매매등방지 및 피해자보호 등에 관한 법률 일부개정법률안(이수진의원 등 13인)",
+    "date": "2026-09-17",
+    "result": "수정가결",
+    "yea": 152,
+    "nay": 34,
+    "abstain": 2,
+    "absent": 111,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6878,
+    "billName": "성매매방지 및 피해자보호 등에 관한 법률 일부개정법률안(이수진의원 등 11인)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 153,
+    "nay": 36,
+    "abstain": 1,
+    "absent": 109,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6879,
+    "billName": "검사징계법 일부개정법률안(김기표의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 145,
+    "nay": 52,
+    "abstain": 0,
+    "absent": 102,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6880,
+    "billName": "특별검사의 임명 등에 관한 법률 일부개정법률안(김동아의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "수정가결",
+    "yea": 161,
+    "nay": 71,
+    "abstain": 0,
+    "absent": 67,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6881,
+    "billName": "성매매알선 등 행위의 처벌에 관한 법률 일부개정법률안(김용민의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 157,
+    "nay": 65,
+    "abstain": 0,
+    "absent": 77,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6882,
+    "billName": "고위공직자범죄수사처 설치 및 운영에 관한 법률 일부개정법률안(김기표의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "수정가결",
+    "yea": 137,
+    "nay": 82,
+    "abstain": 13,
+    "absent": 67,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6883,
+    "billName": "법무사법 일부개정법률안(김동아의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "수정가결",
+    "yea": 146,
+    "nay": 54,
+    "abstain": 0,
+    "absent": 99,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6884,
+    "billName": "폭력행위 등 처벌에 관한 법률 일부개정법률안(이성윤의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "수정가결",
+    "yea": 146,
+    "nay": 52,
+    "abstain": 1,
+    "absent": 100,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6885,
+    "billName": "군사법원법 일부개정법률안(김남희의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "수정가결",
+    "yea": 160,
+    "nay": 68,
+    "abstain": 0,
+    "absent": 71,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6886,
+    "billName": "아동학대범죄의 처벌 등에 관한 특례법 일부개정법률안(박균택의원 등 12인)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 154,
+    "nay": 64,
+    "abstain": 0,
+    "absent": 81,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6887,
+    "billName": "군용물 등 범죄에 관한 특별조치법 일부개정법률안(김남희의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 159,
+    "nay": 68,
+    "abstain": 0,
+    "absent": 72,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6888,
+    "billName": "통신비밀보호법 일부개정법률안(박지원의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "수정가결",
+    "yea": 158,
+    "nay": 69,
+    "abstain": 1,
+    "absent": 71,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6889,
+    "billName": "헌정질서 파괴범죄의 공소시효 등에 관한 특례법 일부개정법률안(이성윤의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "수정가결",
+    "yea": 158,
+    "nay": 70,
+    "abstain": 0,
+    "absent": 71,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6890,
+    "billName": "외국법자문사법 일부개정법률안(박균택의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "수정가결",
+    "yea": 158,
+    "nay": 69,
+    "abstain": 0,
+    "absent": 72,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6891,
+    "billName": "형법 일부개정법률안(김의겸의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 143,
+    "nay": 50,
+    "abstain": 0,
+    "absent": 106,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6892,
+    "billName": "특정강력범죄의 처벌에 관한 특례법 일부개정법률안(박지원의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 157,
+    "nay": 63,
+    "abstain": 0,
+    "absent": 79,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6893,
+    "billName": "사법경찰관리의 직무를 수행할 자와 그 직무범위에 관한 법률 일부개정법률안(김의겸의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 145,
+    "nay": 54,
+    "abstain": 0,
+    "absent": 100,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6894,
+    "billName": "형의 집행 및 수용자의 처우에 관한 법률 일부개정법률안(서영교의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "원안가결",
+    "yea": 147,
+    "nay": 30,
+    "abstain": 0,
+    "absent": 122,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6895,
+    "billName": "공소청법 일부개정법률안(김승원의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "수정가결",
+    "yea": 150,
+    "nay": 2,
+    "abstain": 4,
+    "absent": 143,
+    "contested": [
+      "boycott"
+    ]
+  },
+  {
+    "id": 6896,
+    "billName": "형사소송법 일부개정법률안(서영교의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "수정가결",
+    "yea": 156,
+    "nay": 63,
+    "abstain": 0,
+    "absent": 80,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  },
+  {
+    "id": 6897,
+    "billName": "중대범죄수사청 조직 및 운영에 관한 법률 일부개정법률안(이해식의원 등 10인)",
+    "date": "2026-09-17",
+    "result": "수정가결",
+    "yea": 153,
+    "nay": 47,
+    "abstain": 0,
+    "absent": 99,
+    "contested": [
+      "dissent",
+      "party_split"
+    ]
+  }
+]

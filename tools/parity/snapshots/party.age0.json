@@ -1,0 +1,33 @@
+{
+  "party": {
+    "id": 25,
+    "name": "더불어민주당",
+    "key": "더불어민주당",
+    "color": "#152484",
+    "logo": "/party-logos/democratic.svg"
+  },
+  "ages": [
+    {
+      "age": 22,
+      "members": 185,
+      "rollCalls": 1918,
+      "cohesion": 0.9950753479448583
+    },
+    {
+      "age": 21,
+      "members": 183,
+      "rollCalls": 3272,
+      "cohesion": 0.9945752586989965
+    },
+    {
+      "age": 20,
+      "members": 141,
+      "rollCalls": 3491,
+      "cohesion": 0.9924969039381002
+    }
+  ],
+  "agreement": [],
+  "deviators": [],
+  "members": [],
+  "trend": []
+}

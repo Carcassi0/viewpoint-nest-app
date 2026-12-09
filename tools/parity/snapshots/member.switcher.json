@@ -1,0 +1,74 @@
+{
+  "monaCd": "2KM3589W",
+  "name": "손솔",
+  "nameHanja": "孫率",
+  "nameEn": "SON SOL",
+  "birthDate": "1995-01-02",
+  "photo": "/member-photos/2KM3589W.webp",
+  "links": [
+    {
+      "url": "https://blog.naver.com/sol_foryou",
+      "kind": "blog"
+    },
+    {
+      "url": "https://x.com/sonsol_jinbo",
+      "kind": "x"
+    },
+    {
+      "url": "https://www.facebook.com/sonsol24",
+      "kind": "facebook"
+    },
+    {
+      "url": "https://www.youtube.com/channel/UC696ZLmGUgewOI_uClb54Qg",
+      "kind": "youtube"
+    }
+  ],
+  "terms": [
+    {
+      "age": 22,
+      "district": "비례대표",
+      "electType": "비례대표",
+      "reelection": "초선",
+      "termStart": "2025-06-09",
+      "termEnd": "2028-05-30",
+      "total": 1245,
+      "participation": 0.8939759036144578,
+      "deviationRate": 0,
+      "deviations": 0,
+      "yea": 1005,
+      "nay": 50,
+      "abstain": 58,
+      "absent": 132,
+      "boycottAbsent": 0
+    }
+  ],
+  "memberships": [
+    {
+      "age": 22,
+      "partyId": 25,
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "logo": "/party-logos/democratic.svg",
+      "start": "2025-06-09",
+      "end": "2025-06-12"
+    },
+    {
+      "age": 22,
+      "partyId": 1,
+      "partyName": "무소속",
+      "color": "#9AA0A6",
+      "logo": null,
+      "start": "2025-06-13",
+      "end": "2025-06-15"
+    },
+    {
+      "age": 22,
+      "partyId": 40,
+      "partyName": "진보당",
+      "color": "#D6001C",
+      "logo": "/party-logos/progressive.svg",
+      "start": "2025-06-16",
+      "end": null
+    }
+  ]
+}

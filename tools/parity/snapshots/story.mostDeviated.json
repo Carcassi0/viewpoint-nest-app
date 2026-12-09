@@ -1,0 +1,107 @@
+[
+  {
+    "id": 7779,
+    "billName": "항공보안법 일부개정법률안(대안)(국토교통위원장)",
+    "date": "2025-11-13",
+    "result": "부결",
+    "deviations": 44,
+    "parties": [
+      {
+        "name": "더불어민주당",
+        "color": "#152484",
+        "logo": "/party-logos/democratic.svg",
+        "n": 44
+      }
+    ]
+  },
+  {
+    "id": 7349,
+    "billName": "도서관법 일부개정법률안(대안)(문화체육관광위원장)",
+    "date": "2026-03-31",
+    "result": "원안가결",
+    "deviations": 36,
+    "parties": [
+      {
+        "name": "더불어민주당",
+        "color": "#152484",
+        "logo": "/party-logos/democratic.svg",
+        "n": 33
+      },
+      {
+        "name": "조국혁신당",
+        "color": "#0073CF",
+        "logo": "/party-logos/rebuilding-korea.svg",
+        "n": 2
+      },
+      {
+        "name": "국민의힘",
+        "color": "#E61E2B",
+        "logo": "/party-logos/people-power.svg",
+        "n": 1
+      }
+    ]
+  },
+  {
+    "id": 8311,
+    "billName": "고위공직자범죄수사처 설치 및 운영에 관한 법률 일부개정법률안(장경태의원 등 10인)",
+    "date": "2024-12-31",
+    "result": "수정가결",
+    "deviations": 31,
+    "parties": [
+      {
+        "name": "국민의힘",
+        "color": "#E61E2B",
+        "logo": "/party-logos/people-power.svg",
+        "n": 31
+      }
+    ]
+  },
+  {
+    "id": 8096,
+    "billName": "국민연금법 일부개정법률안(대안)(보건복지위원장)",
+    "date": "2025-03-20",
+    "result": "원안가결",
+    "deviations": 30,
+    "parties": [
+      {
+        "name": "국민의힘",
+        "color": "#E61E2B",
+        "logo": "/party-logos/people-power.svg",
+        "n": 26
+      },
+      {
+        "name": "더불어민주당",
+        "color": "#152484",
+        "logo": "/party-logos/democratic.svg",
+        "n": 3
+      },
+      {
+        "name": "조국혁신당",
+        "color": "#0073CF",
+        "logo": "/party-logos/rebuilding-korea.svg",
+        "n": 1
+      }
+    ]
+  },
+  {
+    "id": 7827,
+    "billName": "근로자의 날 제정에 관한 법률 전부개정법률안(대안)(기후에너지환경노동위원장)",
+    "date": "2025-10-26",
+    "result": "원안가결",
+    "deviations": 29,
+    "parties": [
+      {
+        "name": "국민의힘",
+        "color": "#E61E2B",
+        "logo": "/party-logos/people-power.svg",
+        "n": 28
+      },
+      {
+        "name": "개혁신당",
+        "color": "#FF7210",
+        "logo": "/party-logos/reform.svg",
+        "n": 1
+      }
+    ]
+  }
+]

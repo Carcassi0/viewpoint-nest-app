@@ -1,0 +1,209 @@
+[
+  {
+    "id": 25,
+    "name": "더불어민주당",
+    "color": "#152484",
+    "logo": "/party-logos/democratic.svg",
+    "members": 141,
+    "rollCalls": 3491,
+    "cohesion": 0.9924969039381002
+  },
+  {
+    "id": 2,
+    "name": "새누리당",
+    "color": "#C9252B",
+    "logo": "/party-logos/saenuri.svg",
+    "members": 129,
+    "rollCalls": 386,
+    "cohesion": 0.9865730949835213
+  },
+  {
+    "id": 8,
+    "name": "미래통합당",
+    "color": "#EF426F",
+    "logo": "/party-logos/united-future.svg",
+    "members": 124,
+    "rollCalls": 428,
+    "cohesion": 0.9872483874367605
+  },
+  {
+    "id": 3,
+    "name": "자유한국당",
+    "color": "#C9151E",
+    "logo": "/party-logos/liberty-korea.svg",
+    "members": 124,
+    "rollCalls": 2677,
+    "cohesion": 0.9705529855021623
+  },
+  {
+    "id": 18,
+    "name": "국민의당",
+    "color": "#006241",
+    "logo": "/party-logos/peoples-2016.svg",
+    "members": 41,
+    "rollCalls": 1297,
+    "cohesion": 0.9887863449726082
+  },
+  {
+    "id": 16,
+    "name": "바른정당",
+    "color": "#00B5E2",
+    "logo": "/party-logos/bareun.svg",
+    "members": 33,
+    "rollCalls": 911,
+    "cohesion": 0.993269477487965
+  },
+  {
+    "id": 17,
+    "name": "바른미래당",
+    "color": "#00B5E2",
+    "logo": "/party-logos/bareunmirae.svg",
+    "members": 31,
+    "rollCalls": 1770,
+    "cohesion": 0.9838500485313203
+  },
+  {
+    "id": 22,
+    "name": "민생당",
+    "color": "#6CBA42",
+    "logo": "/party-logos/minsaeng.svg",
+    "members": 27,
+    "rollCalls": 424,
+    "cohesion": 0.9886873698132387
+  },
+  {
+    "id": 26,
+    "name": "미래한국당",
+    "color": "#EF426F",
+    "logo": "/party-logos/future-korea.svg",
+    "members": 20,
+    "rollCalls": 428,
+    "cohesion": 0.9949068866391702
+  },
+  {
+    "id": 23,
+    "name": "민주평화당",
+    "color": "#3DB54A",
+    "logo": "/party-logos/democracy-peace.png",
+    "members": 15,
+    "rollCalls": 1771,
+    "cohesion": 0.98819727669378
+  },
+  {
+    "id": 24,
+    "name": "더불어시민당",
+    "color": "#152484",
+    "logo": "/party-logos/platform.svg",
+    "members": 8,
+    "rollCalls": 94,
+    "cohesion": 1
+  },
+  {
+    "id": 19,
+    "name": "새로운보수당",
+    "color": "#00A7E1",
+    "logo": "/party-logos/new-conservative.svg",
+    "members": 8,
+    "rollCalls": 207,
+    "cohesion": 0.6666666666666666
+  },
+  {
+    "id": 10,
+    "name": "정의당",
+    "color": "#FFCC00",
+    "logo": "/party-logos/justice.svg",
+    "members": 7,
+    "rollCalls": 3491,
+    "cohesion": 0.9936939890710383
+  },
+  {
+    "id": 21,
+    "name": "대안신당",
+    "color": "#2E8B57",
+    "logo": "/party-logos/new-alternatives.png",
+    "members": 7,
+    "rollCalls": 11,
+    "cohesion": 0.9393939393939393
+  },
+  {
+    "id": 15,
+    "name": "민중당",
+    "color": "#F37022",
+    "logo": "/party-logos/minjung.svg",
+    "members": 2,
+    "rollCalls": 2607,
+    "cohesion": 1
+  },
+  {
+    "id": 30,
+    "name": "국민의당",
+    "color": "#006241",
+    "logo": "/party-logos/peoples-2020.svg",
+    "members": 2,
+    "rollCalls": 424,
+    "cohesion": 1
+  },
+  {
+    "id": 4,
+    "name": "대한애국당",
+    "color": "#9AA0A6",
+    "logo": "/party-logos/korean-patriots.svg",
+    "members": 2,
+    "rollCalls": 1636,
+    "cohesion": null
+  },
+  {
+    "id": 14,
+    "name": "새민중정당",
+    "color": "#9AA0A6",
+    "logo": null,
+    "members": 2,
+    "rollCalls": 139,
+    "cohesion": null
+  },
+  {
+    "id": 7,
+    "name": "우리공화당",
+    "color": "#C8161E",
+    "logo": "/party-logos/our-republican-2020.svg",
+    "members": 2,
+    "rollCalls": 229,
+    "cohesion": null
+  },
+  {
+    "id": 5,
+    "name": "우리공화당",
+    "color": "#C8161E",
+    "logo": "/party-logos/our-republican-2017.png",
+    "members": 2,
+    "rollCalls": 707,
+    "cohesion": 1
+  },
+  {
+    "id": 6,
+    "name": "자유공화당",
+    "color": "#9AA0A6",
+    "logo": null,
+    "members": 2,
+    "rollCalls": 195,
+    "cohesion": null
+  },
+  {
+    "id": 31,
+    "name": "친박신당",
+    "color": "#B22222",
+    "logo": "/party-logos/pro-park.svg",
+    "members": 1,
+    "rollCalls": 428,
+    "cohesion": null
+  },
+  {
+    "id": 27,
+    "name": "열린민주당",
+    "color": "#003E9B",
+    "logo": "/party-logos/open-democratic.svg",
+    "members": 1,
+    "rollCalls": 242,
+    "cohesion": null
+  }
+]

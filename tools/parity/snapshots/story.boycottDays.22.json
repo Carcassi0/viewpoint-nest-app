@@ -1,0 +1,67 @@
+[
+  {
+    "date": "2026-02-12",
+    "parties": [
+      {
+        "name": "국민의힘",
+        "color": "#E61E2B",
+        "logo": "/party-logos/people-power.svg"
+      }
+    ],
+    "boycottRollCalls": 65,
+    "rollCalls": 65,
+    "firstRollCallId": 7457
+  },
+  {
+    "date": "2024-12-27",
+    "parties": [
+      {
+        "name": "국민의힘",
+        "color": "#E61E2B",
+        "logo": "/party-logos/people-power.svg"
+      }
+    ],
+    "boycottRollCalls": 39,
+    "rollCalls": 39,
+    "firstRollCallId": 8328
+  },
+  {
+    "date": "2025-11-13",
+    "parties": [
+      {
+        "name": "국민의힘",
+        "color": "#E61E2B",
+        "logo": "/party-logos/people-power.svg"
+      }
+    ],
+    "boycottRollCalls": 29,
+    "rollCalls": 55,
+    "firstRollCallId": 7778
+  },
+  {
+    "date": "2025-07-04",
+    "parties": [
+      {
+        "name": "국민의힘",
+        "color": "#E61E2B",
+        "logo": "/party-logos/people-power.svg"
+      }
+    ],
+    "boycottRollCalls": 23,
+    "rollCalls": 23,
+    "firstRollCallId": 7966
+  },
+  {
+    "date": "2025-08-27",
+    "parties": [
+      {
+        "name": "국민의힘",
+        "color": "#E61E2B",
+        "logo": "/party-logos/people-power.svg"
+      }
+    ],
+    "boycottRollCalls": 15,
+    "rollCalls": 15,
+    "firstRollCallId": 7909
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "year": 2016,
+    "rollCalls": 362,
+    "boycottRollCalls": 2
+  },
+  {
+    "year": 2017,
+    "rollCalls": 879,
+    "boycottRollCalls": 16
+  },
+  {
+    "year": 2018,
+    "rollCalls": 998,
+    "boycottRollCalls": 162
+  },
+  {
+    "year": 2019,
+    "rollCalls": 617,
+    "boycottRollCalls": 47
+  },
+  {
+    "year": 2020,
+    "rollCalls": 1149,
+    "boycottRollCalls": 275
+  },
+  {
+    "year": 2021,
+    "rollCalls": 958,
+    "boycottRollCalls": 0
+  },
+  {
+    "year": 2022,
+    "rollCalls": 506,
+    "boycottRollCalls": 5
+  },
+  {
+    "year": 2023,
+    "rollCalls": 988,
+    "boycottRollCalls": 14
+  },
+  {
+    "year": 2024,
+    "rollCalls": 693,
+    "boycottRollCalls": 78
+  },
+  {
+    "year": 2025,
+    "rollCalls": 669,
+    "boycottRollCalls": 98
+  },
+  {
+    "year": 2026,
+    "rollCalls": 862,
+    "boycottRollCalls": 98
+  }
+]

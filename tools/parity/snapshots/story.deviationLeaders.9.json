@@ -1,0 +1,52 @@
+[
+  {
+    "monaCd": "JQA21112",
+    "name": "한기호",
+    "partyName": "국민의힘",
+    "color": "#E61E2B",
+    "logo": "/party-logos/people-power.svg",
+    "deviations": 40,
+    "base": 1171,
+    "rate": 0.034158838599487616
+  },
+  {
+    "monaCd": "NQO7187X",
+    "name": "강선영",
+    "partyName": "국민의힘",
+    "color": "#E61E2B",
+    "logo": "/party-logos/people-power.svg",
+    "deviations": 36,
+    "base": 1205,
+    "rate": 0.02987551867219917
+  },
+  {
+    "monaCd": "FU87526G",
+    "name": "박수영",
+    "partyName": "국민의힘",
+    "color": "#E61E2B",
+    "logo": "/party-logos/people-power.svg",
+    "deviations": 37,
+    "base": 1319,
+    "rate": 0.028051554207733132
+  },
+  {
+    "monaCd": "X7I4680R",
+    "name": "김기현",
+    "partyName": "국민의힘",
+    "color": "#E61E2B",
+    "logo": "/party-logos/people-power.svg",
+    "deviations": 31,
+    "base": 1300,
+    "rate": 0.023846153846153847
+  },
+  {
+    "monaCd": "8SV6917G",
+    "name": "주호영",
+    "partyName": "국민의힘",
+    "color": "#E61E2B",
+    "logo": "/party-logos/people-power.svg",
+    "deviations": 12,
+    "base": 506,
+    "rate": 0.023715415019762844
+  }
+]

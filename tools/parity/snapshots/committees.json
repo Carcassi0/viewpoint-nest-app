@@ -1,0 +1,308 @@
+[
+  {
+    "id": "9700005",
+    "name": "국회운영위원회",
+    "seatsLimit": 28,
+    "members": 28,
+    "chair": {
+      "monaCd": "H5476989",
+      "name": "한병도",
+      "role": "위원장",
+      "district": "전북 익산시을 ",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/H5476989.webp"
+    },
+    "pending": 438,
+    "processed": 49
+  },
+  {
+    "id": "9700006",
+    "name": "법제사법위원회",
+    "seatsLimit": 18,
+    "members": 18,
+    "chair": {
+      "monaCd": "TKJ4800F",
+      "name": "서영교",
+      "role": "위원장",
+      "district": "서울 중랑구갑",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/TKJ4800F.webp"
+    },
+    "pending": 1734,
+    "processed": 425
+  },
+  {
+    "id": "9700008",
+    "name": "정무위원회",
+    "seatsLimit": 24,
+    "members": 24,
+    "chair": {
+      "monaCd": "GX38539O",
+      "name": "유동수",
+      "role": "위원장",
+      "district": "인천 계양구갑",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/GX38539O.webp"
+    },
+    "pending": 1388,
+    "processed": 375
+  },
+  {
+    "id": "9700590",
+    "name": "재정경제기획위원회",
+    "seatsLimit": 26,
+    "members": 22,
+    "chair": {
+      "monaCd": "FYI20317",
+      "name": "조승래",
+      "role": "위원장",
+      "district": "대전 유성구갑",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/FYI20317.webp"
+    },
+    "pending": 1283,
+    "processed": 932
+  },
+  {
+    "id": "9700512",
+    "name": "교육위원회",
+    "seatsLimit": 16,
+    "members": 16,
+    "chair": {
+      "monaCd": "HRG9655C",
+      "name": "김희정",
+      "role": "위원장",
+      "district": "부산 연제구",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/HRG9655C.webp"
+    },
+    "pending": 758,
+    "processed": 292
+  },
+  {
+    "id": "9700479",
+    "name": "과학기술정보방송통신위원회",
+    "seatsLimit": 20,
+    "members": 19,
+    "chair": {
+      "monaCd": "SQ36001H",
+      "name": "송기헌",
+      "role": "위원장",
+      "district": "강원 원주시을",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/SQ36001H.webp"
+    },
+    "pending": 547,
+    "processed": 410
+  },
+  {
+    "id": "9700409",
+    "name": "외교통일위원회",
+    "seatsLimit": 21,
+    "members": 21,
+    "chair": {
+      "monaCd": "CNW5754J",
+      "name": "송석준",
+      "role": "위원장",
+      "district": "경기 이천시",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/CNW5754J.webp"
+    },
+    "pending": 217,
+    "processed": 44
+  },
+  {
+    "id": "9700019",
+    "name": "국방위원회",
+    "seatsLimit": 17,
+    "members": 17,
+    "chair": {
+      "monaCd": "3C23171A",
+      "name": "진성준",
+      "role": "위원장",
+      "district": "서울 강서구을",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/3C23171A.webp"
+    },
+    "pending": 445,
+    "processed": 191
+  },
+  {
+    "id": "9700480",
+    "name": "행정안전위원회",
+    "seatsLimit": 22,
+    "members": 22,
+    "chair": {
+      "monaCd": "5765663F",
+      "name": "김영진",
+      "role": "위원장",
+      "district": "경기 수원시병",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/5765663F.webp"
+    },
+    "pending": 2328,
+    "processed": 739
+  },
+  {
+    "id": "9700513",
+    "name": "문화체육관광위원회",
+    "seatsLimit": 16,
+    "members": 16,
+    "chair": {
+      "monaCd": "UQ282145",
+      "name": "이재정",
+      "role": "위원장",
+      "district": "경기 안양시동안구을",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/UQ282145.webp"
+    },
+    "pending": 606,
+    "processed": 288
+  },
+  {
+    "id": "9700408",
+    "name": "농림축산식품해양수산위원회",
+    "seatsLimit": 19,
+    "members": 19,
+    "chair": {
+      "monaCd": "FOK3459D",
+      "name": "서삼석",
+      "role": "위원장",
+      "district": "전남광주통합특별시 영암군무안군신안군",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/FOK3459D.webp"
+    },
+    "pending": 861,
+    "processed": 688
+  },
+  {
+    "id": "9700481",
+    "name": "산업통상자원중소벤처기업위원회",
+    "seatsLimit": 24,
+    "members": 24,
+    "chair": {
+      "monaCd": "9D939735",
+      "name": "김성원",
+      "role": "위원장",
+      "district": "경기 동두천시양주시연천군을",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/9D939735.webp"
+    },
+    "pending": 773,
+    "processed": 386
+  },
+  {
+    "id": "9700341",
+    "name": "보건복지위원회",
+    "seatsLimit": 24,
+    "members": 24,
+    "chair": {
+      "monaCd": "OSV9142K",
+      "name": "이만희",
+      "role": "위원장",
+      "district": "경북 영천시청도군",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/OSV9142K.webp"
+    },
+    "pending": 1426,
+    "processed": 646
+  },
+  {
+    "id": "9700585",
+    "name": "기후에너지환경노동위원회",
+    "seatsLimit": 26,
+    "members": 26,
+    "chair": {
+      "monaCd": "9LD2641Q",
+      "name": "김정호",
+      "role": "위원장",
+      "district": "경남 김해시을",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/9LD2641Q.webp"
+    },
+    "pending": 1632,
+    "processed": 596
+  },
+  {
+    "id": "9700407",
+    "name": "국토교통위원회",
+    "seatsLimit": 30,
+    "members": 30,
+    "chair": {
+      "monaCd": "MRK4871S",
+      "name": "유의동",
+      "role": "위원장",
+      "district": "경기 평택시을",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/MRK4871S.webp"
+    },
+    "pending": 1467,
+    "processed": 460
+  },
+  {
+    "id": "9700047",
+    "name": "정보위원회",
+    "seatsLimit": 12,
+    "members": 12,
+    "chair": {
+      "monaCd": "S9U45255",
+      "name": "이양수",
+      "role": "위원장",
+      "district": "강원 속초시인제군고성군양양군",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/S9U45255.webp"
+    },
+    "pending": 19,
+    "processed": 4
+  },
+  {
+    "id": "9700586",
+    "name": "성평등가족위원회",
+    "seatsLimit": 17,
+    "members": 17,
+    "chair": {
+      "monaCd": "E1J8836Y",
+      "name": "김정재",
+      "role": "위원장",
+      "district": "경북 포항시북구",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/E1J8836Y.webp"
+    },
+    "pending": 237,
+    "processed": 111
+  }
+]

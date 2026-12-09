@@ -1,0 +1,91 @@
+{
+  "monaCd": "BT62420K",
+  "name": "박찬대",
+  "nameHanja": "朴贊大",
+  "nameEn": "PARK CHANDAE",
+  "birthDate": "1967-05-10",
+  "photo": "/member-photos/BT62420K.webp",
+  "links": [],
+  "terms": [
+    {
+      "age": 22,
+      "district": "인천 연수구갑",
+      "electType": "지역구",
+      "reelection": "3선",
+      "termStart": "2024-05-30",
+      "termEnd": "2026-04-29",
+      "total": 1479,
+      "participation": 0.6173089925625422,
+      "deviationRate": 0.0011001100110011,
+      "deviations": 1,
+      "yea": 907,
+      "nay": 2,
+      "abstain": 4,
+      "absent": 566,
+      "boycottAbsent": 0
+    },
+    {
+      "age": 21,
+      "district": "인천 연수구갑",
+      "electType": "지역구",
+      "reelection": "3선",
+      "termStart": "2020-05-30",
+      "termEnd": "2024-05-30",
+      "total": 3272,
+      "participation": 0.6959046454767727,
+      "deviationRate": 0.003100088573959256,
+      "deviations": 7,
+      "yea": 2244,
+      "nay": 14,
+      "abstain": 19,
+      "absent": 995,
+      "boycottAbsent": 0
+    },
+    {
+      "age": 20,
+      "district": "인천 연수구갑",
+      "electType": "지역구",
+      "reelection": "3선",
+      "termStart": "2016-05-30",
+      "termEnd": "2020-05-30",
+      "total": 3491,
+      "participation": 0.8802635348037812,
+      "deviationRate": 0.003982741453700631,
+      "deviations": 12,
+      "yea": 2985,
+      "nay": 28,
+      "abstain": 60,
+      "absent": 418,
+      "boycottAbsent": 0
+    }
+  ],
+  "memberships": [
+    {
+      "age": 20,
+      "partyId": 25,
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "logo": "/party-logos/democratic.svg",
+      "start": "2016-05-30",
+      "end": "2020-05-29"
+    },
+    {
+      "age": 21,
+      "partyId": 25,
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "logo": "/party-logos/democratic.svg",
+      "start": "2020-05-30",
+      "end": "2024-05-29"
+    },
+    {
+      "age": 22,
+      "partyId": 25,
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "logo": "/party-logos/democratic.svg",
+      "start": "2024-05-30",
+      "end": "2026-04-28"
+    }
+  ]
+}

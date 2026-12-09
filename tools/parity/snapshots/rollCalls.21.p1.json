@@ -1,0 +1,461 @@
+{
+  "rows": [
+    {
+      "id": 3498,
+      "billName": "민주유공자 예우에 관한 법률안(대안)(정무위원장)",
+      "kind": "법률안",
+      "committee": "정무위원회",
+      "result": "원안가결",
+      "date": "2024-05-28",
+      "yea": 161,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 135,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 3507,
+      "billName": "4·16세월호참사 피해구제 및 지원 등을 위한 특별법 일부개정법률안(고영인의원 등 74인)",
+      "kind": "법률안",
+      "committee": "농림축산식품해양수산위원회",
+      "result": "수정가결",
+      "date": "2024-05-28",
+      "yea": 162,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 134,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 3496,
+      "billName": "지속가능한 한우산업을 위한 지원법안(대안)(농림축산식품해양수산위원장)",
+      "kind": "법률안",
+      "committee": "농림축산식품해양수산위원회",
+      "result": "원안가결",
+      "date": "2024-05-28",
+      "yea": 149,
+      "nay": 1,
+      "abstain": 10,
+      "absent": 136,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 3497,
+      "billName": "농어업회의소법안(대안)(농림축산식품해양수산위원장)",
+      "kind": "법률안",
+      "committee": "농림축산식품해양수산위원회",
+      "result": "원안가결",
+      "date": "2024-05-28",
+      "yea": 162,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 134,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 3492,
+      "billName": "의사일정 변경동의의 건(박성준의원 등 155인)",
+      "kind": "중요동의",
+      "committee": "본회의",
+      "result": "원안가결",
+      "date": "2024-05-28",
+      "yea": 160,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 136,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 3493,
+      "billName": "의사일정 변경동의의 건(박성준의원 등 155인)",
+      "kind": "중요동의",
+      "committee": "본회의",
+      "result": "원안가결",
+      "date": "2024-05-28",
+      "yea": 160,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 136,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 3494,
+      "billName": "의사일정 변경동의의 건(박성준의원 등 155인)",
+      "kind": "중요동의",
+      "committee": "본회의",
+      "result": "원안가결",
+      "date": "2024-05-28",
+      "yea": 157,
+      "nay": 0,
+      "abstain": 4,
+      "absent": 135,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 3495,
+      "billName": "의사일정 변경동의의 건(박성준의원 등 155인)",
+      "kind": "중요동의",
+      "committee": "본회의",
+      "result": "원안가결",
+      "date": "2024-05-28",
+      "yea": 162,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 134,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 3499,
+      "billName": "의사일정 변경동의의 건(박성준의원 등 155인)",
+      "kind": "중요동의",
+      "committee": "본회의",
+      "result": "원안가결",
+      "date": "2024-05-28",
+      "yea": 167,
+      "nay": 0,
+      "abstain": 1,
+      "absent": 128,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 3500,
+      "billName": "의사일정 변경동의의 건(박성준의원 등 155인)",
+      "kind": "중요동의",
+      "committee": "본회의",
+      "result": "원안가결",
+      "date": "2024-05-28",
+      "yea": 160,
+      "nay": 0,
+      "abstain": 6,
+      "absent": 130,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 3501,
+      "billName": "의사일정 변경동의의 건(박성준의원 등 155인)",
+      "kind": "중요동의",
+      "committee": "본회의",
+      "result": "원안가결",
+      "date": "2024-05-28",
+      "yea": 167,
+      "nay": 0,
+      "abstain": 1,
+      "absent": 128,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 3502,
+      "billName": "의사일정 변경동의의 건(박성준의원 등 155인)",
+      "kind": "중요동의",
+      "committee": "본회의",
+      "result": "원안가결",
+      "date": "2024-05-28",
+      "yea": 167,
+      "nay": 0,
+      "abstain": 1,
+      "absent": 128,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 3503,
+      "billName": "의사일정 변경동의의 건(박성준의원 등 155인)",
+      "kind": "중요동의",
+      "committee": "본회의",
+      "result": "원안가결",
+      "date": "2024-05-28",
+      "yea": 167,
+      "nay": 0,
+      "abstain": 1,
+      "absent": 128,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 3504,
+      "billName": "의사일정 변경동의의 건(박성준의원 등 155인)",
+      "kind": "중요동의",
+      "committee": "본회의",
+      "result": "원안가결",
+      "date": "2024-05-28",
+      "yea": 166,
+      "nay": 0,
+      "abstain": 1,
+      "absent": 129,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 3505,
+      "billName": "의사일정 변경동의의 건(박성준의원 등 155인)",
+      "kind": "중요동의",
+      "committee": "본회의",
+      "result": "원안가결",
+      "date": "2024-05-28",
+      "yea": 167,
+      "nay": 0,
+      "abstain": 1,
+      "absent": 128,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 3506,
+      "billName": "전세사기피해자 지원 및 주거안정에 관한 특별법 일부개정법률안(대안)(국토교통위원장)",
+      "kind": "법률안",
+      "committee": "국토교통위원회",
+      "result": "원안가결",
+      "date": "2024-05-28",
+      "yea": 170,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 126,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 3510,
+      "billName": "순직 해병 수사 방해 및 사건 은폐 등의 진상규명을 위한 특별검사의 임명 등에 관한 법률안(박주민의원 등 24인)",
+      "kind": "법률안",
+      "committee": "법제사법위원회",
+      "result": "원안가결",
+      "date": "2024-05-02",
+      "yea": 168,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 128,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 3508,
+      "billName": "의사일정 변경동의의 건(박주민의원 등 142인)",
+      "kind": "중요동의",
+      "committee": "본회의",
+      "result": "원안가결",
+      "date": "2024-05-02",
+      "yea": 164,
+      "nay": 0,
+      "abstain": 1,
+      "absent": 131,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 3509,
+      "billName": "10·29이태원참사 피해자 권리보장과 진상규명 및 재발방지를 위한 특별법안(윤재옥의원ㆍ홍익표의원 등 24인)",
+      "kind": "법률안",
+      "committee": "행정안전위원회",
+      "result": "원안가결",
+      "date": "2024-05-02",
+      "yea": 257,
+      "nay": 0,
+      "abstain": 3,
+      "absent": 36,
+      "partySplit": false,
+      "boycottParties": []
+    },
+    {
+      "id": 3513,
+      "billName": "국회법 일부개정법률안(정치개혁특별위원장)",
+      "kind": "법률안",
+      "committee": "정치개혁특별위원회",
+      "result": "원안가결",
+      "date": "2024-02-29",
+      "yea": 261,
+      "nay": 0,
+      "abstain": 1,
+      "absent": 35,
+      "partySplit": false,
+      "boycottParties": []
+    },
+    {
+      "id": 3511,
+      "billName": "정치자금법 일부개정법률안(정치개혁특별위원장)",
+      "kind": "법률안",
+      "committee": "정치개혁특별위원회",
+      "result": "원안가결",
+      "date": "2024-02-29",
+      "yea": 257,
+      "nay": 0,
+      "abstain": 3,
+      "absent": 37,
+      "partySplit": false,
+      "boycottParties": []
+    },
+    {
+      "id": 3512,
+      "billName": "공직선거법 일부개정법률안(정치개혁특별위원장)",
+      "kind": "법률안",
+      "committee": "정치개혁특별위원회",
+      "result": "원안가결",
+      "date": "2024-02-29",
+      "yea": 189,
+      "nay": 34,
+      "abstain": 36,
+      "absent": 38,
+      "partySplit": false,
+      "boycottParties": []
+    },
+    {
+      "id": 3539,
+      "billName": "2024년도에 발행하는 공급망안정화기금채권에 대한 국가보증동의안(정부)",
+      "kind": "동의안",
+      "committee": "기획재정위원회",
+      "result": "수정가결",
+      "date": "2024-02-29",
+      "yea": 207,
+      "nay": 3,
+      "abstain": 4,
+      "absent": 83,
+      "partySplit": false,
+      "boycottParties": []
+    },
+    {
+      "id": 3540,
+      "billName": "청소년활동 진흥법 일부개정법률안(정부)",
+      "kind": "법률안",
+      "committee": "여성가족위원회",
+      "result": "원안가결",
+      "date": "2024-02-29",
+      "yea": 214,
+      "nay": 0,
+      "abstain": 2,
+      "absent": 81,
+      "partySplit": false,
+      "boycottParties": []
+    },
+    {
+      "id": 3515,
+      "billName": "학교 밖 청소년 지원에 관한 법률 일부개정법률안(대안)(여성가족위원장)",
+      "kind": "법률안",
+      "committee": "여성가족위원회",
+      "result": "원안가결",
+      "date": "2024-02-29",
+      "yea": 216,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 81,
+      "partySplit": false,
+      "boycottParties": []
+    },
+    {
+      "id": 3517,
+      "billName": "여성폭력방지기본법 일부개정법률안(대안)(여성가족위원장)",
+      "kind": "법률안",
+      "committee": "여성가족위원회",
+      "result": "원안가결",
+      "date": "2024-02-29",
+      "yea": 213,
+      "nay": 0,
+      "abstain": 3,
+      "absent": 81,
+      "partySplit": false,
+      "boycottParties": []
+    },
+    {
+      "id": 3516,
+      "billName": "여성의 경제활동 촉진과 경력단절 예방법 일부개정법률안(대안)(여성가족위원장)",
+      "kind": "법률안",
+      "committee": "여성가족위원회",
+      "result": "원안가결",
+      "date": "2024-02-29",
+      "yea": 210,
+      "nay": 0,
+      "abstain": 1,
+      "absent": 86,
+      "partySplit": false,
+      "boycottParties": []
+    },
+    {
+      "id": 3514,
+      "billName": "양육비 이행확보 및 지원에 관한 법률 일부개정법률안(대안)(여성가족위원장)",
+      "kind": "법률안",
+      "committee": "여성가족위원회",
+      "result": "원안가결",
+      "date": "2024-02-29",
+      "yea": 220,
+      "nay": 0,
+      "abstain": 2,
+      "absent": 75,
+      "partySplit": false,
+      "boycottParties": []
+    },
+    {
+      "id": 3559,
+      "billName": "행정법제 혁신을 위한 양육비 이행확보 및 지원에 관한 법률 등 3개 법률의 일부개정에 관한 법률안(조은희의원 등 10인)",
+      "kind": "법률안",
+      "committee": "여성가족위원회",
+      "result": "수정가결",
+      "date": "2024-02-29",
+      "yea": 213,
+      "nay": 0,
+      "abstain": 2,
+      "absent": 82,
+      "partySplit": false,
+      "boycottParties": []
+    },
+    {
+      "id": 3560,
+      "billName": "청소년 기본법 일부개정법률안(윤준병의원 등 15인)",
+      "kind": "법률안",
+      "committee": "여성가족위원회",
+      "result": "수정가결",
+      "date": "2024-02-29",
+      "yea": 212,
+      "nay": 0,
+      "abstain": 2,
+      "absent": 83,
+      "partySplit": false,
+      "boycottParties": []
+    }
+  ],
+  "total": 3272
+}

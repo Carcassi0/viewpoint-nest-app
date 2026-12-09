@@ -1,0 +1,29 @@
+[
+  {
+    "age": 22,
+    "rollCalls": 1918,
+    "rollCallsWithDeviation": 468,
+    "deviations": 1857,
+    "splitDeviations": 359,
+    "base": 411172,
+    "rate": 0.0045163581177706654
+  },
+  {
+    "age": 21,
+    "rollCalls": 3272,
+    "rollCallsWithDeviation": 1033,
+    "deviations": 4528,
+    "splitDeviations": 278,
+    "base": 691112,
+    "rate": 0.006551760062044936
+  },
+  {
+    "age": 20,
+    "rollCalls": 3491,
+    "rollCallsWithDeviation": 981,
+    "deviations": 4090,
+    "splitDeviations": 581,
+    "base": 660613,
+    "rate": 0.0061912193674662774
+  }
+]

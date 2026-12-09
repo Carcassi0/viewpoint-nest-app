@@ -1,0 +1,20 @@
+[
+  {
+    "age": 22,
+    "rollCalls": 1918,
+    "boycottRollCalls": 253,
+    "days": 52
+  },
+  {
+    "age": 21,
+    "rollCalls": 3272,
+    "boycottRollCalls": 108,
+    "days": 19
+  },
+  {
+    "age": 20,
+    "rollCalls": 3491,
+    "boycottRollCalls": 434,
+    "days": 19
+  }
+]

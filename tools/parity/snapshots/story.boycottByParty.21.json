@@ -1,0 +1,29 @@
+[
+  {
+    "partyId": 8,
+    "partyName": "미래통합당",
+    "color": "#EF426F",
+    "logo": "/party-logos/united-future.svg",
+    "boycotts": 54,
+    "days": 3,
+    "rollCalls": 61
+  },
+  {
+    "partyId": 9,
+    "partyName": "국민의힘",
+    "color": "#E61E2B",
+    "logo": "/party-logos/people-power.svg",
+    "boycotts": 51,
+    "days": 14,
+    "rollCalls": 3211
+  },
+  {
+    "partyId": 10,
+    "partyName": "정의당",
+    "color": "#FFCC00",
+    "logo": "/party-logos/justice.svg",
+    "boycotts": 3,
+    "days": 2,
+    "rollCalls": 3164
+  }
+]

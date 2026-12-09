@@ -1,0 +1,696 @@
+{
+  "id": "9700005",
+  "name": "국회운영위원회",
+  "age": 22,
+  "seatsLimit": 28,
+  "fetchedAt": "2026-12-06T04:28:25.937Z",
+  "members": [
+    {
+      "monaCd": "H5476989",
+      "name": "한병도",
+      "role": "위원장",
+      "district": "전북 익산시을 ",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/H5476989.webp"
+    },
+    {
+      "monaCd": "A494529E",
+      "name": "천준호",
+      "role": "간사",
+      "district": "서울 강북구갑",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/A494529E.webp"
+    },
+    {
+      "monaCd": "5K93695T",
+      "name": "김승수",
+      "role": "간사",
+      "district": "대구 북구을",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/5K93695T.webp"
+    },
+    {
+      "monaCd": "88O1334C",
+      "name": "김성회",
+      "role": "위원",
+      "district": "경기 고양시갑",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/88O1334C.webp"
+    },
+    {
+      "monaCd": "5N65159P",
+      "name": "김윤",
+      "role": "위원",
+      "district": "비례대표",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/5N65159P.webp"
+    },
+    {
+      "monaCd": "NUB4941Z",
+      "name": "김한규",
+      "role": "위원",
+      "district": "제주 제주시을",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/NUB4941Z.webp"
+    },
+    {
+      "monaCd": "GRP3908I",
+      "name": "문금주",
+      "role": "위원",
+      "district": "전남광주통합특별시 고흥군보성군장흥군강진군",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/GRP3908I.webp"
+    },
+    {
+      "monaCd": "IWR8966I",
+      "name": "박균택",
+      "role": "위원",
+      "district": "전남광주통합특별시 광산구갑",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/IWR8966I.webp"
+    },
+    {
+      "monaCd": "HVV5250J",
+      "name": "박정현",
+      "role": "위원",
+      "district": "대전 대덕구",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/HVV5250J.webp"
+    },
+    {
+      "monaCd": "51A45980",
+      "name": "서미화",
+      "role": "위원",
+      "district": "비례대표",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/51A45980.webp"
+    },
+    {
+      "monaCd": "5762459L",
+      "name": "이정헌",
+      "role": "위원",
+      "district": "서울 광진구갑",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/5762459L.webp"
+    },
+    {
+      "monaCd": "RBM5454A",
+      "name": "이주희",
+      "role": "위원",
+      "district": "비례대표",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/RBM5454A.webp"
+    },
+    {
+      "monaCd": "X639721U",
+      "name": "임미애",
+      "role": "위원",
+      "district": "비례대표",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/X639721U.webp"
+    },
+    {
+      "monaCd": "CIZ8557P",
+      "name": "장종태",
+      "role": "위원",
+      "district": "대전 서구갑",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/CIZ8557P.webp"
+    },
+    {
+      "monaCd": "TJW93720",
+      "name": "전용기",
+      "role": "위원",
+      "district": "경기 화성시정",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/TJW93720.webp"
+    },
+    {
+      "monaCd": "FYG6302V",
+      "name": "전은수",
+      "role": "위원",
+      "district": "충남 아산시을",
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "partyLogo": "/party-logos/democratic.svg",
+      "photo": "/member-photos/FYG6302V.webp"
+    },
+    {
+      "monaCd": "HE08888N",
+      "name": "김기웅",
+      "role": "위원",
+      "district": "대구 중구남구",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/HE08888N.webp"
+    },
+    {
+      "monaCd": "3BC6890E",
+      "name": "김미애",
+      "role": "위원",
+      "district": "부산 해운대구을",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/3BC6890E.webp"
+    },
+    {
+      "monaCd": "TCP9838Y",
+      "name": "김민전",
+      "role": "위원",
+      "district": "비례대표",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/TCP9838Y.webp"
+    },
+    {
+      "monaCd": "7ZS19508",
+      "name": "김태규",
+      "role": "위원",
+      "district": "울산 남구갑",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/7ZS19508.webp"
+    },
+    {
+      "monaCd": "W0154979",
+      "name": "윤용근",
+      "role": "위원",
+      "district": "충남 공주시부여군청양군",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/W0154979.webp"
+    },
+    {
+      "monaCd": "8L52480G",
+      "name": "이상휘",
+      "role": "위원",
+      "district": "경북 포항시남구울릉군",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/8L52480G.webp"
+    },
+    {
+      "monaCd": "LJK4960Z",
+      "name": "정점식",
+      "role": "위원",
+      "district": "경남 통영시고성군",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/LJK4960Z.webp"
+    },
+    {
+      "monaCd": "WJG74792",
+      "name": "최수진",
+      "role": "위원",
+      "district": "비례대표",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/WJG74792.webp"
+    },
+    {
+      "monaCd": "UF53617M",
+      "name": "최은석",
+      "role": "위원",
+      "district": "대구 동구군위군갑",
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "partyLogo": "/party-logos/people-power.svg",
+      "photo": "/member-photos/UF53617M.webp"
+    },
+    {
+      "monaCd": "YGB8604T",
+      "name": "천하람",
+      "role": "위원",
+      "district": "비례대표",
+      "partyName": "개혁신당",
+      "color": "#FF7210",
+      "partyLogo": "/party-logos/reform.svg",
+      "photo": "/member-photos/YGB8604T.webp"
+    },
+    {
+      "monaCd": "8A05621B",
+      "name": "김준형",
+      "role": "위원",
+      "district": "비례대표",
+      "partyName": "조국혁신당",
+      "color": "#0073CF",
+      "partyLogo": "/party-logos/rebuilding-korea.svg",
+      "photo": "/member-photos/8A05621B.webp"
+    },
+    {
+      "monaCd": "3TP65086",
+      "name": "윤종오",
+      "role": "위원",
+      "district": "울산 북구",
+      "partyName": "진보당",
+      "color": "#D6001C",
+      "partyLogo": "/party-logos/progressive.svg",
+      "photo": "/member-photos/3TP65086.webp"
+    }
+  ],
+  "pendingTotal": 438,
+  "processedTotal": 49,
+  "passedTotal": 14,
+  "pending": [
+    {
+      "billId": "PRC_H2F6G0F8F2N5M1M4K3L5J3K6S6S8R7",
+      "name": "국회의원의 보좌직원과 수당 등에 관한 법률 일부개정법률안",
+      "proposer": "김동아의원 등 11인",
+      "proposedAt": "2026-11-30",
+      "referredAt": "2026-12-01",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_5B57FE3706664DBA8B05A261AD7F58",
+      "name": "국회법 일부개정법률안",
+      "proposer": "이달희의원 등 12인",
+      "proposedAt": "2026-11-19",
+      "referredAt": "2026-11-20",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_AE78AAD439194D1DB26606006522F5",
+      "name": "국정감사 및 조사에 관한 법률 일부개정법률안",
+      "proposer": "김승수의원 등 11인",
+      "proposedAt": "2026-11-10",
+      "referredAt": "2026-11-11",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_18DEEF6204BA4D46BBB44E4A0CFD0D",
+      "name": "인사청문회법 일부개정법률안",
+      "proposer": "김승수의원 등 11인",
+      "proposedAt": "2026-11-10",
+      "referredAt": "2026-11-11",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_7F8014E94282495AAB6553578A2C5E",
+      "name": "국회법 일부개정법률안",
+      "proposer": "김승수의원 등 11인",
+      "proposedAt": "2026-11-10",
+      "referredAt": "2026-11-11",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_2CB93A0146C249EBB617743CDF0E98",
+      "name": "국회에서의 증언·감정 등에 관한 법률 일부개정법률안",
+      "proposer": "김승수의원 등 11인",
+      "proposedAt": "2026-11-10",
+      "referredAt": "2026-11-11",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_96D9986C20514657ABD21E3FB86FCC",
+      "name": "국가인권위원회법 일부개정법률안",
+      "proposer": "천준호의원 등 11인",
+      "proposedAt": "2026-11-03",
+      "referredAt": "2026-11-04",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_22852AAAFC6F47C58DF6D546961A5B",
+      "name": "대통령 등의 경호에 관한 법률 일부개정법률안",
+      "proposer": "천준호의원 등 11인",
+      "proposedAt": "2026-11-03",
+      "referredAt": "2026-11-04",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_E6F5368A5AA942D5B51098C9AF952B",
+      "name": "국회도서관법 일부개정법률안",
+      "proposer": "천준호의원 등 11인",
+      "proposedAt": "2026-11-03",
+      "referredAt": "2026-11-04",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_EBF4A34D38CA4AD38F8D201337BD60",
+      "name": "국회법 일부개정법률안",
+      "proposer": "모경종의원 등 10인",
+      "proposedAt": "2026-11-03",
+      "referredAt": "2026-11-04",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_B2C6A0B9J2H2H1G4H0F2F4B8A2A7Y6",
+      "name": "국회법 일부개정법률안",
+      "proposer": "서천호의원 등 17인",
+      "proposedAt": "2026-10-27",
+      "referredAt": "2026-10-28",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_D3017932F11048DF9A65FE2F1ADE07",
+      "name": "국회법 일부개정법률안",
+      "proposer": "강승규의원 등 11인",
+      "proposedAt": "2026-10-02",
+      "referredAt": "2026-10-06",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_D2C6C0A7B3J1K1I5H0H9F4G5O4O5N4",
+      "name": "국회에서의 증언·감정 등에 관한 법률 일부개정법률안",
+      "proposer": "문진석의원 등 10인",
+      "proposedAt": "2026-09-28",
+      "referredAt": "2026-09-29",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_N2M6K0K9S1T7R1S4Q4O4P3X3Y2W2W8",
+      "name": "인사청문회법 일부개정법률안",
+      "proposer": "주진우의원 등 11인",
+      "proposedAt": "2026-09-18",
+      "referredAt": "2026-09-21",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_V2V6U0U9C0B8B0Z9A0Z2Z3H3F0G1E8",
+      "name": "국회법 일부개정법률안",
+      "proposer": "박정하의원 등 10인",
+      "proposedAt": "2026-09-09",
+      "referredAt": "2026-09-10",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_X2W6W0E8D0D3B1C7B2B1J0I4I4G6H2",
+      "name": "국회에서의 증언·감정 등에 관한 법률 일부개정법률안",
+      "proposer": "김용만의원 등 11인",
+      "proposedAt": "2026-09-09",
+      "referredAt": "2026-09-10",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_N2M6N0L9L0K7Z1Z0Y1Z0X4X2W5E4E8",
+      "name": "국회법 일부개정법률안",
+      "proposer": "조승래의원 등 10인",
+      "proposedAt": "2026-09-09",
+      "referredAt": "2026-09-10",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_A2A6I0J9H0I4G1H0F0N5N2M3N0L8L3",
+      "name": "국회법 일부개정법률안",
+      "proposer": "김재섭의원 등 11인",
+      "proposedAt": "2026-09-04",
+      "referredAt": "2026-09-07",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_X2V4E0C5D3C1A1J4H1I7G1F8B3A1B7",
+      "name": "국회법 일부개정법률안",
+      "proposer": "이학영의원 등 10인",
+      "proposedAt": "2026-08-31",
+      "referredAt": "2026-09-01",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_B2C6I0H8I2G8G1F2G5N7O1M2L9L6J0",
+      "name": "인사청문회법 일부개정법률안",
+      "proposer": "이상식의원 등 11인",
+      "proposedAt": "2026-08-28",
+      "referredAt": "2026-08-31",
+      "processedAt": null,
+      "result": null,
+      "predecessor": null
+    }
+  ],
+  "processed": [
+    {
+      "billId": "PRC_A2A6Z0G9H0F9G1E1F4D8E3M0K7K2J5",
+      "name": "대통령 등의 경호에 관한 법률 일부개정법률안",
+      "proposer": "천준호의원 등 15인",
+      "proposedAt": "2026-09-09",
+      "referredAt": "2026-09-10",
+      "processedAt": "2026-09-17",
+      "result": "원안가결",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_J2K6I0J7H2I8P1O1P2N9N2M5N4I0J2",
+      "name": "인사청문회법 일부개정법률안",
+      "proposer": "김영진의원 등 10인",
+      "proposedAt": "2026-07-29",
+      "referredAt": "2026-07-30",
+      "processedAt": "2026-08-26",
+      "result": "수정가결",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_L2U6S0S7Q2R8Q1Q1Y2Y8X1V4W2U5U4",
+      "name": "국회법 일부개정법률안",
+      "proposer": "김영진의원 등 10인",
+      "proposedAt": "2026-07-29",
+      "referredAt": "2026-07-30",
+      "processedAt": "2026-08-26",
+      "result": "수정가결",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_G2L6B0Q7M2B8D1S7N0Y7T1Y2B9L7C7",
+      "name": "국회법 일부개정법률안(대안)",
+      "proposer": "국회운영위원장",
+      "proposedAt": "2026-07-29",
+      "referredAt": null,
+      "processedAt": "2026-08-20",
+      "result": "원안가결",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_R2R6P0Q7F0G7E1D6D3B0C2K2K6J0H4",
+      "name": "국회법 일부개정법률안",
+      "proposer": "송영길의원 등 11인",
+      "proposedAt": "2026-07-14",
+      "referredAt": "2026-07-15",
+      "processedAt": "2026-08-20",
+      "result": "대안반영폐기",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_P2O6W0A3Z2A3W1U0T4S8T3B0Z8Y1W7",
+      "name": "국회법 일부개정법률안",
+      "proposer": "김남근의원 등 24인",
+      "proposedAt": "2026-03-24",
+      "referredAt": "2026-03-25",
+      "processedAt": "2026-08-20",
+      "result": "대안반영폐기",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_N2V4X0V6U2C1A1B5A5Y4U0T0S3T5R1",
+      "name": "국회법 일부개정법률안",
+      "proposer": "박홍근의원 등 41인",
+      "proposedAt": "2024-06-26",
+      "referredAt": "2024-06-27",
+      "processedAt": "2026-08-20",
+      "result": "대안반영폐기",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_E2F4N0O6M0K7L1K0K2S6Q3R0P1Q5O9",
+      "name": "국회법 일부개정법률안",
+      "proposer": "진성준의원 등 14인",
+      "proposedAt": "2024-06-10",
+      "referredAt": "2024-06-11",
+      "processedAt": "2026-08-20",
+      "result": "대안반영폐기",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_X2F5Y1X2K0Q2S1Q7C5D9H5F0R6M5X8",
+      "name": "국회법 일부개정법률안(대안)",
+      "proposer": "국회운영위원장",
+      "proposedAt": "2025-12-03",
+      "referredAt": null,
+      "processedAt": "2026-01-29",
+      "result": "수정가결",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_L2J5K1I1J2H5I0Q8Q3O1P2N4M2M0U4",
+      "name": "국회법 일부개정법률안",
+      "proposer": "문진석의원 등 21인",
+      "proposedAt": "2025-11-25",
+      "referredAt": "2025-11-25",
+      "processedAt": "2026-01-29",
+      "result": "대안반영폐기",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_Q2Q5O1Q0O3O1W1W0V0T4U3S9T1A7B1",
+      "name": "국회법 일부개정법률안",
+      "proposer": "문금주의원 등 10인",
+      "proposedAt": "2025-10-31",
+      "referredAt": "2025-11-03",
+      "processedAt": "2026-01-29",
+      "result": "대안반영폐기",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_A2A5Y1Z0H0H2F1E4F1D8D1L3M0K3L3",
+      "name": "국회법 일부개정법률안",
+      "proposer": "민형배의원 등 11인",
+      "proposedAt": "2025-10-10",
+      "referredAt": "2025-10-13",
+      "processedAt": "2026-01-29",
+      "result": "대안반영폐기",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_V2U5T0A9Z0Y4E1E5D1A7G1G5F7L8K3",
+      "name": "국회법 일부개정법률안",
+      "proposer": "이건태의원 등 10인",
+      "proposedAt": "2025-09-11",
+      "referredAt": "2025-09-12",
+      "processedAt": "2026-01-29",
+      "result": "대안반영폐기",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_L2J5I0I5Q2R3P1Q1O2P2N5N0J1I7I1",
+      "name": "국회법 일부개정법률안",
+      "proposer": "민형배의원 등 10인",
+      "proposedAt": "2025-05-28",
+      "referredAt": "2025-05-29",
+      "processedAt": "2026-01-29",
+      "result": "대안반영폐기",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_R2Z4A0Y7Z0X1W1W4E3E1D0E5C5A2B2",
+      "name": "국회법 일부개정법률안",
+      "proposer": "김한규의원 등 14인",
+      "proposedAt": "2024-07-08",
+      "referredAt": "2024-07-09",
+      "processedAt": "2026-01-29",
+      "result": "대안반영폐기",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_X2V5W1D1E2D8D1B7C4B3I5J7H8I1G8",
+      "name": "출신 국가 등을 이유로 한 혐오표현 규제 법률안",
+      "proposer": "윤후덕의원 등 15인",
+      "proposedAt": "2025-12-10",
+      "referredAt": "2025-12-12",
+      "processedAt": "2025-12-24",
+      "result": "철회",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_Z2S5T0Q9H2C3J1R9N1G1F4V0V6I8Z5",
+      "name": "국회기록원법안",
+      "proposer": "국회운영위원장",
+      "proposedAt": "2025-09-24",
+      "referredAt": null,
+      "processedAt": "2025-10-26",
+      "result": "원안가결",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_Y2Z5F0U9Y2N3L1N9N1I7Z2V1H8F9O1",
+      "name": "국회도서관법 일부개정법률안",
+      "proposer": "국회운영위원장",
+      "proposedAt": "2025-09-24",
+      "referredAt": null,
+      "processedAt": "2025-10-26",
+      "result": "원안가결",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_Z2V5V0X9T2H3A1W9M1C0H3U1T0V0V0",
+      "name": "국회에서의 증언·감정 등에 관한 법률 일부개정법률안(대안)",
+      "proposer": "국회운영위원장",
+      "proposedAt": "2025-09-24",
+      "referredAt": null,
+      "processedAt": "2025-09-29",
+      "result": "수정가결",
+      "predecessor": null
+    },
+    {
+      "billId": "PRC_M2J5L0S9R0R3N1K4I2R4Q4P7A0Z5T4",
+      "name": "국회에서의 증언·감정 등에 관한 법률 일부개정법률안",
+      "proposer": "전용기의원 등 24인",
+      "proposedAt": "2025-09-04",
+      "referredAt": "2025-09-05",
+      "processedAt": "2025-09-29",
+      "result": "대안반영폐기",
+      "predecessor": null
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "ages": [
+    {
+      "age": 22,
+      "rollCalls": 1918,
+      "contested": 424,
+      "dissent": 187,
+      "partySplit": 126,
+      "boycott": 253
+    },
+    {
+      "age": 21,
+      "rollCalls": 3272,
+      "contested": 435,
+      "dissent": 329,
+      "partySplit": 57,
+      "boycott": 108
+    },
+    {
+      "age": 20,
+      "rollCalls": 3491,
+      "contested": 666,
+      "dissent": 287,
+      "partySplit": 47,
+      "boycott": 434
+    }
+  ],
+  "boycottsByParty": [
+    {
+      "age": 22,
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "logo": "/party-logos/people-power.svg",
+      "n": 249
+    },
+    {
+      "age": 22,
+      "partyName": "조국혁신당",
+      "color": "#0073CF",
+      "logo": "/party-logos/rebuilding-korea.svg",
+      "n": 4
+    },
+    {
+      "age": 21,
+      "partyName": "미래통합당",
+      "color": "#EF426F",
+      "logo": "/party-logos/united-future.svg",
+      "n": 54
+    },
+    {
+      "age": 21,
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "logo": "/party-logos/people-power.svg",
+      "n": 51
+    },
+    {
+      "age": 21,
+      "partyName": "정의당",
+      "color": "#FFCC00",
+      "logo": "/party-logos/justice.svg",
+      "n": 3
+    },
+    {
+      "age": 20,
+      "partyName": "자유한국당",
+      "color": "#C9151E",
+      "logo": "/party-logos/liberty-korea.svg",
+      "n": 261
+    },
+    {
+      "age": 20,
+      "partyName": "바른미래당",
+      "color": "#00B5E2",
+      "logo": "/party-logos/bareunmirae.svg",
+      "n": 147
+    },
+    {
+      "age": 20,
+      "partyName": "민주평화당",
+      "color": "#3DB54A",
+      "logo": "/party-logos/democracy-peace.png",
+      "n": 92
+    },
+    {
+      "age": 20,
+      "partyName": "정의당",
+      "color": "#FFCC00",
+      "logo": "/party-logos/justice.svg",
+      "n": 80
+    },
+    {
+      "age": 20,
+      "partyName": "국민의당",
+      "color": "#006241",
+      "logo": "/party-logos/peoples-2016.svg",
+      "n": 3
+    }
+  ],
+  "sensitivity": [
+    {
+      "age": 22,
+      "threshold": 0.7,
+      "n": 256
+    },
+    {
+      "age": 22,
+      "threshold": 0.8,
+      "n": 253
+    },
+    {
+      "age": 22,
+      "threshold": 0.9,
+      "n": 245
+    },
+    {
+      "age": 21,
+      "threshold": 0.7,
+      "n": 108
+    },
+    {
+      "age": 21,
+      "threshold": 0.8,
+      "n": 108
+    },
+    {
+      "age": 21,
+      "threshold": 0.9,
+      "n": 108
+    },
+    {
+      "age": 20,
+      "threshold": 0.7,
+      "n": 618
+    },
+    {
+      "age": 20,
+      "threshold": 0.8,
+      "n": 583
+    },
+    {
+      "age": 20,
+      "threshold": 0.9,
+      "n": 575
+    }
+  ]
+}

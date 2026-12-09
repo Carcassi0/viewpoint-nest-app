@@ -1,0 +1,20 @@
+[
+  {
+    "partyId": 9,
+    "partyName": "국민의힘",
+    "color": "#E61E2B",
+    "logo": "/party-logos/people-power.svg",
+    "boycotts": 249,
+    "days": 51,
+    "rollCalls": 1918
+  },
+  {
+    "partyId": 39,
+    "partyName": "조국혁신당",
+    "color": "#0073CF",
+    "logo": "/party-logos/rebuilding-korea.svg",
+    "boycotts": 4,
+    "days": 1,
+    "rollCalls": 1918
+  }
+]

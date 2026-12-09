@@ -1,0 +1,79 @@
+{
+  "monaCd": "JQA21112",
+  "name": "한기호",
+  "nameHanja": "韓起鎬",
+  "nameEn": "HAN KIHO",
+  "birthDate": "1952-08-13",
+  "photo": "/member-photos/JQA21112.webp",
+  "links": [
+    {
+      "url": "https://blog.naver.com/nombo1",
+      "kind": "blog"
+    }
+  ],
+  "terms": [
+    {
+      "age": 22,
+      "district": "강원 춘천시철원군화천군양구군을",
+      "electType": "지역구",
+      "reelection": "4선",
+      "termStart": "2024-05-30",
+      "termEnd": "2028-05-30",
+      "total": 1918,
+      "participation": 0.6397288842544318,
+      "deviationRate": 0.034158838599487616,
+      "deviations": 40,
+      "yea": 1033,
+      "nay": 138,
+      "abstain": 56,
+      "absent": 691,
+      "boycottAbsent": 248
+    },
+    {
+      "age": 21,
+      "district": "강원 춘천시철원군화천군양구군을",
+      "electType": "지역구",
+      "reelection": "4선",
+      "termStart": "2020-05-30",
+      "termEnd": "2024-05-30",
+      "total": 3272,
+      "participation": 0.7836185819070904,
+      "deviationRate": 0.06049069373942471,
+      "deviations": 143,
+      "yea": 2176,
+      "nay": 188,
+      "abstain": 200,
+      "absent": 708,
+      "boycottAbsent": 105
+    }
+  ],
+  "memberships": [
+    {
+      "age": 21,
+      "partyId": 8,
+      "partyName": "미래통합당",
+      "color": "#EF426F",
+      "logo": "/party-logos/united-future.svg",
+      "start": "2020-05-30",
+      "end": "2020-09-01"
+    },
+    {
+      "age": 21,
+      "partyId": 9,
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "logo": "/party-logos/people-power.svg",
+      "start": "2020-09-02",
+      "end": "2024-05-29"
+    },
+    {
+      "age": 22,
+      "partyId": 9,
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "logo": "/party-logos/people-power.svg",
+      "start": "2024-05-30",
+      "end": null
+    }
+  ]
+}

@@ -101,6 +101,8 @@ viewpoint-nest-app/
 
 1. **조회 비교**: `reference/legacy-app`의 조회 함수와 새 api를 같은 `viewpoint_ref`에 붙여 스냅샷 deep-equal.
    legacy 함수는 vitest에서 `server-only`·`next/cache`를 가짜 모듈로 alias해 Next 밖에서 실행. JSON 직렬화 후 값끼리 비교.
+   2단계 결과(2026-12-09): `tools/parity`에 케이스 107개(모든 조회 함수, 기획 글·브리핑이 실제로 쓰는 인자 포함)와 스냅샷.
+   두 번 실행해 흔들린 케이스 없음. 기존 쿼리에서 순서가 정해지지 않은 배열은 `unordered`로 표시(tools/parity/README.md).
 2. **수집 비교**: 열린국회 API 응답을 녹화·재생하는 HTTP 계층을 두고, 같은 녹화 응답으로 기존 ingest(사본)와 새 소비자를 각각 빈 DB에서 돌려 두 DB를 비교한다.
    `raw_responses`에는 표결 요약 3건만 있어(votes 원본은 저장하지 않음, 0단계 확인) 재생 원본으로 쓸 수 없다.
    덤프 이후 API 데이터가 바뀌어도 영향이 없도록 기준은 덤프가 아니라 "같은 입력에 대한 기존 구현의 출력"이다. 범위는 `--limit`으로 22대 일부.

@@ -1,0 +1,10 @@
+{
+  "needsDong": true,
+  "districtsByAge": {
+    "20": 2,
+    "21": 2,
+    "22": 2
+  },
+  "dong": null,
+  "results": []
+}

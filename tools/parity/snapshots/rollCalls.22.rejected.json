@@ -1,0 +1,49 @@
+{
+  "rows": [
+    {
+      "id": 6827,
+      "billName": "농어촌구조개선 특별회계법 일부개정법률안(이개호의원 등 14인)",
+      "kind": "법률안",
+      "committee": "농림축산식품해양수산위원회",
+      "result": "부결",
+      "date": "2026-10-01",
+      "yea": 94,
+      "nay": 60,
+      "abstain": 68,
+      "absent": 77,
+      "partySplit": true,
+      "boycottParties": []
+    },
+    {
+      "id": 7779,
+      "billName": "항공보안법 일부개정법률안(대안)(국토교통위원장)",
+      "kind": "법률안",
+      "committee": "국토교통위원회",
+      "result": "부결",
+      "date": "2025-11-13",
+      "yea": 75,
+      "nay": 45,
+      "abstain": 35,
+      "absent": 143,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 8434,
+      "billName": "상속세 및 증여세법 일부개정법률안(정부)",
+      "kind": "법률안",
+      "committee": "기획재정위원회",
+      "result": "부결",
+      "date": "2024-12-10",
+      "yea": 97,
+      "nay": 181,
+      "abstain": 3,
+      "absent": 19,
+      "partySplit": true,
+      "boycottParties": []
+    }
+  ],
+  "total": 3
+}

@@ -1,0 +1,2200 @@
+{
+  "status": "ok",
+  "id": 8311,
+  "age": 22,
+  "billName": "고위공직자범죄수사처 설치 및 운영에 관한 법률 일부개정법률안(장경태의원 등 10인)",
+  "date": "2024-12-31",
+  "result": "수정가결",
+  "parties": [
+    {
+      "partyId": 25,
+      "partyName": "더불어민주당",
+      "color": "#152484",
+      "logo": "/party-logos/democratic.svg",
+      "yea": 163,
+      "nay": 0,
+      "abstain": 2,
+      "absent": 5,
+      "boycott": false
+    },
+    {
+      "partyId": 9,
+      "partyName": "국민의힘",
+      "color": "#E61E2B",
+      "logo": "/party-logos/people-power.svg",
+      "yea": 59,
+      "nay": 31,
+      "abstain": 14,
+      "absent": 4,
+      "boycott": false
+    },
+    {
+      "partyId": 39,
+      "partyName": "조국혁신당",
+      "color": "#0073CF",
+      "logo": "/party-logos/rebuilding-korea.svg",
+      "yea": 12,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 0,
+      "boycott": false
+    },
+    {
+      "partyId": 34,
+      "partyName": "개혁신당",
+      "color": "#FF7210",
+      "logo": "/party-logos/reform.svg",
+      "yea": 3,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 0,
+      "boycott": false
+    },
+    {
+      "partyId": 40,
+      "partyName": "진보당",
+      "color": "#D6001C",
+      "logo": "/party-logos/progressive.svg",
+      "yea": 3,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 0,
+      "boycott": false
+    },
+    {
+      "partyId": 1,
+      "partyName": "무소속",
+      "color": "#9AA0A6",
+      "logo": null,
+      "yea": 1,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 1,
+      "boycott": false
+    },
+    {
+      "partyId": 12,
+      "partyName": "기본소득당",
+      "color": "#00D2C3",
+      "logo": "/party-logos/basic-income.svg",
+      "yea": 1,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 0,
+      "boycott": false
+    },
+    {
+      "partyId": 41,
+      "partyName": "사회민주당",
+      "color": "#F58400",
+      "logo": "/party-logos/social-democratic.svg",
+      "yea": 1,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 0,
+      "boycott": false
+    }
+  ],
+  "members": [
+    {
+      "monaCd": "TQP7167T",
+      "name": "김건",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "abstain"
+    },
+    {
+      "monaCd": "5N65159P",
+      "name": "김윤",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "7YL9580G",
+      "name": "김현",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "4019850M",
+      "name": "박정",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "FU53642G",
+      "name": "허영",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "0VU8517U",
+      "name": "황희",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "T2T8225E",
+      "name": "강경숙",
+      "partyName": "조국혁신당",
+      "partyColor": "#0073CF",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "L2I9861C",
+      "name": "강대식",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "8P37634C",
+      "name": "강득구",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "9901388T",
+      "name": "강명구",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "GX22581L",
+      "name": "강민국",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "NQO7187X",
+      "name": "강선영",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "MNZ4401T",
+      "name": "강선우",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "42K7317Y",
+      "name": "강승규",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "Q129715Y",
+      "name": "강유정",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "5KV96424",
+      "name": "강준현",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "TRE2429O",
+      "name": "강훈식",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "HS39431V",
+      "name": "고동진",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "WCD5518S",
+      "name": "고민정",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "REG96285",
+      "name": "곽규택",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "abstain"
+    },
+    {
+      "monaCd": "FIE6569O",
+      "name": "곽상언",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "absent"
+    },
+    {
+      "monaCd": "7469929V",
+      "name": "구자근",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "abstain"
+    },
+    {
+      "monaCd": "GDG1847Z",
+      "name": "권성동",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "LG63087O",
+      "name": "권영세",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "LYY5513O",
+      "name": "권영진",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "C7E79345",
+      "name": "권칠승",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "EFU76868",
+      "name": "권향엽",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "X1K3667J",
+      "name": "김교흥",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "HE08888N",
+      "name": "김기웅",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "3CC88975",
+      "name": "김기표",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "X7I4680R",
+      "name": "김기현",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "IUX1829H",
+      "name": "김남근",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "NXB3178C",
+      "name": "김남희",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "ANS8383S",
+      "name": "김대식",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "LH97552Q",
+      "name": "김도읍",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "MIS62075",
+      "name": "김동아",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "86R9476S",
+      "name": "김문수",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "3BC6890E",
+      "name": "김미애",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "abstain"
+    },
+    {
+      "monaCd": "MLH1404S",
+      "name": "김민석",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "TCP9838Y",
+      "name": "김민전",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "8Q88373R",
+      "name": "김병기",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "GF286398",
+      "name": "김병주",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "VDN5593C",
+      "name": "김상욱",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "1Y73132H",
+      "name": "김상훈",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "ZYP7962W",
+      "name": "김석기",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "absent"
+    },
+    {
+      "monaCd": "JNL7001A",
+      "name": "김선교",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "7GW5372Y",
+      "name": "김선민",
+      "partyName": "조국혁신당",
+      "partyColor": "#0073CF",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "9D939735",
+      "name": "김성원",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "XSP20229",
+      "name": "김성환",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "88O1334C",
+      "name": "김성회",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "1SR94244",
+      "name": "김소희",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "abstain"
+    },
+    {
+      "monaCd": "5K93695T",
+      "name": "김승수",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "ATB59635",
+      "name": "김승원",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "B7D7534L",
+      "name": "김영배",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "5765663F",
+      "name": "김영진",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "7BM2933Y",
+      "name": "김영호",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "8O34202I",
+      "name": "김영환",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "CNZ51556",
+      "name": "김예지",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "NB64509Z",
+      "name": "김용만",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "OFE45081",
+      "name": "김용민",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "EPI69383",
+      "name": "김용태",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "3UI95829",
+      "name": "김우영",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "4L695580",
+      "name": "김원이",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "LCZ1711I",
+      "name": "김위상",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "JZY9937U",
+      "name": "김윤덕",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "L5P27909",
+      "name": "김은혜",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "abstain"
+    },
+    {
+      "monaCd": "X7E7893P",
+      "name": "김장겸",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "57B28032",
+      "name": "김재섭",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "DMP1439I",
+      "name": "김재원",
+      "partyName": "조국혁신당",
+      "partyColor": "#0073CF",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "E1J8836Y",
+      "name": "김정재",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "9LD2641Q",
+      "name": "김정호",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "M2Q9024I",
+      "name": "김종민",
+      "partyName": "무소속",
+      "partyColor": "#9AA0A6",
+      "choice": "absent"
+    },
+    {
+      "monaCd": "N378078V",
+      "name": "김종양",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "D6U6678O",
+      "name": "김주영",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "abstain"
+    },
+    {
+      "monaCd": "YM42715P",
+      "name": "김준혁",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "8A05621B",
+      "name": "김준형",
+      "partyName": "조국혁신당",
+      "partyColor": "#0073CF",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "1WE5693J",
+      "name": "김태년",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "6WK3815W",
+      "name": "김태선",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "P0F1530P",
+      "name": "김태호",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "absent"
+    },
+    {
+      "monaCd": "NUB4941Z",
+      "name": "김한규",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "6VC83722",
+      "name": "김현정",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "JEZ3130Q",
+      "name": "김형동",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "HRG9655C",
+      "name": "김희정",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "SLW27496",
+      "name": "나경원",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "04T3751T",
+      "name": "남인순",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "RUZ25800",
+      "name": "노종면",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "FJK3396E",
+      "name": "맹성규",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "J1G57517",
+      "name": "모경종",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "GRP3908I",
+      "name": "문금주",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "D9I3309M",
+      "name": "문대림",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "GOC54665",
+      "name": "문정복",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "4U29186R",
+      "name": "문진석",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "TZ228122",
+      "name": "민병덕",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "VRY5522V",
+      "name": "민형배",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "O6D8329R",
+      "name": "민홍철",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "IWR8966I",
+      "name": "박균택",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "W4X85128",
+      "name": "박대출",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "N4R2421C",
+      "name": "박덕흠",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "abstain"
+    },
+    {
+      "monaCd": "M4O5221T",
+      "name": "박민규",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "7R156073",
+      "name": "박범계",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "VA04150X",
+      "name": "박상웅",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "HXT76735",
+      "name": "박상혁",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "VZA76236",
+      "name": "박선원",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "X3170462",
+      "name": "박성민",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "IL74008M",
+      "name": "박성준",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "NX534083",
+      "name": "박성훈",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "Y0X4618N",
+      "name": "박수민",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "abstain"
+    },
+    {
+      "monaCd": "FU87526G",
+      "name": "박수영",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "5TQ6306B",
+      "name": "박수현",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "1JI2689F",
+      "name": "박용갑",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "1A82234K",
+      "name": "박은정",
+      "partyName": "조국혁신당",
+      "partyColor": "#0073CF",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "6RD62559",
+      "name": "박정하",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "HVV5250J",
+      "name": "박정현",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "AEJ19639",
+      "name": "박정훈",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "6AU2417B",
+      "name": "박주민",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "G6W8250J",
+      "name": "박준태",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "8BF5855P",
+      "name": "박지원",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "absent"
+    },
+    {
+      "monaCd": "EMH4976E",
+      "name": "박지혜",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "BT62420K",
+      "name": "박찬대",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "GP21946O",
+      "name": "박충권",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "E2B3753X",
+      "name": "박해철",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "6U243644",
+      "name": "박형수",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "S824682L",
+      "name": "박홍근",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "ZW43496R",
+      "name": "박홍배",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "43Q3892U",
+      "name": "박희승",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "QQP4727N",
+      "name": "배준영",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "4X525582",
+      "name": "배현진",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "YN160848",
+      "name": "백선희",
+      "partyName": "조국혁신당",
+      "partyColor": "#0073CF",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "MDC3257K",
+      "name": "백승아",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "CAA7713A",
+      "name": "백종헌",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "HSS7466Y",
+      "name": "백혜련",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "GJ56729D",
+      "name": "복기왕",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "6I88973D",
+      "name": "부승찬",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "QQ429063",
+      "name": "서명옥",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "51A45980",
+      "name": "서미화",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "L7J93733",
+      "name": "서범수",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "FOK3459D",
+      "name": "서삼석",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "TKJ4800F",
+      "name": "서영교",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "XR24352K",
+      "name": "서영석",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "80C5885Z",
+      "name": "서왕진",
+      "partyName": "조국혁신당",
+      "partyColor": "#0073CF",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "MR210505",
+      "name": "서일준",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "P7U7800Z",
+      "name": "서지영",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "JP222486",
+      "name": "서천호",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "7XY7109I",
+      "name": "성일종",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "absent"
+    },
+    {
+      "monaCd": "ZDR63255",
+      "name": "소병훈",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "JSA8739I",
+      "name": "손명수",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "SQ36001H",
+      "name": "송기헌",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "CNW5754J",
+      "name": "송석준",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "6EN68926",
+      "name": "송언석",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "absent"
+    },
+    {
+      "monaCd": "3249208I",
+      "name": "송옥주",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "RG972910",
+      "name": "송재봉",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "OWD1018N",
+      "name": "신동욱",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "RMC1840P",
+      "name": "신성범",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "abstain"
+    },
+    {
+      "monaCd": "AFH96856",
+      "name": "신영대",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "NPD75153",
+      "name": "신장식",
+      "partyName": "조국혁신당",
+      "partyColor": "#0073CF",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "M7O7878U",
+      "name": "신정훈",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "TST4507I",
+      "name": "안규백",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "EB16073M",
+      "name": "안도걸",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "PYA8594I",
+      "name": "안상훈",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "YOG1280B",
+      "name": "안철수",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "W8L9421K",
+      "name": "안태준",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "XEF29171",
+      "name": "안호영",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "3OQ8273H",
+      "name": "양문석",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "CK143054",
+      "name": "양부남",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "8FB1535Y",
+      "name": "어기구",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "8348421R",
+      "name": "엄태영",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "URX8075K",
+      "name": "염태영",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "OIA3741M",
+      "name": "오기형",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "BRU2690F",
+      "name": "오세희",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "GE71932C",
+      "name": "용혜인",
+      "partyName": "기본소득당",
+      "partyColor": "#00D2C3",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "XBT9550Q",
+      "name": "우원식",
+      "partyName": "무소속",
+      "partyColor": "#9AA0A6",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "8UC4779G",
+      "name": "우재준",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "RQQ3807K",
+      "name": "위성곤",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "T9E37304",
+      "name": "위성락",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "GX38539O",
+      "name": "유동수",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "MU69217P",
+      "name": "유상범",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "JZV5283U",
+      "name": "유영하",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "abstain"
+    },
+    {
+      "monaCd": "KBK8836C",
+      "name": "유용원",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "GP07421U",
+      "name": "윤건영",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "MSY7784L",
+      "name": "윤상현",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "9VR65006",
+      "name": "윤영석",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "ZRF3039U",
+      "name": "윤재옥",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "MQK9493H",
+      "name": "윤종군",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "3TP65086",
+      "name": "윤종오",
+      "partyName": "진보당",
+      "partyColor": "#D6001C",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "JC14718Q",
+      "name": "윤준병",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "8X15119P",
+      "name": "윤한홍",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "M0A1658U",
+      "name": "윤호중",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "O7R5461J",
+      "name": "윤후덕",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "AEO5706C",
+      "name": "이강일",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "I7R13867",
+      "name": "이개호",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "7YC6702R",
+      "name": "이건태",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "95J3282H",
+      "name": "이광희",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "W3U3344O",
+      "name": "이기헌",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "ROS6754L",
+      "name": "이달희",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "OSV9142K",
+      "name": "이만희",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "abstain"
+    },
+    {
+      "monaCd": "HFV52269",
+      "name": "이병진",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "W8W95421",
+      "name": "이상식",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "8L52480G",
+      "name": "이상휘",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "WXJ8352N",
+      "name": "이성권",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "N2P9317N",
+      "name": "이성윤",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "WTR5885Y",
+      "name": "이소영",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "0R68099X",
+      "name": "이수진",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "S9U45255",
+      "name": "이양수",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "JG77046J",
+      "name": "이언주",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "EBH1101V",
+      "name": "이연희",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "9JF4562W",
+      "name": "이용선",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "6K79158C",
+      "name": "이용우",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "abstain"
+    },
+    {
+      "monaCd": "DAV7257X",
+      "name": "이원택",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "DWK26447",
+      "name": "이인선",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "abstain"
+    },
+    {
+      "monaCd": "3ZR4438W",
+      "name": "이인영",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "3LP22204",
+      "name": "이재강",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "RKS3658I",
+      "name": "이재관",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "IUD9392R",
+      "name": "이재명",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "UQ282145",
+      "name": "이재정",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "O0I2045I",
+      "name": "이정문",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "5762459L",
+      "name": "이정헌",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "HSW1214Q",
+      "name": "이종배",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "NLS46526",
+      "name": "이종욱",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "WI719547",
+      "name": "이주영",
+      "partyName": "개혁신당",
+      "partyColor": "#FF7210",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "QWL7778X",
+      "name": "이준석",
+      "partyName": "개혁신당",
+      "partyColor": "#FF7210",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "TZP9391O",
+      "name": "이철규",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "V2R7430Z",
+      "name": "이춘석",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "K5F2023J",
+      "name": "이학영",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "0698755I",
+      "name": "이해민",
+      "partyName": "조국혁신당",
+      "partyColor": "#0073CF",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "CCU1009B",
+      "name": "이해식",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "EVH1507C",
+      "name": "이헌승",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "2S73768V",
+      "name": "이훈기",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "B7789327",
+      "name": "인요한",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "CST4991F",
+      "name": "임광현",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "X639721U",
+      "name": "임미애",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "4T026790",
+      "name": "임오경",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "EH27538E",
+      "name": "임이자",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "RAJ1024Z",
+      "name": "임종득",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "FH777496",
+      "name": "임호선",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "RPN2293B",
+      "name": "장경태",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "KFM1081G",
+      "name": "장동혁",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "CIZ8557P",
+      "name": "장종태",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "2NV6751W",
+      "name": "장철민",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "TJW93720",
+      "name": "전용기",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "9YO73104",
+      "name": "전재수",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "P8A4624C",
+      "name": "전종덕",
+      "partyName": "진보당",
+      "partyColor": "#D6001C",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "QUR40502",
+      "name": "전진숙",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "25G2571T",
+      "name": "전현희",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "DAY6557K",
+      "name": "정동만",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "abstain"
+    },
+    {
+      "monaCd": "ARP89147",
+      "name": "정동영",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "absent"
+    },
+    {
+      "monaCd": "CGW7415Z",
+      "name": "정성국",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "V429892C",
+      "name": "정성호",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "8XE7026P",
+      "name": "정연욱",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "NA61091D",
+      "name": "정을호",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "LT72093S",
+      "name": "정일영",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "LJK4960Z",
+      "name": "정점식",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "abstain"
+    },
+    {
+      "monaCd": "IC499858",
+      "name": "정준호",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "absent"
+    },
+    {
+      "monaCd": "9HE7226N",
+      "name": "정진욱",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "2385336L",
+      "name": "정청래",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "XG348314",
+      "name": "정춘생",
+      "partyName": "조국혁신당",
+      "partyColor": "#0073CF",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "UHB5553T",
+      "name": "정태호",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "BNV6535N",
+      "name": "정혜경",
+      "partyName": "진보당",
+      "partyColor": "#D6001C",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "PFG2137X",
+      "name": "정희용",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "5KV82250",
+      "name": "조경태",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "8TU8443O",
+      "name": "조계원",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "IWK63872",
+      "name": "조배숙",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "FYI20317",
+      "name": "조승래",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "ME83002L",
+      "name": "조승환",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "MQU41854",
+      "name": "조은희",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "ZKB18611",
+      "name": "조인철",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "IN328264",
+      "name": "조정식",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "WJL30106",
+      "name": "조정훈",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "3NI5978A",
+      "name": "조지연",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "GJK57930",
+      "name": "주진우",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "T465023H",
+      "name": "주철현",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "8SV6917G",
+      "name": "주호영",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "68P7228G",
+      "name": "진선미",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "3C23171A",
+      "name": "진성준",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "QDU1100U",
+      "name": "진종오",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "KNP22261",
+      "name": "차규근",
+      "partyName": "조국혁신당",
+      "partyColor": "#0073CF",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "RC885085",
+      "name": "차지호",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "absent"
+    },
+    {
+      "monaCd": "1S05899F",
+      "name": "채현일",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "A494529E",
+      "name": "천준호",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "YGB8604T",
+      "name": "천하람",
+      "partyName": "개혁신당",
+      "partyColor": "#FF7210",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "I5I2468R",
+      "name": "최기상",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "YS38221N",
+      "name": "최민희",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "UOS16250",
+      "name": "최보윤",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "WJG74792",
+      "name": "최수진",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "UF53617M",
+      "name": "최은석",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "A0P4646G",
+      "name": "최형두",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "G152611B",
+      "name": "추경호",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "URV1689Q",
+      "name": "추미애",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "JQA21112",
+      "name": "한기호",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "nay"
+    },
+    {
+      "monaCd": "8JG4358H",
+      "name": "한민수",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "H5476989",
+      "name": "한병도",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "XPP2564T",
+      "name": "한정애",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "BCQ55105",
+      "name": "한준호",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "Q918403D",
+      "name": "한지아",
+      "partyName": "국민의힘",
+      "partyColor": "#E61E2B",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "T4I4862D",
+      "name": "한창민",
+      "partyName": "사회민주당",
+      "partyColor": "#F58400",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "HHB5652A",
+      "name": "허성무",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "VCP96419",
+      "name": "허종식",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "5MD4184K",
+      "name": "홍기원",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "RJH6314D",
+      "name": "황명선",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "0YT3774N",
+      "name": "황운하",
+      "partyName": "조국혁신당",
+      "partyColor": "#0073CF",
+      "choice": "yea"
+    },
+    {
+      "monaCd": "T6A6557F",
+      "name": "황정아",
+      "partyName": "더불어민주당",
+      "partyColor": "#152484",
+      "choice": "yea"
+    }
+  ]
+}

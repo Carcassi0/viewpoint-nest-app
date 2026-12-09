@@ -1,0 +1,47 @@
+[
+  {
+    "partyId": 3,
+    "partyName": "자유한국당",
+    "color": "#C9151E",
+    "logo": "/party-logos/liberty-korea.svg",
+    "boycotts": 261,
+    "days": 9,
+    "rollCalls": 2677
+  },
+  {
+    "partyId": 17,
+    "partyName": "바른미래당",
+    "color": "#00B5E2",
+    "logo": "/party-logos/bareunmirae.svg",
+    "boycotts": 147,
+    "days": 2,
+    "rollCalls": 1770
+  },
+  {
+    "partyId": 23,
+    "partyName": "민주평화당",
+    "color": "#3DB54A",
+    "logo": "/party-logos/democracy-peace.png",
+    "boycotts": 92,
+    "days": 2,
+    "rollCalls": 1771
+  },
+  {
+    "partyId": 10,
+    "partyName": "정의당",
+    "color": "#FFCC00",
+    "logo": "/party-logos/justice.svg",
+    "boycotts": 80,
+    "days": 8,
+    "rollCalls": 3491
+  },
+  {
+    "partyId": 18,
+    "partyName": "국민의당",
+    "color": "#006241",
+    "logo": "/party-logos/peoples-2016.svg",
+    "boycotts": 3,
+    "days": 2,
+    "rollCalls": 1297
+  }
+]

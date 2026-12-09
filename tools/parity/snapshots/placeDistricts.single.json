@@ -1,0 +1,71 @@
+{
+  "needsDong": false,
+  "districtsByAge": {
+    "20": 1,
+    "21": 1,
+    "22": 1
+  },
+  "dong": null,
+  "results": [
+    {
+      "age": 22,
+      "district": "강원 강릉시",
+      "label": "강릉시",
+      "share": 1,
+      "partial": false,
+      "approx": false,
+      "members": [
+        {
+          "monaCd": "GDG1847Z",
+          "name": "권성동",
+          "photo": "/member-photos/GDG1847Z.webp",
+          "partyName": "국민의힘",
+          "color": "#E61E2B",
+          "partyLogo": "/party-logos/people-power.svg",
+          "termStart": "2024-05-30",
+          "termEnd": "2026-07-16"
+        }
+      ]
+    },
+    {
+      "age": 21,
+      "district": "강원 강릉시",
+      "label": "강릉시",
+      "share": 1,
+      "partial": false,
+      "approx": false,
+      "members": [
+        {
+          "monaCd": "GDG1847Z",
+          "name": "권성동",
+          "photo": "/member-photos/GDG1847Z.webp",
+          "partyName": "국민의힘",
+          "color": "#E61E2B",
+          "partyLogo": "/party-logos/people-power.svg",
+          "termStart": "2020-05-30",
+          "termEnd": "2024-05-30"
+        }
+      ]
+    },
+    {
+      "age": 20,
+      "district": "강원 강릉시",
+      "label": "강릉시",
+      "share": 1,
+      "partial": false,
+      "approx": false,
+      "members": [
+        {
+          "monaCd": "GDG1847Z",
+          "name": "권성동",
+          "photo": "/member-photos/GDG1847Z.webp",
+          "partyName": "무소속",
+          "color": "#9AA0A6",
+          "partyLogo": null,
+          "termStart": "2016-05-30",
+          "termEnd": "2020-05-30"
+        }
+      ]
+    }
+  ]
+}

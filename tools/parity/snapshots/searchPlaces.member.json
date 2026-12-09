@@ -1,0 +1,99 @@
+[
+  {
+    "kind": "member",
+    "sido": "경기",
+    "sigungu": "안산시상록구",
+    "dong": "31091540",
+    "name": "김남국",
+    "label": "경기 안산시 갑",
+    "partyName": "더불어민주당",
+    "color": "#152484",
+    "partyLogo": "/party-logos/democratic.svg"
+  },
+  {
+    "kind": "member",
+    "sido": "인천",
+    "sigungu": "계양구",
+    "dong": "23070540",
+    "name": "김남준",
+    "label": "인천 계양구 을",
+    "partyName": "더불어민주당",
+    "color": "#152484",
+    "partyLogo": "/party-logos/democratic.svg"
+  },
+  {
+    "kind": "member",
+    "sido": "제주",
+    "sigungu": "서귀포시",
+    "dong": null,
+    "name": "김성범",
+    "label": "제주 서귀포시",
+    "partyName": "더불어민주당",
+    "color": "#152484",
+    "partyLogo": "/party-logos/democratic.svg"
+  },
+  {
+    "kind": "member",
+    "sido": "전북",
+    "sigungu": "군산시",
+    "dong": "35020110",
+    "name": "김의겸",
+    "label": "전북 군산시·김제시·부안군 갑",
+    "partyName": "더불어민주당",
+    "color": "#152484",
+    "partyLogo": "/party-logos/democratic.svg"
+  },
+  {
+    "kind": "member",
+    "sido": "울산",
+    "sigungu": "남구",
+    "dong": "26020510",
+    "name": "김태규",
+    "label": "울산 남구 갑",
+    "partyName": "국민의힘",
+    "color": "#E61E2B",
+    "partyLogo": "/party-logos/people-power.svg"
+  },
+  {
+    "kind": "place",
+    "sido": "경기",
+    "sigungu": "김포시",
+    "dong": null,
+    "label": "경기 김포시"
+  },
+  {
+    "kind": "place",
+    "sido": "경남",
+    "sigungu": "김해시",
+    "dong": null,
+    "label": "경남 김해시"
+  },
+  {
+    "kind": "place",
+    "sido": "경북",
+    "sigungu": "김천시",
+    "dong": null,
+    "label": "경북 김천시"
+  },
+  {
+    "kind": "place",
+    "sido": "전북",
+    "sigungu": "김제시",
+    "dong": null,
+    "label": "전북 김제시"
+  },
+  {
+    "kind": "place",
+    "sido": "강원",
+    "sigungu": "철원군",
+    "dong": "32560120",
+    "label": "강원 철원군 김화읍"
+  },
+  {
+    "kind": "place",
+    "sido": "강원",
+    "sigungu": "영월군",
+    "dong": "32530380",
+    "label": "강원 영월군 김삿갓면"
+  }
+]

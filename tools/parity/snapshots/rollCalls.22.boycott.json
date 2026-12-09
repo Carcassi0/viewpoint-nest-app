@@ -1,0 +1,485 @@
+{
+  "rows": [
+    {
+      "id": 6764,
+      "billName": "민주유공자 예우에 관한 법률안(전재수의원 등 10인)",
+      "kind": "법률안",
+      "committee": "정무위원회",
+      "result": "원안가결",
+      "date": "2026-11-20",
+      "yea": 178,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 121,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 6769,
+      "billName": "윤석열 정권 검찰청, 국가정보원, 감사원 등의 조작수사ㆍ조작기소 등 의혹의 진상규명을 위한 특별검사 임명 등에 관한 법률안(천준호의원 등 31인)",
+      "kind": "법률안",
+      "committee": "법제사법위원회",
+      "result": "수정가결",
+      "date": "2026-11-06",
+      "yea": 168,
+      "nay": 1,
+      "abstain": 0,
+      "absent": 130,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 6770,
+      "billName": "지방주도성장을 위한 초광역권전략산업특구 특별위원회 구성결의안(국회운영위원장)",
+      "kind": "결의안",
+      "committee": "국회운영위원회",
+      "result": "원안가결",
+      "date": "2026-11-05",
+      "yea": 145,
+      "nay": 10,
+      "abstain": 8,
+      "absent": 136,
+      "partySplit": true,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 6843,
+      "billName": "전기통신금융사기 피해 방지 및 피해금 환급에 관한 특별법 일부개정법률안(대안)(정무위원장)",
+      "kind": "법률안",
+      "committee": "정무위원회",
+      "result": "원안가결",
+      "date": "2026-09-17",
+      "yea": 151,
+      "nay": 18,
+      "abstain": 0,
+      "absent": 130,
+      "partySplit": true,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 6844,
+      "billName": "전자금융거래법 일부개정법률안(대안)(정무위원장)",
+      "kind": "법률안",
+      "committee": "정무위원회",
+      "result": "원안가결",
+      "date": "2026-09-17",
+      "yea": 152,
+      "nay": 3,
+      "abstain": 0,
+      "absent": 144,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 6869,
+      "billName": "금융위원회의 설치 등에 관한 법률 일부개정법률안(박상혁의원 등 10인)",
+      "kind": "법률안",
+      "committee": "정무위원회",
+      "result": "원안가결",
+      "date": "2026-09-17",
+      "yea": 148,
+      "nay": 21,
+      "abstain": 2,
+      "absent": 128,
+      "partySplit": true,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 6867,
+      "billName": "방문판매 등에 관한 법률 일부개정법률안(유동수의원 외 34인)",
+      "kind": "법률안",
+      "committee": "본회의",
+      "result": "원안가결",
+      "date": "2026-09-17",
+      "yea": 151,
+      "nay": 11,
+      "abstain": 1,
+      "absent": 136,
+      "partySplit": true,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 6868,
+      "billName": "독점규제 및 공정거래에 관한 법률 일부개정법률안(유동수의원 외 34인)",
+      "kind": "법률안",
+      "committee": "본회의",
+      "result": "원안가결",
+      "date": "2026-09-17",
+      "yea": 150,
+      "nay": 15,
+      "abstain": 2,
+      "absent": 132,
+      "partySplit": true,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 6850,
+      "billName": "특정중대범죄 피의자 등 신상정보 공개에 관한 법률 일부개정법률안(서영교의원 등 10인)",
+      "kind": "법률안",
+      "committee": "법제사법위원회",
+      "result": "원안가결",
+      "date": "2026-09-17",
+      "yea": 156,
+      "nay": 1,
+      "abstain": 0,
+      "absent": 142,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 6849,
+      "billName": "법원조직법 일부개정법률안(김의겸의원 등 10인)",
+      "kind": "법률안",
+      "committee": "법제사법위원회",
+      "result": "원안가결",
+      "date": "2026-09-17",
+      "yea": 152,
+      "nay": 1,
+      "abstain": 0,
+      "absent": 146,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 6848,
+      "billName": "민사소송법 일부개정법률안(김의겸의원 등 10인)",
+      "kind": "법률안",
+      "committee": "법제사법위원회",
+      "result": "수정가결",
+      "date": "2026-09-17",
+      "yea": 151,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 148,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 6845,
+      "billName": "제9회 전국동시지방선거 투표용지 부족 사태 등 국민참정권 침해 의혹 진상규명을 위한 특별검사의 임명 등에 관한 법률 일부개정법률안(김용민의원 등 10인)",
+      "kind": "법률안",
+      "committee": "법제사법위원회",
+      "result": "수정가결",
+      "date": "2026-09-17",
+      "yea": 151,
+      "nay": 1,
+      "abstain": 0,
+      "absent": 147,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 6842,
+      "billName": "형사사법절차 전자화 촉진법 일부개정법률안(대안)(법제사법위원장)",
+      "kind": "법률안",
+      "committee": "법제사법위원회",
+      "result": "원안가결",
+      "date": "2026-09-17",
+      "yea": 149,
+      "nay": 1,
+      "abstain": 0,
+      "absent": 149,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 6841,
+      "billName": "스토킹범죄의 처벌 등에 관한 법률 일부개정법률안(대안)(법제사법위원장)",
+      "kind": "법률안",
+      "committee": "법제사법위원회",
+      "result": "원안가결",
+      "date": "2026-09-17",
+      "yea": 149,
+      "nay": 3,
+      "abstain": 0,
+      "absent": 147,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 6839,
+      "billName": "성폭력범죄의 처벌 등에 관한 특례법 일부개정법률안(대안)(법제사법위원장)",
+      "kind": "법률안",
+      "committee": "법제사법위원회",
+      "result": "원안가결",
+      "date": "2026-09-17",
+      "yea": 150,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 149,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 6895,
+      "billName": "공소청법 일부개정법률안(김승원의원 등 10인)",
+      "kind": "법률안",
+      "committee": "법제사법위원회",
+      "result": "수정가결",
+      "date": "2026-09-17",
+      "yea": 150,
+      "nay": 2,
+      "abstain": 4,
+      "absent": 143,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 7026,
+      "billName": "형사소송법 일부개정법률안(대안)(법제사법위원장)",
+      "kind": "법률안",
+      "committee": "법제사법위원회",
+      "result": "원안가결",
+      "date": "2026-07-31",
+      "yea": 175,
+      "nay": 2,
+      "abstain": 1,
+      "absent": 121,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 7054,
+      "billName": "윤석열·김건희에 의한 내란·외환 및 국정농단 행위의 진상규명을 위한 특별검사 임명 등에 관한 법률 일부개정법률안(대안)(법제사법위원장)",
+      "kind": "법률안",
+      "committee": "법제사법위원회",
+      "result": "원안가결",
+      "date": "2026-07-21",
+      "yea": 173,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 126,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 7310,
+      "billName": "정치자금법 일부개정법률안(정치개혁특별위원장)",
+      "kind": "법률안",
+      "committee": "정치개혁특별위원회",
+      "result": "원안가결",
+      "date": "2026-04-18",
+      "yea": 212,
+      "nay": 0,
+      "abstain": 2,
+      "absent": 81,
+      "partySplit": false,
+      "boycottParties": [
+        "조국혁신당"
+      ]
+    },
+    {
+      "id": 7311,
+      "billName": "정당법 일부개정법률안(조은희의원 등 10인)",
+      "kind": "법률안",
+      "committee": "정치개혁특별위원회",
+      "result": "수정가결",
+      "date": "2026-04-18",
+      "yea": 198,
+      "nay": 1,
+      "abstain": 14,
+      "absent": 82,
+      "partySplit": false,
+      "boycottParties": [
+        "조국혁신당"
+      ]
+    },
+    {
+      "id": 7308,
+      "billName": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안(대안)(정치개혁특별위원장)",
+      "kind": "법률안",
+      "committee": "정치개혁특별위원회",
+      "result": "원안가결",
+      "date": "2026-04-18",
+      "yea": 214,
+      "nay": 0,
+      "abstain": 1,
+      "absent": 80,
+      "partySplit": false,
+      "boycottParties": [
+        "조국혁신당"
+      ]
+    },
+    {
+      "id": 7309,
+      "billName": "공직선거법 일부개정법률안(대안)(정치개혁특별위원장)",
+      "kind": "법률안",
+      "committee": "정치개혁특별위원회",
+      "result": "원안가결",
+      "date": "2026-04-18",
+      "yea": 184,
+      "nay": 4,
+      "abstain": 25,
+      "absent": 82,
+      "partySplit": false,
+      "boycottParties": [
+        "조국혁신당"
+      ]
+    },
+    {
+      "id": 7392,
+      "billName": "윤석열 정권 정치검찰 조작기소 의혹 사건 진상규명 국정조사계획서 승인의 건(윤석열 정권 정치검찰 조작기소 의혹 사건 진상규명 국정조사특별위원장)",
+      "kind": "승인안",
+      "committee": "윤석열 정권 정치검찰 조작기소 의혹 사건 진상규명 국정조사특별위원회",
+      "result": "원안가결",
+      "date": "2026-03-22",
+      "yea": 176,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 119,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 7393,
+      "billName": "의사일정 변경동의의 건(천준호의원 등 160인)",
+      "kind": "중요동의",
+      "committee": "본회의",
+      "result": "원안가결",
+      "date": "2026-03-21",
+      "yea": 168,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 127,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 7394,
+      "billName": "중대범죄수사청 조직 및 운영에 관한 법률안(대안)(행정안전위원장)",
+      "kind": "법률안",
+      "committee": "행정안전위원회",
+      "result": "원안가결",
+      "date": "2026-03-21",
+      "yea": 166,
+      "nay": 1,
+      "abstain": 0,
+      "absent": 128,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 7395,
+      "billName": "공소청법안(대안)(법제사법위원장)",
+      "kind": "법률안",
+      "committee": "법제사법위원회",
+      "result": "원안가결",
+      "date": "2026-03-20",
+      "yea": 164,
+      "nay": 1,
+      "abstain": 0,
+      "absent": 130,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 7452,
+      "billName": "아동수당법 일부개정법률안(대안)(보건복지위원장)",
+      "kind": "법률안",
+      "committee": "보건복지위원회",
+      "result": "원안가결",
+      "date": "2026-03-01",
+      "yea": 173,
+      "nay": 2,
+      "abstain": 0,
+      "absent": 121,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 7449,
+      "billName": "지방자치법 일부개정법률안(대안)(행정안전위원장)",
+      "kind": "법률안",
+      "committee": "행정안전위원회",
+      "result": "원안가결",
+      "date": "2026-03-01",
+      "yea": 165,
+      "nay": 2,
+      "abstain": 6,
+      "absent": 123,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 7450,
+      "billName": "전남광주통합특별시 설치를 위한 특별법안(대안)(행정안전위원장)",
+      "kind": "법률안",
+      "committee": "행정안전위원회",
+      "result": "원안가결",
+      "date": "2026-03-01",
+      "yea": 159,
+      "nay": 2,
+      "abstain": 14,
+      "absent": 121,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    },
+    {
+      "id": 7451,
+      "billName": "국민투표법 전부개정법률안(대안)(천준호의원등 1인 외 161인)",
+      "kind": "법률안",
+      "committee": "본회의",
+      "result": "원안가결",
+      "date": "2026-03-01",
+      "yea": 176,
+      "nay": 0,
+      "abstain": 0,
+      "absent": 120,
+      "partySplit": false,
+      "boycottParties": [
+        "국민의힘"
+      ]
+    }
+  ],
+  "total": 253
+}

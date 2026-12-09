@@ -1,0 +1,52 @@
+[
+  {
+    "monaCd": "95J3282H",
+    "name": "이광희",
+    "partyName": "더불어민주당",
+    "color": "#152484",
+    "logo": "/party-logos/democratic.svg",
+    "deviations": 26,
+    "base": 1740,
+    "rate": 0.014942528735632184
+  },
+  {
+    "monaCd": "VZA76236",
+    "name": "박선원",
+    "partyName": "더불어민주당",
+    "color": "#152484",
+    "logo": "/party-logos/democratic.svg",
+    "deviations": 19,
+    "base": 1604,
+    "rate": 0.011845386533665835
+  },
+  {
+    "monaCd": "ZW43496R",
+    "name": "박홍배",
+    "partyName": "더불어민주당",
+    "color": "#152484",
+    "logo": "/party-logos/democratic.svg",
+    "deviations": 18,
+    "base": 1723,
+    "rate": 0.01044689495066744
+  },
+  {
+    "monaCd": "WTR5885Y",
+    "name": "이소영",
+    "partyName": "더불어민주당",
+    "color": "#152484",
+    "logo": "/party-logos/democratic.svg",
+    "deviations": 16,
+    "base": 1600,
+    "rate": 0.01
+  },
+  {
+    "monaCd": "EBH1101V",
+    "name": "이연희",
+    "partyName": "더불어민주당",
+    "color": "#152484",
+    "logo": "/party-logos/democratic.svg",
+    "deviations": 15,
+    "base": 1609,
+    "rate": 0.009322560596643879
+  }
+]
