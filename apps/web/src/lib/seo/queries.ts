@@ -1,6 +1,5 @@
 import "server-only";
-import { cacheLife } from "next/cache";
-import { sql } from "@/lib/db";
+import { api, apiCache, ROUTES } from "@/lib/api";
 
 export type SitemapIds = {
   rollCalls: { id: number; date: string | null }[];
@@ -16,25 +15,6 @@ export type SitemapIds = {
  */
 export async function getSitemapIds(): Promise<SitemapIds> {
   "use cache";
-  cacheLife("days");
-  const [rollCalls, bills, members, parties, committees] = await Promise.all([
-    sql<SitemapIds["rollCalls"]>`
-      select id, to_char(coalesce((voted_at at time zone 'Asia/Seoul')::date, proc_date), 'YYYY-MM-DD') date
-      from roll_calls order by id`,
-    sql<SitemapIds["bills"]>`
-      select rc.bill_id "billId",
-        to_char(max(coalesce((rc.voted_at at time zone 'Asia/Seoul')::date, rc.proc_date)), 'YYYY-MM-DD') date
-      from roll_calls rc group by rc.bill_id order by rc.bill_id`,
-    sql<SitemapIds["members"]>`select distinct mona_cd "monaCd" from member_terms order by 1`,
-    sql<SitemapIds["parties"]>`select distinct party_id id from mv_party_roll_call where party_id is not null order by 1`,
-    sql<SitemapIds["committees"]>`select committee_id id from committees order by age desc, sort`,
-  ]);
-  const plain = <T>(rows: readonly T[]) => rows.map((r) => ({ ...r }));
-  return {
-    rollCalls: plain(rollCalls),
-    bills: plain(bills),
-    members: plain(members),
-    parties: plain(parties),
-    committees: plain(committees),
-  };
+  apiCache("days");
+  return api<SitemapIds>(ROUTES.getSitemapIds());
 }

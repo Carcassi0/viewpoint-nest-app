@@ -22,6 +22,14 @@ export class BriefingsController {
     return this.briefings.list();
   }
 
+  @Get('weeks')
+  @ApiOperation({
+    summary: '데이터를 모은 주 목록과 표결 수 (브리핑이 없는 주 포함, 최신 주부터)',
+  })
+  weeks() {
+    return this.briefings.weeks();
+  }
+
   @Get(':week')
   @ApiOperation({
     summary: '주간 브리핑 한 편: meta와 MDX 본문. 공개 전이면 404',

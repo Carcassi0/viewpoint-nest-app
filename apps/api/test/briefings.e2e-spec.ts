@@ -71,4 +71,14 @@ describe('briefings (e2e)', () => {
       .expect(400);
     expect(res.body.message).toContain('주 형식');
   });
+
+  it('주 목록은 기존 weeks.json과 같다', async () => {
+    const expected = JSON.parse(
+      readFileSync(resolve(LEGACY, 'weeks.json'), 'utf8'),
+    ) as unknown;
+    const res = await request(app.getHttpServer())
+      .get('/briefings/weeks')
+      .expect(200);
+    expect(res.body).toEqual(expected);
+  });
 });

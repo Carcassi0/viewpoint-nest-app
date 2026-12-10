@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo/site";
 import Link from "next/link";
-import weeks from "@content/briefings/weeks.json";
 import { Page, PageHeader } from "@/components/page/Page";
 import styles from "@/components/story/Story.module.scss";
-import { listBriefings } from "@/lib/briefing/briefings";
+import { listBriefings, listBriefingWeeks } from "@/lib/briefing/briefings";
 import { weekLabel } from "@/lib/briefing/week";
 
 export const metadata: Metadata = pageMetadata({
@@ -15,8 +14,9 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default async function BriefingsPage() {
-  const briefings = new Map((await listBriefings()).map((b) => [b.week as string, b.meta]));
-  // weeks.json은 데이터를 뽑은 주 목록(최신 주 먼저). 브리핑이 없는 주도 빠짐없이 보여 준다.
+  const [list, weeks] = await Promise.all([listBriefings(), listBriefingWeeks()]);
+  const briefings = new Map(list.map((b) => [b.week, b.meta]));
+  // 데이터를 모은 주 목록(최신 주 먼저). 브리핑이 없는 주도 빠짐없이 보여 준다.
   const rows = weeks.length ? weeks : [...briefings.keys()].map((week) => ({ week, rollCalls: -1, plenaryDays: [] as string[] }));
   return (
     <Page>

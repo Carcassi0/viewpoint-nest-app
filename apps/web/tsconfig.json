@@ -31,6 +31,9 @@
       ],
       "@content/*": [
         "./content/*"
+      ],
+      "@contracts/*": [
+        "../../packages/contracts/src/*"
       ]
     }
   },

@@ -50,7 +50,7 @@ export class AgeAsOfQuery extends AsOfQuery {
 }
 
 export class LimitAsOfQuery extends AgeAsOfQuery {
-  @OptionalInt(1, 100, '최대 건수 (기본 10)')
+  @OptionalInt(1, 10_000, '최대 건수 (기본 10)')
   limit: number = 10;
 }
 

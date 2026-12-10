@@ -19,6 +19,13 @@ export type BriefingMeta = {
 };
 
 export type BriefingSummary = { week: string; meta: BriefingMeta };
+/** 데이터를 모은 주 (브리핑이 없는 주 포함). 목록 페이지가 "본회의 없음"을 보여 줄 때 쓴다 (기존 weeks.json) */
+export type BriefingWeek = {
+  week: string;
+  rollCalls: number;
+  plenaryDays: string[];
+};
+
 /** body: MDX 본문. 웹이 기존 MDX 컴포넌트로 렌더링한다 */
 export type BriefingDocument = BriefingSummary & { body: string };
 
@@ -58,6 +65,17 @@ export class BriefingsService {
       order: { week: 'DESC' },
     });
     return rows.map((b) => ({ week: b.week, meta: toMeta(b) }));
+  }
+
+  /** 모든 상태의 주, 최신 주가 먼저. 값은 수집한 data(jsonb)에서 읽는다 */
+  weeks(): Promise<BriefingWeek[]> {
+    return this.briefings
+      .createQueryBuilder('b')
+      .select('b.week', 'week')
+      .addSelect("(b.data -> 'summary' ->> 'rollCalls')::int", 'rollCalls')
+      .addSelect("b.data -> 'plenaryDays'", 'plenaryDays')
+      .orderBy('b.week', 'DESC')
+      .getRawMany<BriefingWeek>();
   }
 
   async get(week: string): Promise<BriefingDocument | null> {

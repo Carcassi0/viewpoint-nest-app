@@ -7,7 +7,7 @@
 | `cases.ts` | 케이스 목록: 기존 함수 이름 + 인자(순수 데이터). 3단계에서 API 호출에도 그대로 쓴다 |
 | `capture.test.ts` | 기존 함수를 기준 DB(`viewpoint_ref`)에 실행해 `snapshots/<id>.json`을 만든다 |
 | `normalize.ts` | 비교용 정규화: JSON 왕복 + `unordered` 경로 배열 정렬 |
-| `routes.ts` | 기존 함수 호출 → Nest API 주소. 응답 규칙(200·404·400)도 여기 적혀 있다. 4단계 프론트 전환의 기준 |
+| `routes.ts` | `packages/contracts/src/routes.ts`를 다시 내보낸다: 기존 함수 호출 → Nest API 주소, 응답 규칙(200·404·400). web도 같은 파일을 쓴다 |
 | `ties.ts` | 동순위 정렬: ORDER BY 키가 같은 행의 순서만 무시하는 규칙 |
 | `stubs/` | Next 밖에서 돌리기 위한 가짜 `server-only`, `next/cache` |
 | `snapshots/` | 캡처 결과와 `_manifest.json`(캡처 시각, 기존 사본 커밋, 흔들린 케이스) |

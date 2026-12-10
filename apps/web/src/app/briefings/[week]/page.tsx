@@ -18,8 +18,9 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const { week } = await params;
-  if (!isBriefingWeek(week)) return {};
-  const { meta } = await loadBriefing(week);
+  const b = isBriefingWeek(week) ? await loadBriefing(week) : null;
+  if (!b) return {};
+  const { meta } = b;
   return pageMetadata({
     title: meta.title,
     description: meta.summary,
@@ -28,14 +29,14 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
     publishedTime: meta.date,
     modifiedTime: meta.corrections.at(-1)?.date,
     authors: meta.authors,
-    noindex: meta.status === "draft",
   });
 }
 
 export default async function BriefingPage({ params }: { params: Params }) {
   const { week } = await params;
-  if (!isBriefingWeek(week)) notFound();
-  const { meta, Content } = await loadBriefing(week);
+  const b = isBriefingWeek(week) ? await loadBriefing(week) : null;
+  if (!b) notFound();
+  const { meta, Content } = b;
 
   return (
     <Page>

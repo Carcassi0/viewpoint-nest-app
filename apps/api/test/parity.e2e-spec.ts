@@ -75,13 +75,19 @@ describe('조회 비교: Nest API ↔ 기존 조회 함수 스냅샷', () => {
     await app?.close();
   });
 
+  // 케이스의 인자는 스냅샷(JSON)에서 오므로 주소 함수를 느슨한 타입으로 부른다.
+  const routes = ROUTES as unknown as Record<
+    string,
+    ((...args: unknown[]) => string) | undefined
+  >;
+
   it('모든 케이스에 API 주소가 있다', () => {
-    expect(CASES.filter((c) => !ROUTES[c.fn]).map((c) => c.fn)).toEqual([]);
+    expect(CASES.filter((c) => !routes[c.fn]).map((c) => c.fn)).toEqual([]);
   });
 
   for (const c of cases) {
     it(c.id, async () => {
-      const url = ROUTES[c.fn](...c.args);
+      const url = routes[c.fn]!(...c.args);
       const res = await request(app.getHttpServer()).get(url);
       let actual: unknown;
       if (res.status === 200) actual = res.body;

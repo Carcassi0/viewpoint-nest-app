@@ -69,11 +69,12 @@ viewpoint-nest-app/
 ### 사진 중개
 - 국회 이미지 서버는 브라우저 User-Agent가 없으면 400, 연결에 20초 가까이 걸릴 때가 있다.
 - `GET /members/:monaCd/photo`: UA를 붙여 원본을 받고 sharp로 폭 480px WebP로 줄여 응답. 메모리 LRU 캐시 + `Cache-Control`·`ETag`.
-- worker의 `photos.warm`이 수집 뒤 캐시를 미리 채운다. `members.photo`에는 `/members/{id}/photo`를 넣는다.
+- worker의 `photos.warm`이 수집 뒤 캐시를 미리 채운다. `members.photo`는 기존 값(`/member-photos/{id}.webp`)을 그대로 두고,
+  web이 그 주소를 API 사진 중개로 rewrite한다(4단계 결과 참고).
 
 ### 3단계 결과 (2026-12-09)
 - 모듈 13개: roll-calls, members, parties, stats(overview·methodology), map, districts, bills, committees, stories, quiz, seo, briefings, health.
-  주소는 `tools/parity/routes.ts`가 기준(기획 글용은 `/stories/roll-calls`, `/stories/deviations/*`, `/stories/boycotts/*`, `/stories/members/:monaCd`).
+  주소는 `tools/parity/routes.ts`(4단계에서 `packages/contracts/src/routes.ts`로 옮김)가 기준(기획 글용은 `/stories/roll-calls`, `/stories/deviations/*`, `/stories/boycotts/*`, `/stories/members/:monaCd`).
 - 조회는 모두 TypeORM: Repository(`find`·`findOneBy`·`existsBy`)와 QueryBuilder(FK 컬럼 조인, `subQuery()`, `distinctOn`,
   `addCommonTableExpression`). 기존 `left join lateral`(그 대수 마지막 정당)은 DISTINCT ON 서브쿼리 조인(`leftJoinLastParty`)으로 바꿨다.
 - 응답: 기존 함수 반환값과 같은 JSON. null → 404, 기존 예외(기준일 형식) → 400(같은 메시지). 오류 본문은 `{ statusCode, error, message, path }`.
@@ -111,6 +112,25 @@ viewpoint-nest-app/
 2. 브리핑: MDX import 대신 API에서 받은 MDX 문자열을 RSC에서 렌더링(기존 MDX 컴포넌트 재사용). 기존 브리핑은 시드 마이그레이션으로 DB에.
 3. 사진: `remotePatterns`에 api 주소 추가, `public/member-photos` 의존 제거.
 4. `/api/revalidate` 라우트(비밀 토큰 확인).
+
+### 4단계 결과 (2026-12-10)
+- 조회 함수 34개(`lib/queries.ts`, `bill`·`committee`·`seo`·`story`·`quiz`)는 이름·인자·반환 타입을 그대로 두고 본문만 API 호출로 바꿨다.
+  주소는 `packages/contracts/src/routes.ts` 하나를 조회 비교 테스트와 web이 함께 쓴다. `"use cache"`는 그대로, 태그 `api`를 붙였다(`apiCache`).
+  - `src/lib/api.ts`: 200 → 본문, 404 → null, 400 → 같은 메시지로 예외. 상세 페이지 조회는 주소의 id가 잘못된 400도 null(기존처럼 404 화면).
+  - web에서 DB 연결(`lib/db`, drizzle, postgres)과 ingest·분석 스크립트 의존성을 뺐다. 계산 코드가 API로 옮겨 간 파일(`committee/lineage.ts`, `content/quiz/v1.ts`)도 지웠다.
+- 브리핑: `content/briefings`(MDX·data.json·weeks.json)를 지우고 API에서 받는다. 본문 MDX 문자열은 RSC에서 `@mdx-js/mdx` `evaluate`로 컴파일해
+  기존 `storyComponents(asOf)`로 그린다. 본문에 import·export가 있으면 거부한다(임의 코드 실행 방지).
+  목록의 "본회의 없음" 주는 새 `GET /briefings/weeks`(briefings.data에서 계산, 기존 weeks.json과 e2e로 대조)로 받는다.
+- 사진: `public/member-photos`(약 650장)를 지우고 `next.config.ts`의 rewrite로 `/member-photos/:monaCd.webp` → API `/members/:monaCd/photo`.
+  DB 값과 화면 코드는 그대로라 `next/image` 최적화 결과도 기존과 같은 바이트였다.
+- `/api/revalidate`: `POST`, `Authorization: Bearer $REVALIDATE_SECRET`(timingSafeEqual). `revalidateTag('api', 'max')`. 비밀값이 없으면 503.
+- 테스트 이전: story 기준일 규칙(DB) → `apps/api/test/stories-asof.e2e-spec.ts`, briefing 숫자 검사(`check.ts`)와 브리핑 파일 검사 →
+  `apps/api/src/briefings/check.spec.ts`·`seed.spec.ts`, cutline DB 대조는 3단계에서 이미 옮김. web에는 순수 함수 테스트만 남았다.
+  옮기다 찾은 차이: 기획 글 `limit` 상한(100)이 기존 글이 쓰는 값보다 작아 10,000으로 올렸다.
+- 화면 비교(`tools/screens`): legacy-ref는 `reference/legacy-app`을 건드리지 않도록 `.legacy-ref/`에 복사해 `viewpoint_ref`에 붙여 띄운다.
+  둘 다 production 빌드로 sitemap 전체(18,107) + 쿼리·없는 주소 21개를 비교했다: 주소 18,128개 중 **다름 0**,
+  글자가 같음 12,348, 순서만 다름 5,780(표결 5,773 — 의석수가 같은 정당의 배치도 범례 순서, 나머지는 Suspense 조각 도착 순서).
+  `next/image`로 줄인 의원 사진도 두 앱이 같은 바이트.
 
 ## 6. 테스트
 

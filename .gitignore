@@ -11,3 +11,7 @@ next-env.d.ts
 !.env.example
 # 기존 앱 덤프(개인 데이터 포함 가능, 저장소에 넣지 않음)
 docker/.dump/
+
+# 화면 비교용 기존 앱 사본 (tools/screens/legacy-ref.sh)
+.legacy-ref/
+.screens/
