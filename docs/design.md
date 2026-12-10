@@ -106,6 +106,33 @@ viewpoint-nest-app/
   `POST /admin/jobs/:id/retry`, `GET/PATCH /admin/briefings/:week`(초안 수정·검증·공개).
 - **analysis-worker**: Node + R + renv 이미지. 같은 코드베이스의 `main.analysis.ts`로 `analysis.*`만 소비.
 
+### 5단계 결과 (2026-12-10)
+- **라이브러리**: RabbitMQ `@golevelup/nestjs-rabbitmq`, 트랜잭셔널 outbox `@nestjs/outbox`(Postgres 저장소, 스키마 `nest_outbox`는 TypeORM 마이그레이션),
+  인증 `@nestjs/authentication`(비밀번호 → JWT access token 1시간, refresh 없음), 권한 `@nestjs/authorization`(`AdminPolicy`). 두 모듈의 전역 가드는 끄고 관리자 컨트롤러에만 `@AdminRoute()`.
+- **테이블**: `pipeline_runs`(unique `pipeline, run_key`), `job_runs`(시도 수·한도·오류 기록·결과), `admin_users`(역할 admin·operator·editor).
+- **발행**: 작업 행과 outbox 메시지를 한 트랜잭션에 넣고, 릴레이(api·worker 모두, 임대로 나눔)가 publisher confirm으로 발행한다. 토픽은 `교환기:routing key`.
+- **소비**(`JobRunner`, `src/jobs`): 큐마다 채널을 따로 두어 prefetch를 다르게. `@JobStep('ingest.votes')`를 붙인 provider를 Discovery로 찾는다.
+  - 선점: `UPDATE … SET status='running', attempts+1 WHERE status IN (queued, retrying)`. 다시 배달된 메시지만 running도 다시 선점(죽은 worker).
+    결과·오류는 선점한 시도(attempts)가 그대로일 때만 기록한다(늦게 끝난 옛 시도는 버림).
+  - 실패: 시도가 남았으면 retrying + `<큐>.retry.N`(TTL 뒤 원래 큐), 다 썼거나 `NonRetryableJobError`면 failed + `job.failed` + `<큐>.dlq`.
+    재시도 한도 = `JOB_RETRY_DELAYS` 개수 + 1(기본 30s·2m·10m → 4번).
+  - DB·브로커 오류로 결과를 기록하지 못하면 nack(requeue).
+- **오케스트레이터**(api): `job.completed`·`job.failed`를 받아 파이프라인 행을 잠그고 다음 단계 발행 / 완료(`pipeline.completed`) / 실패로 멈춤(`pipeline.failed`).
+  같은 이벤트는 outbox inbox로 한 번만 반영. 처리 못 한 이벤트는 `orchestrator.dlq`.
+- **관리자 API**: `POST /admin/auth/token`, `GET /admin/me`, `GET /admin/pipelines`, `POST /admin/pipelines/:name/runs`(같은 runKey는 409),
+  `GET /admin/pipeline-runs[/:id]`, `POST /admin/pipeline-runs/:id/resume`, `GET /admin/jobs[/:id]`, `POST /admin/jobs`(단계 하나만),
+  `POST /admin/jobs/:id/retry`(failed만, 한도를 한 바퀴 늘리고 멈춘 파이프라인은 이어서), `GET /admin/outbox`, `POST /admin/outbox/dead-letters/:id/requeue`,
+  `GET /admin/briefings[/:week]`, `POST /admin/briefings/:week/check`, `PATCH /admin/briefings/:week`(공개는 검사 통과 필요 → 422).
+  권한: 조회는 역할 아무거나, 실행·재시도는 operator, 브리핑 수정·공개는 editor, admin은 전부.
+- **브리핑 공개**: 필수 값(제목·요약·본문·글쓴이), 게시일 ≥ 주 끝, import·export 금지, 본문 숫자가 data에 있음, 링크한 표결·의원이 DB에 있음.
+  공개 상태가 바뀌면 응답 캐시를 비우고 `briefing.published` 이벤트(web revalidate 연결은 8단계).
+- **프로세스**: api(`main.ts`, 오케스트레이터 포함), worker(`main.worker.ts`, `WORKER_QUEUES` 기본은 analysis 뺀 전부). `/health`에 rabbitmq 추가.
+  관리자 계정: `ADMIN_PASSWORD=… npm run admin -- create <email> <역할,…>`(비밀번호는 명령줄에 쓰지 않는다).
+- **테스트**: `test/jobs.e2e-spec.ts`가 Testcontainers로 새 PostgreSQL·RabbitMQ를 띄워 마이그레이션 후 api·worker를 따로 올린다.
+  연쇄 실행·일시 실패 재시도, 재시도 소진 → DLQ·파이프라인 실패 → 관리자 재시도로 완료, 재시도 없는 실패, 중복 배달, worker 연결 끊김 뒤 재배달과 늦은 결과 무시,
+  트랜잭션 롤백 시 메시지 없음, 인증(401)·역할(403)·비활성 계정, 브리핑 공개 검사(422)·공개 후 캐시·이벤트.
+- 남은 것: `photos.warm`은 사진 캐시가 api 메모리에 있어 worker에서 데우면 소용없다 → 6단계에서 api 쪽에서 돌리거나 HTTP로 데운다.
+
 ## 5. 프론트 변경 (apps/web 사본만)
 
 1. `lib/*queries.ts`는 시그니처를 유지하고 안쪽만 API 호출로 교체. `"use cache"`는 유지. web에서 DB 의존성 제거.

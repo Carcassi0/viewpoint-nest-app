@@ -108,9 +108,9 @@ describe('기준일 규칙', () => {
       `/stories/boycotts/days?age=22&asOf=${asOf}&limit=1000`,
     );
     expect(days.every((d: any) => d.date <= asOf)).toBe(true);
-    expect(
-      days.reduce((s: number, d: any) => s + d.boycottRollCalls, 0),
-    ).toBe(direct.boy);
+    expect(days.reduce((s: number, d: any) => s + d.boycottRollCalls, 0)).toBe(
+      direct.boy,
+    );
 
     const votes = await get(
       `/stories/deviations/roll-calls?age=22&asOf=${asOf}&limit=50`,

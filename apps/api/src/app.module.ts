@@ -8,12 +8,14 @@ import { HttpCacheInterceptor } from './common/http-cache.interceptor.js';
 import { HttpExceptionFilter } from './common/http-exception.filter.js';
 import { validationPipe } from './common/validation.js';
 import { validateEnv } from './config/env.js';
+import { AdminModule } from './admin/admin.module.js';
 import { BriefingsModule } from './briefings/briefings.module.js';
 import { BillsModule } from './bills/bills.module.js';
 import { CommitteesModule } from './committees/committees.module.js';
 import { DistrictsModule } from './districts/districts.module.js';
 import { DatabaseModule } from './database/database.module.js';
 import { HealthController } from './health/health.controller.js';
+import { JobsModule } from './jobs/jobs.module.js';
 import { MapModule } from './map/map.module.js';
 import { MembersModule } from './members/members.module.js';
 import { PartiesModule } from './parties/parties.module.js';
@@ -34,6 +36,9 @@ import { StatsModule } from './stats/stats.module.js';
     CacheModule.register({ isGlobal: true, ttl: 3_600_000 }),
     DatabaseModule,
     TerminusModule,
+    // 작업 생성·outbox 릴레이·파이프라인 진행(오케스트레이터). 작업 소비는 worker(main.worker.ts)
+    JobsModule.forRoot({ orchestrator: true }),
+    AdminModule,
     RollCallsModule,
     MembersModule,
     PartiesModule,

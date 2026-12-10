@@ -17,6 +17,9 @@ export function typeOrmOptions(
     // 스키마는 마이그레이션으로만 바꾼다
     synchronize: false,
     migrationsRun: false,
+    // uuid 기본값은 PostgreSQL 내장 gen_random_uuid()(pgcrypto 방식). 확장을 자동으로 만들지 않는다
+    uuidExtension: 'pgcrypto',
+    installExtensions: false,
     logging,
     extra: { max: 10 },
   };

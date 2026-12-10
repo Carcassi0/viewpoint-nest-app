@@ -24,7 +24,8 @@ export class BriefingsController {
 
   @Get('weeks')
   @ApiOperation({
-    summary: '데이터를 모은 주 목록과 표결 수 (브리핑이 없는 주 포함, 최신 주부터)',
+    summary:
+      '데이터를 모은 주 목록과 표결 수 (브리핑이 없는 주 포함, 최신 주부터)',
   })
   weeks() {
     return this.briefings.weeks();

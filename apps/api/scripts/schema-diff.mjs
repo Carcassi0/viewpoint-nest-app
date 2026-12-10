@@ -13,13 +13,19 @@ import { execFileSync } from 'node:child_process';
 const CONTAINER = process.env.PG_CONTAINER ?? 'viewpoint-nest-db';
 const [refDb = 'viewpoint_ref', targetDb = 'viewpoint'] = process.argv.slice(2);
 /** 이 저장소에서 새로 만든 테이블과 enum 타입 (기존 앱 스키마와 비교하지 않는다) */
-const NEW_IN_NEST = { tables: ['briefings'], types: ['briefing_status'] };
+const NEW_IN_NEST = {
+  tables: ['briefings', 'pipeline_runs', 'job_runs', 'admin_users'],
+  types: ['briefing_status', 'pipeline_status', 'pipeline_trigger', 'job_status', 'admin_role'],
+  /** @nestjs/outbox 저장소 (OutboxStore 마이그레이션) */
+  schemas: ['nest_outbox'],
+};
 const IGNORED_TABLES = ['__drizzle_migrations', 'typeorm_migrations', 'typeorm_metadata', ...NEW_IN_NEST.tables];
 
 function dump(db) {
   const args = ['exec', CONTAINER, 'pg_dump', '-U', 'viewpoint', '-d', db, '--schema-only', '--no-owner', '--no-acl'];
   for (const t of IGNORED_TABLES) args.push(`--exclude-table=public.${t}`);
   args.push('--exclude-schema=drizzle');
+  for (const n of NEW_IN_NEST.schemas) args.push(`--exclude-schema=${n}`);
   return execFileSync('docker', args, { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
 }
 

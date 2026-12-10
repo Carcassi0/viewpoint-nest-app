@@ -46,3 +46,12 @@ When a task says how to test, follow it. When it says nothing, cover the behavio
   - 목록 정렬에는 끝까지 순서가 정해지도록 보조 키(ID 등)를 붙인다.
 - 응답 모양을 바꾸면 조회 비교가 깨진다. 기존 앱과 같은 응답이 기준이다(`npm run parity:check`, 루트).
 - 날짜: `date` 컬럼은 `'YYYY-MM-DD'` 문자열, `timestamptz`는 `Date`, `bigint`는 문자열로 받는다.
+
+### 작업 처리 (`src/jobs`)
+
+- 작업을 만들 때는 `JobsService.enqueue(manager, …)`를 **업무 데이터와 같은 트랜잭션** 안에서 부르고, 트랜잭션 뒤 `outbox.notify()`. 브로커에 직접 publish하지 않는다(outbox가 발행).
+- 단계 처리기는 `@JobStep('<큐>.<이름>')`을 붙인 provider(`JobHandler.run(ctx)`). 큐 이름(ingest·finalize·briefing·photos·analysis)이 앞에 와야 한다.
+  같은 메시지가 다시 올 수 있으니 처리기는 다시 돌려도 결과가 같게(upsert) 쓴다. 다시 해도 소용없는 오류는 `NonRetryableJobError`.
+- 파이프라인 단계 차례는 `src/jobs/pipelines.ts`. worker는 `npm run start:worker`(`WORKER_QUEUES`).
+- 관리자 컨트롤러는 `@AdminRoute()` + 핸들러마다 `@Can(AdminPolicy, '…')`. 응답 캐시에서 빠진다.
+- 작업 e2e(`test/jobs.e2e-spec.ts`)는 Docker가 필요하다(Testcontainers).
