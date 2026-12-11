@@ -23,7 +23,8 @@
     "migration:check": "npm run build && npm run typeorm -- migration:generate --check src/database/migrations/Check",
     "schema:diff": "node scripts/schema-diff.mjs",
     "start:worker": "node dist/main.worker.js",
-    "admin": "node dist/cli/admin.js"
+    "admin": "node dist/cli/admin.js",
+    "step": "node dist/cli/step.js"
   },
   "dependencies": {
     "@golevelup/nestjs-rabbitmq": "^9.3.0",
@@ -48,6 +49,7 @@
     "rxjs": "^7.8.1",
     "sharp": "^0.35.6",
     "typeorm": "^1.1.4",
+    "undici": "^8.14.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {

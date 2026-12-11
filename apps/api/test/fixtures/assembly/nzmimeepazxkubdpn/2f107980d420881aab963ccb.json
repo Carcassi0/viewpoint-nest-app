@@ -1,0 +1,92 @@
+{
+  "service": "nzmimeepazxkubdpn",
+  "params": { "Type": "json", "pIndex": "1", "pSize": "1000", "AGE": "22" },
+  "body": {
+    "nzmimeepazxkubdpn": [
+      {
+        "head": [
+          { "list_total_count": 12 },
+          {
+            "RESULT": { "CODE": "INFO-000", "MESSAGE": "정상 처리되었습니다." }
+          }
+        ]
+      },
+      {
+        "row": [
+          {
+            "BILL_ID": "PRC_X2A4X0I5U3L0T1D6L5T2K1D9G6Q3S4",
+            "PROPOSER": "박찬대의원 외 170인",
+            "PROPOSE_DT": "2024-05-30",
+            "DETAIL_LINK": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_X2A4X0I5U3L0T1D6L5T2K1D9G6Q3S4"
+          },
+          {
+            "BILL_ID": "PRC_B2Y4K0K6M1Q3U1V6C5S5T2M7F3I8F2",
+            "PROPOSER": "박수현의원 외 169인",
+            "PROPOSE_DT": "2024-06-13",
+            "DETAIL_LINK": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B2Y4K0K6M1Q3U1V6C5S5T2M7F3I8F2"
+          },
+          {
+            "BILL_ID": "PRC_A2T4Y0W6A1H3Y1W6O2T4E3D0L1I1M5",
+            "PROPOSER": "한준호의원 외 169인",
+            "PROPOSE_DT": "2024-06-13",
+            "DETAIL_LINK": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_A2T4Y0W6A1H3Y1W6O2T4E3D0L1I1M5"
+          },
+          {
+            "BILL_ID": "PRC_A2E4G0C6K1K8P1M1E5X0I2B5I5Z5E2",
+            "PROPOSER": "과학기술정보방송통신위원장",
+            "PROPOSE_DT": "2024-06-26",
+            "DETAIL_LINK": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_A2E4G0C6K1K8P1M1E5X0I2B5I5Z5E2"
+          },
+          {
+            "BILL_ID": "PRC_R2B4G0U6Q1T8O1H1B5U1L0C0S2E6N0",
+            "PROPOSER": "과학기술정보방송통신위원장",
+            "PROPOSE_DT": "2024-06-26",
+            "DETAIL_LINK": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_R2B4G0U6Q1T8O1H1B5U1L0C0S2E6N0"
+          },
+          {
+            "BILL_ID": "PRC_G2U4T0D6C1R8Y1J1U5N1T2W6M3Y3K0",
+            "PROPOSER": "과학기술정보방송통신위원장",
+            "PROPOSE_DT": "2024-06-26",
+            "DETAIL_LINK": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_G2U4T0D6C1R8Y1J1U5N1T2W6M3Y3K0"
+          },
+          {
+            "BILL_ID": "PRC_W2N4M0L8E0A2F1D3M4Z9T1M2W7E8L2",
+            "PROPOSER": "박성준의원 등 170인",
+            "PROPOSE_DT": "2024-08-02",
+            "DETAIL_LINK": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_W2N4M0L8E0A2F1D3M4Z9T1M2W7E8L2"
+          },
+          {
+            "BILL_ID": "PRC_W2J4G0R7Q1P8Q1G7B4C4K3G4A7L7V6",
+            "PROPOSER": "행정안전위원장",
+            "PROPOSE_DT": "2024-07-31",
+            "DETAIL_LINK": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_W2J4G0R7Q1P8Q1G7B4C4K3G4A7L7V6"
+          },
+          {
+            "BILL_ID": "PRC_B2U4G0H7Y1F7C1X7H3D1A3O8J9V2Q2",
+            "PROPOSER": "환경노동위원장",
+            "PROPOSE_DT": "2024-07-31",
+            "DETAIL_LINK": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B2U4G0H7Y1F7C1X7H3D1A3O8J9V2Q2"
+          },
+          {
+            "BILL_ID": "PRC_G2R4A0W8N2T7X1F9F3X4D2D1Y2V4C7",
+            "PROPOSER": "보건복지위원장",
+            "PROPOSE_DT": "2024-08-28",
+            "DETAIL_LINK": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_G2R4A0W8N2T7X1F9F3X4D2D1Y2V4C7"
+          },
+          {
+            "BILL_ID": "PRC_K2R4O0U8J2A6E1J7I4Y1Y3O2Z0P3O6",
+            "PROPOSER": "정무위원장",
+            "PROPOSE_DT": "2024-08-27",
+            "DETAIL_LINK": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_K2R4O0U8J2A6E1J7I4Y1Y3O2Z0P3O6"
+          },
+          {
+            "BILL_ID": "PRC_M2I4K0R8B2G6B1B7C4B0Y3V4H9Y6D0",
+            "PROPOSER": "정무위원장",
+            "PROPOSE_DT": "2024-08-27",
+            "DETAIL_LINK": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_M2I4K0R8B2G6B1B7C4B0Y3V4H9Y6D0"
+          }
+        ]
+      }
+    ]
+  }
+}

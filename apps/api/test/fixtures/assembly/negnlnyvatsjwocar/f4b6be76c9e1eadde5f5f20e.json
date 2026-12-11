@@ -1,0 +1,2127 @@
+{
+  "service": "negnlnyvatsjwocar",
+  "params": { "Type": "json", "pIndex": "1", "pSize": "1000" },
+  "body": {
+    "negnlnyvatsjwocar": [
+      {
+        "head": [
+          { "list_total_count": 301 },
+          {
+            "RESULT": { "CODE": "INFO-000", "MESSAGE": "정상 처리되었습니다." }
+          }
+        ]
+      },
+      {
+        "row": [
+          {
+            "MONA_CD": "04T3751T",
+            "B_URL": "https://blog.naver.com/nisoon",
+            "T_URL": "https://x.com/nisoon",
+            "F_URL": "https://www.facebook.com/nisoon",
+            "Y_URL": "https://www.youtube.com/user/flynisoon"
+          },
+          {
+            "MONA_CD": "0R68099X",
+            "B_URL": "https://blog.naver.com/sjl2778",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/lsj545",
+            "Y_URL": "https://www.youtube.com/@leesj545"
+          },
+          {
+            "MONA_CD": "0VU8517U",
+            "B_URL": "https://blog.naver.com/hwanghee67",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "0YT3774N",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/unha.hwang",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "1A82234K",
+            "B_URL": "https://blog.naver.com/sujata517",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/profile.php?id=100062073623168",
+            "Y_URL": "https://www.youtube.com/@bakeunjeong517"
+          },
+          {
+            "MONA_CD": "1JI2689F",
+            "B_URL": "https://blog.naver.com/pyk0307",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "1S05899F",
+            "B_URL": "https://blog.naver.com/ydp2018",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/hyunil.chai",
+            "Y_URL": "https://www.youtube.com/@TV-yr2qq"
+          },
+          {
+            "MONA_CD": "1SR94244",
+            "B_URL": "https://blog.naver.com/kimsohee21",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/soheekim0916",
+            "Y_URL": "https://www.youtube.com/@soheekimTV"
+          },
+          {
+            "MONA_CD": "1WE5693J",
+            "B_URL": "https://blog.naver.com/ktn208",
+            "T_URL": "https://x.com/kimtaenyeon",
+            "F_URL": "https://www.facebook.com/ktn.official",
+            "Y_URL": "https://www.youtube.com/%EA%B9%80%ED%83%9C%EB%85%84TV"
+          },
+          {
+            "MONA_CD": "1Y73132H",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/kshdg11",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "2385336L",
+            "B_URL": "https://blog.naver.com/mapopower",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/cheongrae1",
+            "Y_URL": "https://www.youtube.com/user/ssabibi"
+          },
+          {
+            "MONA_CD": "25G2571T",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "29V4537Y",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": "https://www.youtube.com/@%EC%9C%84%ED%92%8D%EB%8B%B9%EB%8B%B9%EC%9D%B4%EC%A7%84%EC%88%99"
+          },
+          {
+            "MONA_CD": "2KM3589W",
+            "B_URL": "https://blog.naver.com/sol_foryou",
+            "T_URL": "https://x.com/sonsol_jinbo",
+            "F_URL": "https://www.facebook.com/sonsol24",
+            "Y_URL": "https://www.youtube.com/channel/UC696ZLmGUgewOI_uClb54Qg"
+          },
+          {
+            "MONA_CD": "2NV6751W",
+            "B_URL": "https://blog.naver.com/jcm5440",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/JCM21st",
+            "Y_URL": "https://www.youtube.com/channel/UCw6T7K4TjXcN7qIQ72-mc-Q"
+          },
+          {
+            "MONA_CD": "2S73768V",
+            "B_URL": "https://blog.naver.com/sunhklee4862",
+            "T_URL": "https://x.com//hoongihoongi",
+            "F_URL": null,
+            "Y_URL": "https://www.youtube.com/@hoongihoongi_official"
+          },
+          {
+            "MONA_CD": "3249208I",
+            "B_URL": "https://blog.naver.com/songok4740",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/okju.song.52",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "3BC6890E",
+            "B_URL": "https://blog.naver.com/015law",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/lawyerkimmiae",
+            "Y_URL": "https://www.youtube.com/TV-oq4oq"
+          },
+          {
+            "MONA_CD": "3C23171A",
+            "B_URL": "https://blog.naver.com/theminjoohotjjoon",
+            "T_URL": "https://x.com/jinsungjoon",
+            "F_URL": "https://www.facebook.com/hotjjoon",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "3CC88975",
+            "B_URL": "https://blog.naver.com/bucheon_lawyer",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/gipyo.kim.12",
+            "Y_URL": "https://www.youtube.com/@bucheon_wind24"
+          },
+          {
+            "MONA_CD": "3LP22204",
+            "B_URL": "https://blog.naver.com/jaeganglee",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/jaeganglee",
+            "Y_URL": "https://www.youtube.com/@TV-xv8mw"
+          },
+          {
+            "MONA_CD": "3NI5978A",
+            "B_URL": "https://blog.naver.com/jiyeonwecan",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/jiyeon.cho2",
+            "Y_URL": "https://www.youtube.com/@jiyeonwecan"
+          },
+          {
+            "MONA_CD": "3TP65086",
+            "B_URL": "https://blog.naver.com/jongo212121",
+            "T_URL": "https://x.com/yjongo428",
+            "F_URL": "https://www.facebook.com/jongo21",
+            "Y_URL": "https://www.youtube.com/@jongo21"
+          },
+          {
+            "MONA_CD": "3UI95829",
+            "B_URL": "https://blog.naver.com/ep202",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/onlygnlover",
+            "Y_URL": "https://www.youtube.com//channel/UCWSkqE6sUcRc8XvhnSlwnRg"
+          },
+          {
+            "MONA_CD": "3ZR4438W",
+            "B_URL": "https://blog.naver.com/liy1964",
+            "T_URL": "https://x.com/lee_inyoung",
+            "F_URL": "https://www.facebook.com/bigbang1003",
+            "Y_URL": "https://www.youtube.com/user/leeinyoungTV"
+          },
+          {
+            "MONA_CD": "4019850M",
+            "B_URL": "https://blog.naver.com/pjkorea21c",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/pjkorea21c",
+            "Y_URL": "https://www.youtube.com/@pjkorea21c"
+          },
+          {
+            "MONA_CD": "42K7317Y",
+            "B_URL": "https://blog.naver.com/hiseoulkang",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/kangnara",
+            "Y_URL": "https://www.youtube.com/@TV-ds2qg"
+          },
+          {
+            "MONA_CD": "43Q3892U",
+            "B_URL": "https://blog.naver.com/phs_063",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/namwonphs",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "4A067125",
+            "B_URL": "https://blog.naver.com/lee_kwang_jae",
+            "T_URL": "https://x.com/mr_yeskj",
+            "F_URL": "https://www.facebook.com/kwangjae.today",
+            "Y_URL": "https://www.youtube.com/@kwangjaelee"
+          },
+          {
+            "MONA_CD": "4L695580",
+            "B_URL": "https://blog.naver.com/kimwoni8182",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/kimwoni8182",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "4T026790",
+            "B_URL": "https://blog.naver.com/oklim777",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/okyeong.lim",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "4U29186R",
+            "B_URL": "https://blog.naver.com/jmoon123",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/profile.php?id=100024518042012&amp;_rdr",
+            "Y_URL": "https://www.youtube.com/channel/UCL3zKoc_h1ErJCPhhs6K6UQ"
+          },
+          {
+            "MONA_CD": "4X525582",
+            "B_URL": "https://blog.naver.com/trustbhj",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/trustbae83",
+            "Y_URL": "https://www.youtube.com/%EB%B0%B0%ED%98%84%EC%A7%84"
+          },
+          {
+            "MONA_CD": "51A45980",
+            "B_URL": "https://blog.naver.com/m2hwaseo",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/m2hwa",
+            "Y_URL": "https://www.youtube.com/@m2hwa"
+          },
+          {
+            "MONA_CD": "5762459L",
+            "B_URL": "https://blog.naver.com/honeyvictory_",
+            "T_URL": "https://x.com/Lee_jeong_heon",
+            "F_URL": "https://www.facebook.com/jhleehope",
+            "Y_URL": "https://www.youtube.com/@leejh_official"
+          },
+          {
+            "MONA_CD": "5765663F",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "57B28032",
+            "B_URL": "https://blog.naver.com/dobongstar24",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/kimjaesub2020",
+            "Y_URL": "https://www.youtube.com/channel/UCVcpBe7gVtBsZpNLDA9ZWEw"
+          },
+          {
+            "MONA_CD": "5DC8083A",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/dh.han.3",
+            "Y_URL": "https://www.youtube.com/channel/UCris9QMbviXz-Zh__wA4JFA"
+          },
+          {
+            "MONA_CD": "5K93695T",
+            "B_URL": "https://blog.naver.com/kiminnotank",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/kiminnotank",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "5KV82250",
+            "B_URL": "https://blog.naver.com/dangdangcamp",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/Choforce",
+            "Y_URL": "https://www.youtube.com/@TV-os4nw"
+          },
+          {
+            "MONA_CD": "5KV96424",
+            "B_URL": "https://blog.naver.com/kangjunhyeon_",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/junhyeon.gang",
+            "Y_URL": "https://www.youtube.com/@kangjhtv"
+          },
+          {
+            "MONA_CD": "5MD4184K",
+            "B_URL": "https://blog.naver.com/flyhong21",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/hongkw.win",
+            "Y_URL": "https://www.youtube.com/c/%ED%8F%89%ED%83%9D%ED%99%8D%EA%B8%B0%EC%9B%90"
+          },
+          {
+            "MONA_CD": "5N65159P",
+            "B_URL": "https://blog.naver.com/kimyoon2024",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/profile.php?id=61557384452000",
+            "Y_URL": "https://www.youtube.com/@kimyoon_22"
+          },
+          {
+            "MONA_CD": "68P7228G",
+            "B_URL": "https://blog.naver.com/smjingogo",
+            "T_URL": "https://x.com/sunmee_jin",
+            "F_URL": "https://www.facebook.com/smjingogo",
+            "Y_URL": "https://www.youtube.com/channel/UCJjg88xb_nV020aichTln3A"
+          },
+          {
+            "MONA_CD": "6AU2417B",
+            "B_URL": "https://blog.naver.com/joomincenter",
+            "T_URL": "https://x.com/yoeman6310",
+            "F_URL": "https://www.facebook.com/eunpyoung.joomin/",
+            "Y_URL": "https://www.youtube.com/channel/UCoFvuvMlEPICy1ClmlgzA4g?view_as=subscribe"
+          },
+          {
+            "MONA_CD": "6EN68926",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "6I88973D",
+            "B_URL": "https://blog.naver.com/booseungchan",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/profile.php?id=100005442004736",
+            "Y_URL": "https://www.youtube.com/channel/UCoRsKE-rIMaEuILLsTE-GYg"
+          },
+          {
+            "MONA_CD": "6K79158C",
+            "B_URL": "https://blog.naver.com/lywchosim",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/lywchosim/",
+            "Y_URL": "https://www.youtube.com/@lywchosim"
+          },
+          {
+            "MONA_CD": "6RD62559",
+            "B_URL": "https://blog.naver.com/newwonju2016",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "6U243644",
+            "B_URL": "https://blog.naver.com/hyeungsoo1",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/hyeungsoo",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "6VC83722",
+            "B_URL": "https://blog.naver.com/ubuntu_21",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/https://www.facebook.com/ubuntu202021",
+            "Y_URL": "https://www.youtube.com/https://www.youtube.com/channel/UC06KOGTQls2OsECol"
+          },
+          {
+            "MONA_CD": "6WK3815W",
+            "B_URL": "https://blog.naver.com/human828",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/taeseon.kim.129",
+            "Y_URL": "https://www.youtube.com/channel/UCd1iHYmkCWnWeK4QK"
+          },
+          {
+            "MONA_CD": "7469929V",
+            "B_URL": "https://blog.naver.com/can929292",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/can929292",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "7BM2933Y",
+            "B_URL": "https://blog.naver.com/frencisco",
+            "T_URL": "https://x.com/minjoo05",
+            "F_URL": "https://www.facebook.com/stookim",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "7GW5372Y",
+            "B_URL": "https://blog.naver.com/sunmean",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/kimsunmin.sarah",
+            "Y_URL": "https://www.youtube.com/@kimsunmin_551"
+          },
+          {
+            "MONA_CD": "7R156073",
+            "B_URL": "https://blog.naver.com/bkfire1004",
+            "T_URL": "https://x.com/bkfire1004",
+            "F_URL": "https://www.facebook.com/bkfire",
+            "Y_URL": "https://www.youtube.com/user/bkfire1004"
+          },
+          {
+            "MONA_CD": "7XY7109I",
+            "B_URL": "https://blog.naver.com/sij5140",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/sij5140",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "7YC6702R",
+            "B_URL": "https://blog.naver.com/saam0615",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/lawyer6624",
+            "Y_URL": "https://www.youtube.com/@bucheonsosa"
+          },
+          {
+            "MONA_CD": "7YL9580G",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/cash0610",
+            "Y_URL": "https://www.youtube.com/@kimhyun0610"
+          },
+          {
+            "MONA_CD": "7ZS19508",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/taekyu.kim.146",
+            "Y_URL": "https://www.youtube.com/@taekyu_ulsan"
+          },
+          {
+            "MONA_CD": "80C5885Z",
+            "B_URL": "https://blog.naver.com/wjseo21",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/wangjin.seo",
+            "Y_URL": "https://www.youtube.com/@%EC%84%9C%EC%99%95%EC%A7%84TV/featured"
+          },
+          {
+            "MONA_CD": "8348421R",
+            "B_URL": "https://blog.naver.com/ty2394",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "86R9476S",
+            "B_URL": "https://blog.naver.com/88moons",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/soomoonjang2",
+            "Y_URL": "https://www.youtube.com/channel/UCA8JZaJWRi-E9elI8k5ELJA"
+          },
+          {
+            "MONA_CD": "88O1334C",
+            "B_URL": "https://blog.naver.com/kshoi72",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/sunghoiseankim",
+            "Y_URL": "https://www.youtube.com/@%EA%B9%80%EC%84%B1%ED%9A%8C%EC%9D%98%EC%98%B3%EC%9D%80%EC%86%8C%EB%A6%AC"
+          },
+          {
+            "MONA_CD": "8A05621B",
+            "B_URL": "https://blog.naver.com/joonforpeace",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/joonforpeace",
+            "Y_URL": "https://www.youtube.com/@joonforpeace"
+          },
+          {
+            "MONA_CD": "8BF5855P",
+            "B_URL": "https://blog.naver.com/jwp615",
+            "T_URL": "https://x.com/jwp615",
+            "F_URL": "https://www.facebook.com/jwp615",
+            "Y_URL": "https://www.youtube.com/%EF%BC%A0TV615"
+          },
+          {
+            "MONA_CD": "8FB1535Y",
+            "B_URL": "https://blog.naver.com/PostList.naver?blogId=kiyku&amp;from=postList&amp;category",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/ekkw2012",
+            "Y_URL": "https://www.youtube.com/@TV-wq9bi"
+          },
+          {
+            "MONA_CD": "8JG4358H",
+            "B_URL": null,
+            "T_URL": "https://x.com/@mshan1514",
+            "F_URL": "https://www.facebook.com/gangbukfirst",
+            "Y_URL": "https://www.youtube.com/@hanminsootv"
+          },
+          {
+            "MONA_CD": "8L52480G",
+            "B_URL": "https://blog.naver.com/shonlee63",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/shonlee63",
+            "Y_URL": "https://www.youtube.com/@shonlee63"
+          },
+          {
+            "MONA_CD": "8O34202I",
+            "B_URL": "https://blog.naver.com/saseyoung",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "8P37634C",
+            "B_URL": "https://blog.naver.com/dulipapa",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/dulipapa2",
+            "Y_URL": "https://www.youtube.com/channel/UCWPYeOndgzUJ2atd1NwpBTw"
+          },
+          {
+            "MONA_CD": "8Q88373R",
+            "B_URL": "https://blog.naver.com/kim-weapon",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/the.kim.weapon",
+            "Y_URL": "https://www.youtube.com/@BK_kim"
+          },
+          {
+            "MONA_CD": "8SV6917G",
+            "B_URL": "https://blog.naver.com/7842055",
+            "T_URL": "https://x.com/@sangtoil",
+            "F_URL": "https://www.facebook.com/@sangtoil",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "8TU8443O",
+            "B_URL": "https://blog.naver.com/cho_gyewon",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/chogyewon",
+            "Y_URL": "https://www.youtube.com/@chogyewonTV"
+          },
+          {
+            "MONA_CD": "8UC4779G",
+            "B_URL": "https://blog.naver.com/jaejoon33",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/profile.php?id=61556139997514",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "8X15119P",
+            "B_URL": "https://blog.naver.com/uhh609",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/uhh609",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "8XE7026P",
+            "B_URL": "https://blog.naver.com/only_suyeong",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/onlysuyeong",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "95J3282H",
+            "B_URL": "https://blog.naver.com/goanghee1",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com//goanghee",
+            "Y_URL": "https://www.youtube.com/@goanghee"
+          },
+          {
+            "MONA_CD": "9901388T",
+            "B_URL": "https://blog.naver.com/0909kmg",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "9D939735",
+            "B_URL": "https://blog.naver.com/v0413ksw",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "9HE7226N",
+            "B_URL": "https://blog.naver.com/chungchinookofficial",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/chungchinook/about/?id=100089680003518&amp;sk=about",
+            "Y_URL": "https://www.youtube.com/@user-ow6cv9bk3i"
+          },
+          {
+            "MONA_CD": "9JF4562W",
+            "B_URL": "https://blog.naver.com/2020yslee",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/yslee9282",
+            "Y_URL": "https://www.youtube.com/@yslee9282"
+          },
+          {
+            "MONA_CD": "9LD2641Q",
+            "B_URL": "https://blog.naver.com/bongha4rang",
+            "T_URL": "https://x.com/kimjungho3359",
+            "F_URL": "https://www.facebook.com/kimjungho3359",
+            "Y_URL": "https://www.youtube.com/channel/UCXEu8xyS1u7POLvhhxq0fTA"
+          },
+          {
+            "MONA_CD": "9VR65006",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "A0P4646G",
+            "B_URL": "https://blog.naver.com/choihd",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/https://www.facebook.com/hd.choi",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "A494529E",
+            "B_URL": "https://blog.naver.com/junocheon",
+            "T_URL": "https://x.com/juno3355",
+            "F_URL": "https://www.facebook.com/juno3355",
+            "Y_URL": "https://www.youtube.com/channel/UCQ8jaYT5yXKxavGPcKsftgw"
+          },
+          {
+            "MONA_CD": "AEJ19639",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "AEO5706C",
+            "B_URL": "https://blog.naver.com/kilee905",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/leekangil201",
+            "Y_URL": "https://www.youtube.com/@201-tv"
+          },
+          {
+            "MONA_CD": "ANS8383S",
+            "B_URL": "https://blog.naver.com/sasang_dskim",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/dswithyou",
+            "Y_URL": "https://www.youtube.com/@TV-td1qu"
+          },
+          {
+            "MONA_CD": "ARP89147",
+            "B_URL": "https://blog.naver.com/chungdongyoung",
+            "T_URL": "https://x.com/https://x.com/coreacdy",
+            "F_URL": "https://www.facebook.com/coreacdy",
+            "Y_URL": "https://www.youtube.com/channel/UCQMsY4anclGQJtLK8VpNAjQ"
+          },
+          {
+            "MONA_CD": "ATB59635",
+            "B_URL": "https://blog.naver.com/sw_with_suwon",
+            "T_URL": "https://x.com/sw_with_suwon",
+            "F_URL": "https://www.facebook.com/telgasem",
+            "Y_URL": "https://www.youtube.com/c/%EA%B9%80%EC%8A%B9%EC%9B%90TV"
+          },
+          {
+            "MONA_CD": "B7D7534L",
+            "B_URL": "https://blog.naver.com/clubyb",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/clubyb",
+            "Y_URL": "https://www.youtube.com/channel/UCIDxLOL0JV0GwX7qPmadyCQ"
+          },
+          {
+            "MONA_CD": "BCQ55105",
+            "B_URL": "https://blog.naver.com/juno_news",
+            "T_URL": "https://x.com/juno_news",
+            "F_URL": "https://www.facebook.com/hanjuno.news",
+            "Y_URL": "https://www.youtube.com/c/%ED%95%9C%EC%A4%80%ED%98%B8%EC%9D%98%EB%AA%A9%EC%86%8C%EB%A6%AC"
+          },
+          {
+            "MONA_CD": "BNV6535N",
+            "B_URL": "https://blog.naver.com/jinbo_jeong",
+            "T_URL": "https://x.com/jhkjinbo",
+            "F_URL": "https://www.facebook.com/profile.php?id=61557922538873",
+            "Y_URL": "https://www.youtube.com/channel/UCw0VRkmAAl1DcRgQ0pz4oBg"
+          },
+          {
+            "MONA_CD": "BRU2690F",
+            "B_URL": "https://blog.naver.com/https://blog.naver.com/oshee0530",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/https://www.facebook.com/profile.php?id=6155992840",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "C7E79345",
+            "B_URL": "https://blog.naver.com/k7wins",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/k7win",
+            "Y_URL": "https://www.youtube.com/@k7wins"
+          },
+          {
+            "MONA_CD": "CAA7713A",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "CC78321E",
+            "B_URL": null,
+            "T_URL": "https://x.com/Hyuckjin_Choi",
+            "F_URL": "https://www.facebook.com/mygaruda",
+            "Y_URL": "https://www.youtube.com/@%EC%B5%9C%ED%98%81%EC%A7%84TV"
+          },
+          {
+            "MONA_CD": "CCU1009B",
+            "B_URL": "https://blog.naver.com/leehsik",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/leehsik",
+            "Y_URL": "https://www.youtube.com/@leehsik"
+          },
+          {
+            "MONA_CD": "CGW7415Z",
+            "B_URL": "https://blog.naver.com/jeongsk0403",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "CIZ8557P",
+            "B_URL": "https://blog.naver.com/changjt",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/changjt",
+            "Y_URL": "https://www.youtube.com/@changjt"
+          },
+          {
+            "MONA_CD": "CK143054",
+            "B_URL": "https://blog.naver.com/ybn610323",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/yangbunam",
+            "Y_URL": "https://www.youtube.com/@yangbuman"
+          },
+          {
+            "MONA_CD": "CNW5754J",
+            "B_URL": "https://blog.naver.com/seogjuns",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/icheonsarang",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "CNZ51556",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/pianistyeajikim",
+            "Y_URL": "https://www.youtube.com/channel/UC_iOAb2spT3YXMu89av0gaQ"
+          },
+          {
+            "MONA_CD": "CST4991F",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "D6U6678O",
+            "B_URL": "https://blog.naver.com/peoplewin60",
+            "T_URL": "https://x.com/GimpoLOVE_kjy",
+            "F_URL": "https://www.facebook.com/kimjuyoung60",
+            "Y_URL": "https://www.youtube.com/c/%EA%B9%80%EC%A3%BC%EC%98%81TV"
+          },
+          {
+            "MONA_CD": "D9I3309M",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/mdl0010",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "DAY6557K",
+            "B_URL": "https://blog.naver.com/dongbu1538",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/dongman.jeong.7",
+            "Y_URL": "https://www.youtube.com/@tv-hd7yw"
+          },
+          {
+            "MONA_CD": "DMP1439I",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/kimjaewon553",
+            "Y_URL": "https://www.youtube.com/@kimjaewon553"
+          },
+          {
+            "MONA_CD": "DOZ1588B",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "DWK26447",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "E1J8836Y",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/lawjj909",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "E2B3753X",
+            "B_URL": "https://blog.naver.com/new_ansan",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/newansan0410/",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "EB16073M",
+            "B_URL": "https://blog.naver.com/ahndogeol",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/ahndogeol/",
+            "Y_URL": "https://www.youtube.com/channel/UC59YMHF1FzsXWSXEQTlwvwQ"
+          },
+          {
+            "MONA_CD": "EBH1101V",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "EFU76868",
+            "B_URL": "https://blog.naver.com/khy2955",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/khy2955",
+            "Y_URL": "https://www.youtube.com/@hurb_kwon/videos"
+          },
+          {
+            "MONA_CD": "EH27538E",
+            "B_URL": "https://blog.naver.com/llj11",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/llj11",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "EMH4976E",
+            "B_URL": "https://blog.naver.com/minjoo_no1",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "EPI69383",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "EVH1507C",
+            "B_URL": "https://blog.naver.com/g7member",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/ilovebusanjin",
+            "Y_URL": "https://www.youtube.com/@user-xo6ey1rt6v"
+          },
+          {
+            "MONA_CD": "FH777496",
+            "B_URL": "https://blog.naver.com/propol21",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "FIC9046Z",
+            "B_URL": "https://blog.naver.com/kek9580",
+            "T_URL": "https://x.com/kyummy63",
+            "F_URL": "https://www.facebook.com/kyummy63",
+            "Y_URL": "https://www.youtube.com/channel/UCLwDpdPbcsq0R2398JO_oWQ"
+          },
+          {
+            "MONA_CD": "FIE6569O",
+            "B_URL": "https://blog.naver.com/kwaksangeon",
+            "T_URL": "https://x.com/kwaksangeon",
+            "F_URL": "https://www.facebook.com/kwaksangeon",
+            "Y_URL": "https://www.youtube.com/kwaksangeonTV"
+          },
+          {
+            "MONA_CD": "FJK3396E",
+            "B_URL": "https://blog.naver.com/minjoo_maeng",
+            "T_URL": "https://x.com/congressmaeng",
+            "F_URL": "https://www.facebook.com/namdong.maeng",
+            "Y_URL": "https://www.youtube.com/channel/UCtkD6GdkZG_b9fv2HN5rW_A"
+          },
+          {
+            "MONA_CD": "FOK3459D",
+            "B_URL": "https://blog.naver.com/3s0011",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": "https://www.youtube.com/@TV-zx4ti"
+          },
+          {
+            "MONA_CD": "FU53642G",
+            "B_URL": "https://blog.naver.com/ramman",
+            "T_URL": "https://x.com/doingbeing",
+            "F_URL": "https://www.facebook.com/doingbeing",
+            "Y_URL": "https://www.youtube.com/c/huhyoung"
+          },
+          {
+            "MONA_CD": "FU87526G",
+            "B_URL": "https://blog.naver.com/psyfor2020",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/profile.php?id=100087742596788&amp;mibextid=ZbWKwL",
+            "Y_URL": "https://www.youtube.com/@sooyoung_park?si=__Z5RXAQe9xuvQMR"
+          },
+          {
+            "MONA_CD": "FYG6302V",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/Jeoneunsu84",
+            "Y_URL": "https://www.youtube.com/@%EC%A0%84%EC%9D%80%EC%88%98tv"
+          },
+          {
+            "MONA_CD": "FYI20317",
+            "B_URL": "https://blog.naver.com/yuseong0413",
+            "T_URL": "https://x.com/gasiri",
+            "F_URL": "https://www.facebook.com/gasiri7",
+            "Y_URL": "https://www.youtube.com/gasiri7"
+          },
+          {
+            "MONA_CD": "G6W8250J",
+            "B_URL": "https://blog.naver.com/napark81",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "GE71932C",
+            "B_URL": "https://blog.naver.com/yong_hyein",
+            "T_URL": "https://x.com/yong_hyein",
+            "F_URL": "https://www.facebook.com/YONGHYEIN.BASICINCOME",
+            "Y_URL": "https://www.youtube.com/channel/UCnkuuG3n7_S53gSzGpulyJA"
+          },
+          {
+            "MONA_CD": "GF286398",
+            "B_URL": "https://blog.naver.com/rokdefender",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/byungjoobyungjoo",
+            "Y_URL": "https://www.youtube.com/@%EC%A3%BC%EB%B8%94%EB%A6%AC%EA%B9%80%EB%B3%91%EC%A3%BC"
+          },
+          {
+            "MONA_CD": "GJ56729D",
+            "B_URL": "https://blog.naver.com/vsbok",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "GJK57930",
+            "B_URL": "https://blog.naver.com/https://blog.naver.com/joo_jinwoo",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/https://www.facebook.com/joojjinwoo",
+            "Y_URL": "https://www.youtube.com/https://www.youtube.com/channel/UCZEiK1eL0G3xrtOW6"
+          },
+          {
+            "MONA_CD": "GOC54665",
+            "B_URL": "https://blog.naver.com/indobangrang",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "GP07421U",
+            "B_URL": "https://blog.naver.com/yky2015",
+            "T_URL": "https://x.com/yky2015",
+            "F_URL": "https://www.facebook.com/yky2015",
+            "Y_URL": "https://www.youtube.com/c/%EC%9C%A4%EA%B1%B4%EC%98%81TV"
+          },
+          {
+            "MONA_CD": "GP21946O",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/parkchoongkwon",
+            "Y_URL": "https://www.youtube.com/@2guaman_park_chk"
+          },
+          {
+            "MONA_CD": "GRP3908I",
+            "B_URL": "https://blog.naver.com/mgj318",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": "https://www.youtube.com/@%EB%AC%B8%EA%B8%88%EC%A3%BCTV"
+          },
+          {
+            "MONA_CD": "GX22581L",
+            "B_URL": "https://blog.naver.com/strongwind01",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": "https://www.youtube.com/@strongwind01"
+          },
+          {
+            "MONA_CD": "GX38539O",
+            "B_URL": "https://blog.naver.com/newds61",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/newds2016",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "H5476989",
+            "B_URL": "https://blog.naver.com/hbd7851",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/hbd7851",
+            "Y_URL": "https://www.youtube.com/@hbd7851"
+          },
+          {
+            "MONA_CD": "H7X3372O",
+            "B_URL": "https://blog.naver.com/PostList.naver?blogId=withjiwon87&amp;skinType=&amp;skinId=&amp;from=menu&amp;userSelectMenu=true",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "HE08888N",
+            "B_URL": "https://blog.naver.com/assembly0915",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/profile.php?id=61557636655951",
+            "Y_URL": "https://www.youtube.com/@assembly0915"
+          },
+          {
+            "MONA_CD": "HHB5652A",
+            "B_URL": "https://blog.naver.com/huhmooo2/",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/huhmooo",
+            "Y_URL": "https://www.youtube.com/@huhmooo/featured"
+          },
+          {
+            "MONA_CD": "HRG9655C",
+            "B_URL": "https://blog.naver.com/https://blog.naver.com/khjkorea1",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/https://www.facebook.com/khjkorea1",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "HS39431V",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "HSS7466Y",
+            "B_URL": "https://blog.naver.com/baekhyeryun",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/100hyeryun1?locale=ko_KR",
+            "Y_URL": "https://www.youtube.com/@100hyeryun"
+          },
+          {
+            "MONA_CD": "HSW1214Q",
+            "B_URL": "https://blog.naver.com/victoryljb",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/victoryleejb",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "HVV5250J",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "HXT76735",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "I5I2468R",
+            "B_URL": "https://blog.naver.com/gisang2020",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/gisang2020",
+            "Y_URL": "https://www.youtube.com/@ChoiKiSang"
+          },
+          {
+            "MONA_CD": "I7R13867",
+            "B_URL": "https://blog.naver.com/lgh59623",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/leegaeho",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "IC499858",
+            "B_URL": "https://blog.naver.com/cyclops53",
+            "T_URL": "https://x.com/jeongjunho53",
+            "F_URL": "https://www.facebook.com/junhojeong53",
+            "Y_URL": "https://www.youtube.com/@%EC%A0%95%EC%A4%80%ED%98%B8TV"
+          },
+          {
+            "MONA_CD": "IL74008M",
+            "B_URL": "https://blog.naver.com/pksjoffice",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/sungjoon.park.37669",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "IN328264",
+            "B_URL": null,
+            "T_URL": "https://x.com/chojs21",
+            "F_URL": "https://www.facebook.com/chojs21",
+            "Y_URL": "https://www.youtube.com/c/%EC%A1%B0%EC%A0%95%EC%8B%9DTV"
+          },
+          {
+            "MONA_CD": "IUX1829H",
+            "B_URL": "https://blog.naver.com/droith9",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/profile.php?id=61556536019833&amp;mibextid=LQQJ4d",
+            "Y_URL": "https://www.youtube.com/@kimnamgeun10"
+          },
+          {
+            "MONA_CD": "IWK63872",
+            "B_URL": "https://blog.naver.com/victory_cho",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/https://www.facebook.com/chobaesook",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "IWR8966I",
+            "B_URL": "https://blog.naver.com/lawyerp",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/parkkyoontaek",
+            "Y_URL": "https://www.youtube.com/@ktgwangsan"
+          },
+          {
+            "MONA_CD": "J1G57517",
+            "B_URL": "https://blog.naver.com/moalarm",
+            "T_URL": "https://x.com/MO_alarm",
+            "F_URL": "https://www.facebook.com/people/%EB%AA%A8%EA%B2%BD%EC%A2%85/100044735180740/?mibextid=LQQJ4d",
+            "Y_URL": "https://www.youtube.com/channel/UCYMnmj6vY_06dCpxkbGE-GQ"
+          },
+          {
+            "MONA_CD": "JC14718Q",
+            "B_URL": "https://blog.naver.com/https://blog.naver.com/jb870053",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/joonbyeong.yoon",
+            "Y_URL": "https://www.youtube.com/https://www.youtube.com/@yjb_theminjoo"
+          },
+          {
+            "MONA_CD": "JEZ3130Q",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/khyungdong1016/",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "JG77046J",
+            "B_URL": "https://blog.naver.com/k041036",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/leeuj72",
+            "Y_URL": "https://www.youtube.com/@%EC%96%B8%EC%A4%91%EC%9C%A0%EA%B3%A8"
+          },
+          {
+            "MONA_CD": "JNL7001A",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "JP222486",
+            "B_URL": "https://blog.naver.com/https://blog.naver.com/suhcheonho",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/https://www.facebook.com/suhcheonho",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "JQA21112",
+            "B_URL": "https://blog.naver.com/nombo1",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "JSA8739I",
+            "B_URL": "https://blog.naver.com/son_myoung_soo",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "JVK71445",
+            "B_URL": "https://blog.naver.com/lmy_gwangsan",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/moon0",
+            "Y_URL": "https://www.youtube.com/@%EC%9E%84%EB%AC%B8%EC%98%81tv-y1o"
+          },
+          {
+            "MONA_CD": "JZV5283U",
+            "B_URL": "https://blog.naver.com/22yyh620",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/YooYeongha",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "JZY9937U",
+            "B_URL": "https://blog.naver.com/ydkim22",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/ydkim22",
+            "Y_URL": "https://www.youtube.com/@ydkim22"
+          },
+          {
+            "MONA_CD": "K5F2023J",
+            "B_URL": "https://blog.naver.com/leehackyoung",
+            "T_URL": "https://x.com/hackyoung1",
+            "F_URL": "https://www.facebook.com/hackyoung1",
+            "Y_URL": "https://www.youtube.com/@young_camp"
+          },
+          {
+            "MONA_CD": "KBK8836C",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/facebook.com/bemilM",
+            "Y_URL": "https://www.youtube.com/www.youtube.com/@Bemil_TV"
+          },
+          {
+            "MONA_CD": "KBZ59750",
+            "B_URL": "https://blog.naver.com/gokhygo2026",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/gokhygo",
+            "Y_URL": "https://www.youtube.com/@%EB%81%9D%EA%B9%8C%EC%A7%80%EA%B0%84%EB%8B%A4%EA%B9%80%ED%98%95%EC%97%B0"
+          },
+          {
+            "MONA_CD": "KFM1081G",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": "https://www.youtube.com/www.youtube.com/@_jangdonghyuk_"
+          },
+          {
+            "MONA_CD": "KNP22261",
+            "B_URL": "https://blog.naver.com/https://blog.naver.com/ontoincha",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/https://www.facebook.com/profile.php?id=1000950370",
+            "Y_URL": "https://www.youtube.com/https://www.youtube.com/channel/UCOpQjhm7fJgiNzWoY"
+          },
+          {
+            "MONA_CD": "L2I9861C",
+            "B_URL": "https://blog.naver.com/kds21341",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/kangds88",
+            "Y_URL": "https://www.youtube.com/@tv-li4jl"
+          },
+          {
+            "MONA_CD": "L5P27909",
+            "B_URL": "https://blog.naver.com/kimeunhye_official",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/eunhye440",
+            "Y_URL": "https://www.youtube.com/@TV-hi6gv"
+          },
+          {
+            "MONA_CD": "L7J93733",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/suhbumsoo",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "LCZ1711I",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "LG63087O",
+            "B_URL": "https://blog.naver.com/yskys2020",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/yskys2020",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "LH97552Q",
+            "B_URL": "https://blog.naver.com/ldek3525",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/ldek3525",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "LJK4960Z",
+            "B_URL": "https://blog.naver.com/jsjeong0403",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/jjs0403",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "LT72093S",
+            "B_URL": "https://blog.naver.com/chung10park",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/chung1young",
+            "Y_URL": "https://www.youtube.com/@chungilyoungtv"
+          },
+          {
+            "MONA_CD": "LYY5513O",
+            "B_URL": "https://blog.naver.com/mywaykyj",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "M0A1658U",
+            "B_URL": "https://blog.naver.com/hjyun327",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/hojung.yun",
+            "Y_URL": "https://www.youtube.com/@TV-vo2ds"
+          },
+          {
+            "MONA_CD": "M2Q9024I",
+            "B_URL": "https://blog.naver.com/withmin413",
+            "T_URL": "https://x.com/withmin413",
+            "F_URL": "https://www.facebook.com/socmind",
+            "Y_URL": "https://www.youtube.com/@KimjongminTV"
+          },
+          {
+            "MONA_CD": "M4O5221T",
+            "B_URL": "https://blog.naver.com/minkyucool",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/minkyucool",
+            "Y_URL": "https://www.youtube.com/@gwanak_minkyu"
+          },
+          {
+            "MONA_CD": "M7O7878U",
+            "B_URL": "https://blog.naver.com/newnaju21",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/newnaju21",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "MDC3257K",
+            "B_URL": "https://blog.naver.com/bsa_teacher",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/profile.php?id=61555806041839",
+            "Y_URL": "https://www.youtube.com/@bak.seung.a"
+          },
+          {
+            "MONA_CD": "ME83002L",
+            "B_URL": "https://blog.naver.com/csh240410",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/cshwan217",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "MIS62075",
+            "B_URL": "https://blog.naver.com/dongah_kim_1945",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/dongahkim1945",
+            "Y_URL": "https://www.youtube.com/@Dongah_Kim_1945"
+          },
+          {
+            "MONA_CD": "MLH1404S",
+            "B_URL": "https://blog.naver.com/newmskim2030",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/minseok.kim.376043",
+            "Y_URL": "https://www.youtube.com/channel/UC0xm3nsJXdMEA6ILZRHCXvQ"
+          },
+          {
+            "MONA_CD": "MNZ4401T",
+            "B_URL": "https://blog.naver.com//gangseo-kap",
+            "T_URL": "https://x.com/gangseonsunwoo",
+            "F_URL": "https://www.facebook.com/kangsunwooo",
+            "Y_URL": "https://www.youtube.com/channel/UCTDli6TqWf2P-mWuJpFby3w"
+          },
+          {
+            "MONA_CD": "MQK9493H",
+            "B_URL": "https://blog.naver.com/yjk0638",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "MQU41854",
+            "B_URL": "https://blog.naver.com/gracecho1",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/gracecho1127",
+            "Y_URL": "https://www.youtube.com/channel/UCeDCV1lNqEE9aKmn43RNxeA"
+          },
+          {
+            "MONA_CD": "MR210505",
+            "B_URL": "https://blog.naver.com/greatgeoje",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/greatgeoje",
+            "Y_URL": "https://www.youtube.com/@greatgeoje"
+          },
+          {
+            "MONA_CD": "MRK4871S",
+            "B_URL": "https://blog.naver.com/ptopen730",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/ptopen730",
+            "Y_URL": "https://www.youtube.com/@euidongyu"
+          },
+          {
+            "MONA_CD": "MRS4949T",
+            "B_URL": "https://blog.naver.com/gossoheego",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": "https://www.youtube.com/@%ED%9C%A0%EC%B2%B4%EC%96%B4%ED%83%80%EB%8A%94%EB%B3%80%ED%98%B8%EC%82%AC"
+          },
+          {
+            "MONA_CD": "MSY7784L",
+            "B_URL": "https://blog.naver.com/shoon1962",
+            "T_URL": "https://x.com/together_ysh",
+            "F_URL": "https://www.facebook.com/yoonsanghyun1962",
+            "Y_URL": "https://www.youtube.com/@%EC%9C%A4%EC%83%81%ED%98%84TV"
+          },
+          {
+            "MONA_CD": "MU69217P",
+            "B_URL": "https://blog.naver.com/sbyoo64",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/sbyoo64",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "N2P9317N",
+            "B_URL": "https://blog.naver.com/lsywin445",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/seong.yoon.lee.jeonju",
+            "Y_URL": "https://www.youtube.com/channel/UCYAK3QZtm6G00VqeswR2MJA"
+          },
+          {
+            "MONA_CD": "N378078V",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "N4R2421C",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "NB64509Z",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/ymk0814",
+            "Y_URL": "https://www.youtube.com/@%EA%B9%80%EC%9A%A9%EB%A7%8Ctv"
+          },
+          {
+            "MONA_CD": "NLS46526",
+            "B_URL": "https://blog.naver.com/jwleeforjinhae",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "NPD75153",
+            "B_URL": "https://blog.naver.com/shinjs6411",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/shinjs6411/?locale=ko_KR",
+            "Y_URL": "https://www.youtube.com/@%EC%8B%A0%EC%9E%A5%EC%8B%9Dshinjs6411"
+          },
+          {
+            "MONA_CD": "NQO7187X",
+            "B_URL": "https://blog.naver.com/https://blog.naver.com/335kang",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "NUB4941Z",
+            "B_URL": "https://blog.naver.com/hanqkim74",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/hanqkim74",
+            "Y_URL": "https://www.youtube.com//hanqkim74"
+          },
+          {
+            "MONA_CD": "NX534083",
+            "B_URL": "https://blog.naver.com/youngbusan2021",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "NXB3178C",
+            "B_URL": "https://blog.naver.com/kimnamhee2027",
+            "T_URL": "https://x.com/namhee78",
+            "F_URL": "https://www.facebook.com/namhee.kim.9275",
+            "Y_URL": "https://www.youtube.com/@namhee_minjoo"
+          },
+          {
+            "MONA_CD": "O0I2045I",
+            "B_URL": "https://blog.naver.com/jongmunlee415",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/jongmun.lee.1",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "O6D8329R",
+            "B_URL": "https://blog.naver.com/rediron2400",
+            "T_URL": "https://x.com/minstar21c",
+            "F_URL": "https://www.facebook.com/hongchul.min.1",
+            "Y_URL": "https://www.youtube.com/https://www.youtube.com/@rediron2400"
+          },
+          {
+            "MONA_CD": "O7R5461J",
+            "B_URL": "https://blog.naver.com/yuns609",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "OFE45081",
+            "B_URL": "https://blog.naver.com/fopeopler",
+            "T_URL": "https://x.com/fopeopler",
+            "F_URL": "https://www.facebook.com/fopeople",
+            "Y_URL": "https://www.youtube.com/@kim-yongmin"
+          },
+          {
+            "MONA_CD": "OIA3741M",
+            "B_URL": "https://blog.naver.com/okgihyoung",
+            "T_URL": "https://x.com/vic_ohgh(01049961986)",
+            "F_URL": "https://www.facebook.com/01050900177",
+            "Y_URL": "https://www.youtube.com/@TV_ug4xg"
+          },
+          {
+            "MONA_CD": "OSV9142K",
+            "B_URL": "https://blog.naver.com/yc20002",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/yc20002",
+            "Y_URL": "https://www.youtube.com/channel/UCWmrx4i60a40Id2PbsuoOPA/"
+          },
+          {
+            "MONA_CD": "OWD1018N",
+            "B_URL": "https://blog.naver.com/newseocho515",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "P0F1530P",
+            "B_URL": "https://blog.naver.com/chiutaeho",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/taehois",
+            "Y_URL": "https://www.youtube.com/@taehohohoho"
+          },
+          {
+            "MONA_CD": "P7U7800Z",
+            "B_URL": "https://blog.naver.com/jee21dongnae",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/jee21dongnae",
+            "Y_URL": "https://www.youtube.com/@jee21dongnae"
+          },
+          {
+            "MONA_CD": "P8A4624C",
+            "B_URL": "https://blog.naver.com/jjdjinbo",
+            "T_URL": "https://x.com/jjd7877do",
+            "F_URL": "https://www.facebook.com/jjd7877",
+            "Y_URL": "https://www.youtube.com/@jjd4090"
+          },
+          {
+            "MONA_CD": "PAO22428",
+            "B_URL": "https://blog.naver.com/songyounggil",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "PFG2137X",
+            "B_URL": "https://blog.naver.com/heeyong4you",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/heeyong4u",
+            "Y_URL": "https://www.youtube.com/channel/UCTp7oLtzv3U7w0deSXAUlTA"
+          },
+          {
+            "MONA_CD": "PYA8594I",
+            "B_URL": "https://blog.naver.com/ash_0515",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "Q918403D",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "QDU1100U",
+            "B_URL": "https://blog.naver.com/jongoh2024",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/jinjong.o",
+            "Y_URL": "https://www.youtube.com/channel/UCi_zetLFfrpQMznWtegWRog"
+          },
+          {
+            "MONA_CD": "QHL3248U",
+            "B_URL": "https://blog.naver.com/lawmaker12",
+            "T_URL": "https://x.com/lawmaker2024",
+            "F_URL": "https://www.facebook.com/lawmaker2020",
+            "Y_URL": "https://www.youtube.com/channel/UC5ylgZz6hi0eCIzAq7y5H9g"
+          },
+          {
+            "MONA_CD": "QQ429063",
+            "B_URL": "https://blog.naver.com/gangnam_myungoksuh",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/assembly.ok",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "QQP4727N",
+            "B_URL": "https://blog.naver.com/jyb116",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/jyb116",
+            "Y_URL": "https://www.youtube.com/channel/UCxKQm25dzAAA_XYWQ4S_uZw"
+          },
+          {
+            "MONA_CD": "QUR40502",
+            "B_URL": "https://blog.naver.com/gwangjusook",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/jeonjinsook",
+            "Y_URL": "https://www.youtube.com/@%EC%A0%84%EC%A7%84%EC%88%99TV"
+          },
+          {
+            "MONA_CD": "QWL7778X",
+            "B_URL": "https://blog.naver.com/futurejslee",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": "https://www.youtube.com/@dongtanman_Official"
+          },
+          {
+            "MONA_CD": "RAJ1024Z",
+            "B_URL": "https://blog.naver.com/bigmann64",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/lim.jongdeuk",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "RBM5454A",
+            "B_URL": "https://blog.naver.com/juhee2024",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/share/1CxP2VnHUW",
+            "Y_URL": "https://www.youtube.com/@%EC%9D%B4%EC%A3%BC%ED%9D%AC_TV"
+          },
+          {
+            "MONA_CD": "RC885085",
+            "B_URL": "https://blog.naver.com/chajiho5301",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/osanchajiho",
+            "Y_URL": "https://www.youtube.com/@chajihoTV"
+          },
+          {
+            "MONA_CD": "REG96285",
+            "B_URL": "https://blog.naver.com/kktlaw",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "RG972910",
+            "B_URL": "https://blog.naver.com/jbs0151",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "RJH6314D",
+            "B_URL": "https://blog.naver.com/hms111best",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "RKS3658I",
+            "B_URL": "https://blog.naver.com/panmotvictory0601",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/people/%EC%9D%B4%EC%9E%AC%EA%B4%80/pfbid02XjFBeSen5gzFRE4i9sR7hJ9XKvRBdhPm",
+            "Y_URL": "https://www.youtube.com/@2jaegwan"
+          },
+          {
+            "MONA_CD": "RMC1840P",
+            "B_URL": "https://blog.naver.com/https://blog.naver.com/sbumshin",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/https://web.facebook.com/sbumshin",
+            "Y_URL": "https://www.youtube.com/https://www.youtube.com/@SBBPOWER"
+          },
+          {
+            "MONA_CD": "ROS6754L",
+            "B_URL": "https://blog.naver.com/dalhee_33",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "RPN2293B",
+            "B_URL": "https://blog.naver.com/jktkt",
+            "T_URL": "https://x.com/jktjj",
+            "F_URL": "https://www.facebook.com/Jang.Kyungtae",
+            "Y_URL": "https://www.youtube.com/c/%EC%9E%A5%EA%B2%BD%ED%83%9CTV"
+          },
+          {
+            "MONA_CD": "RUZ25800",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/nodolbal",
+            "Y_URL": "https://www.youtube.com/@%EB%85%B8%EC%A2%85%EB%A9%B4TV"
+          },
+          {
+            "MONA_CD": "S824682L",
+            "B_URL": "https://blog.naver.com/bakhonggeun",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/maumgil",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "S9U45255",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/2yangs6288",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "SKP6181Y",
+            "B_URL": "https://blog.naver.com/njkim8765",
+            "T_URL": "https://x.com/njkim4567",
+            "F_URL": "https://www.facebook.com/njkim4567",
+            "Y_URL": "https://www.youtube.com/@%EA%B9%80%EB%82%A8%EC%A4%80tv"
+          },
+          {
+            "MONA_CD": "SLW27496",
+            "B_URL": "https://blog.naver.com/nakw63",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "SQ36001H",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/withsong",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "T2T8225E",
+            "B_URL": "https://blog.naver.com/grace6752",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/grace.kang.165",
+            "Y_URL": "https://www.youtube.com/@%EA%B0%95%EA%B2%BD%EC%88%99TV"
+          },
+          {
+            "MONA_CD": "T465023H",
+            "B_URL": "https://blog.naver.com/jjwc306",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/yeosuJCH",
+            "Y_URL": "https://www.youtube.com/juuutv"
+          },
+          {
+            "MONA_CD": "T4I4862D",
+            "B_URL": "https://blog.naver.com/hancmdj",
+            "T_URL": "https://x.com/samin_changmin",
+            "F_URL": "https://www.facebook.com/han.changmin.7",
+            "Y_URL": "https://www.youtube.com/@%EB%8B%AC%EB%A0%A4%EB%9D%BC%ED%95%9C%EC%B0%BD%EB%AF%BC"
+          },
+          {
+            "MONA_CD": "T6A6557F",
+            "B_URL": "https://blog.naver.com/k0heaven",
+            "T_URL": "https://x.com/jungaHwangSpace",
+            "F_URL": "https://www.facebook.com/hwangspace/",
+            "Y_URL": "https://www.youtube.com/channel/UCE5VagVuegulPQjsszy-OYA"
+          },
+          {
+            "MONA_CD": "TCP9838Y",
+            "B_URL": "https://blog.naver.com/mgk2224",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "TJW93720",
+            "B_URL": "https://blog.naver.com/braveplane91",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/jeun.younggi",
+            "Y_URL": "https://www.youtube.com/@braveplane"
+          },
+          {
+            "MONA_CD": "TKJ4800F",
+            "B_URL": "https://blog.naver.com/youngkyos",
+            "T_URL": "https://x.com/Seoyoungkyo",
+            "F_URL": "https://www.facebook.com/seoyoungkyos",
+            "Y_URL": "https://www.youtube.com/@official_youngkyo"
+          },
+          {
+            "MONA_CD": "TQP7167T",
+            "B_URL": "https://blog.naver.com/gkim338",
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": "https://www.youtube.com/@%EA%B8%B8%EA%B1%B4%EC%A7%A7%EA%B1%B4%EA%B9%80%EA%B1%B4"
+          },
+          {
+            "MONA_CD": "TST4507I",
+            "B_URL": "https://blog.naver.com/agbhope",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/agbhope",
+            "Y_URL": "https://www.youtube.com/user/intoan429"
+          },
+          {
+            "MONA_CD": "TZ228122",
+            "B_URL": "https://blog.naver.com/anyangmin",
+            "T_URL": "https://x.com/anyangmin",
+            "F_URL": "https://www.facebook.com/anyangmin",
+            "Y_URL": "https://www.youtube.com/user/MrAnyangmin"
+          },
+          {
+            "MONA_CD": "TZP9391O",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "UF53617M",
+            "B_URL": "https://blog.naver.com/eschoi328",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/eschoi",
+            "Y_URL": "https://www.youtube.com/@user-rn5vf2jl8r"
+          },
+          {
+            "MONA_CD": "UHB5553T",
+            "B_URL": "https://blog.naver.com/2000jth",
+            "T_URL": "https://x.com/Jung_Taeho?form=MY01SV&amp;OCID=MY01SV",
+            "F_URL": "https://www.facebook.com/JungTaeHo",
+            "Y_URL": "https://www.youtube.com/channel/UCGrIqmBh85ToDm8qthbDKlA"
+          },
+          {
+            "MONA_CD": "UOS16250",
+            "B_URL": "https://blog.naver.com/choiboyun_official",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/bychoilaw",
+            "Y_URL": "https://www.youtube.com/@ChoiBoYun_Official"
+          },
+          {
+            "MONA_CD": "UQ282145",
+            "B_URL": "https://blog.naver.com/leejjlaw",
+            "T_URL": "https://x.com/lovelylawyerjj",
+            "F_URL": "https://www.facebook.com/leejjlaw",
+            "Y_URL": "https://www.youtube.com/@leejjlaw"
+          },
+          {
+            "MONA_CD": "URX8075K",
+            "B_URL": "https://blog.naver.com/ytysuwon",
+            "T_URL": "https://x.com/all4thepeople21",
+            "F_URL": "https://www.facebook.com/suwon.mayor",
+            "Y_URL": "https://www.youtube.com/channel/UCztG1F1kQjH3WNfnPrfmvtQ"
+          },
+          {
+            "MONA_CD": "V2R7430Z",
+            "B_URL": "https://blog.naver.com/choonsuaklee",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/ojig.igsan.ichunseog",
+            "Y_URL": "https://www.youtube.com/@spring-stone"
+          },
+          {
+            "MONA_CD": "V429892C",
+            "B_URL": "https://blog.naver.com/jsh35351",
+            "T_URL": "https://x.com/jungsung_hoi",
+            "F_URL": "https://www.facebook.com/jungsungho1",
+            "Y_URL": "https://www.youtube.com/channel/UCqT1cTXIjV6eC_pzG-zDHHw"
+          },
+          {
+            "MONA_CD": "VA04150X",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "VCP96419",
+            "B_URL": "https://blog.naver.com/jongsyy",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/heojongsik",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "VDN5593C",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "VZA76236",
+            "B_URL": "https://blog.naver.com/qkrsw20",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/parksw63",
+            "Y_URL": "https://www.youtube.com/channel/UCvHHrZ8QNVSkPC3YGHHoU2A"
+          },
+          {
+            "MONA_CD": "W0154979",
+            "B_URL": "https://blog.naver.com/yyg0103",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/profile.php?id=61554815703088",
+            "Y_URL": "https://www.youtube.com/@%EC%9C%A4%EC%9A%A9%EA%B7%BCTV"
+          },
+          {
+            "MONA_CD": "W3U3344O",
+            "B_URL": "https://lkh502503.tistory.com/",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/kiheon.lee.56",
+            "Y_URL": "https://www.youtube.com/@ONEMOUNT-PLAZA"
+          },
+          {
+            "MONA_CD": "W4X85128",
+            "B_URL": "https://blog.naver.com/dcparkjj",
+            "T_URL": "https://x.com/dcparkjj",
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "W8L9421K",
+            "B_URL": "https://blog.naver.com/antagt",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/antagt",
+            "Y_URL": "https://www.youtube.com/@antagt1"
+          },
+          {
+            "MONA_CD": "W8W95421",
+            "B_URL": "https://blog.naver.com/ronin66",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/01common.sense",
+            "Y_URL": "https://www.youtube.com/@leesangsik"
+          },
+          {
+            "MONA_CD": "WCD5518S",
+            "B_URL": "https://blog.naver.com/kominjung629",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/minjung.ko.184",
+            "Y_URL": "https://www.youtube.com/@kominjungtv"
+          },
+          {
+            "MONA_CD": "WI719547",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "WJG74792",
+            "B_URL": "https://blog.naver.com/mp_sj322",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/profile.php?id=61557956860339",
+            "Y_URL": "https://www.youtube.com/@choisoojin0530"
+          },
+          {
+            "MONA_CD": "WJL30106",
+            "B_URL": "https://blog.naver.com/chojunghun544",
+            "T_URL": "https://x.com/chojunghun544",
+            "F_URL": "https://www.facebook.com/544chojunghun",
+            "Y_URL": "https://www.youtube.com/@chojunghun544"
+          },
+          {
+            "MONA_CD": "WMT66995",
+            "B_URL": "https://blog.naver.com/withjoonhwan",
+            "T_URL": "https://x.com/With_JoonHwan",
+            "F_URL": "https://www.facebook.com/2026kimjh",
+            "Y_URL": "https://www.youtube.com/@with.joonhwan"
+          },
+          {
+            "MONA_CD": "WTR5885Y",
+            "B_URL": "https://blog.naver.com/soyoung8lee",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/imsoyoung.kr",
+            "Y_URL": "https://www.youtube.com/channel/UCWw2YRY-nQFi6MrFVI30jkA"
+          },
+          {
+            "MONA_CD": "WXJ8352N",
+            "B_URL": "https://blog.naver.com/https://blog.naver.com/lsksml",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/https://www.facebook.com/lsksml/",
+            "Y_URL": "https://www.youtube.com/https://www.youtube.com/channel/UC0Ym7MqIhR3bl3ZVR"
+          },
+          {
+            "MONA_CD": "X1K3667J",
+            "B_URL": "https://blog.naver.com/kimkh4u",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/kimkyoheung",
+            "Y_URL": "https://www.youtube.com/channel/UCjtmX6KDX7bGP6U1MW2KeCQ"
+          },
+          {
+            "MONA_CD": "X3170462",
+            "B_URL": "https://blog.naver.com/http://blog.naver.com/usmpark",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/usmpark",
+            "Y_URL": "https://www.youtube.com/www.youtube.com/@%EC%9A%B8%EC%82%B0%EC%A4%91%EA%B5%AC%EB%B0%95%EC%84%B1%EB%AF%BCTV"
+          },
+          {
+            "MONA_CD": "X639721U",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "X7E7893P",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": null,
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "X7I4680R",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/eutface",
+            "Y_URL": "https://www.youtube.com/channel/UCHBN4fWr8xsqjg7MVKx8mDg?view_as=subscriber"
+          },
+          {
+            "MONA_CD": "XBT9550Q",
+            "B_URL": "https://blog.naver.com/reform111",
+            "T_URL": "https://x.com/wonsikw",
+            "F_URL": "https://www.facebook.com/wonsikw",
+            "Y_URL": "https://www.youtube.com/c/wonsikw"
+          },
+          {
+            "MONA_CD": "XEF29171",
+            "B_URL": "https://blog.naver.com/lawanhoyoung",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/ahnho065",
+            "Y_URL": "https://www.youtube.com/@%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%EC%95%88%ED%98%B8%EC%98%81"
+          },
+          {
+            "MONA_CD": "XG348314",
+            "B_URL": "https://blog.naver.com/choonsaeng",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/profile.php?id=100044755050168",
+            "Y_URL": "https://www.youtube.com/@TV-ql2je/shorts"
+          },
+          {
+            "MONA_CD": "XPP2564T",
+            "B_URL": null,
+            "T_URL": "https://x.com/hanjeoungae_na",
+            "F_URL": "https://www.facebook.com/jeongae.han",
+            "Y_URL": "https://www.youtube.com/@hanjeoungae"
+          },
+          {
+            "MONA_CD": "XR24352K",
+            "B_URL": "https://blog.naver.com/guseng",
+            "T_URL": "https://x.com/youngseok_zip",
+            "F_URL": "https://www.facebook.com/ojungvitamin",
+            "Y_URL": "https://www.youtube.com/@youngseok_zip"
+          },
+          {
+            "MONA_CD": "XSP20229",
+            "B_URL": "https://blog.naver.com/human-nowon",
+            "T_URL": "https://x.com/no1nowon",
+            "F_URL": "https://www.facebook.com/no1nowon",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "Y0X4618N",
+            "B_URL": "https://blog.naver.com/parksoomin_official/",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/soomin.park.94009",
+            "Y_URL": "https://www.youtube.com/@parksoomin_"
+          },
+          {
+            "MONA_CD": "YGB8604T",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/haram.chun.71",
+            "Y_URL": "https://www.youtube.com/@TV-xl3gq"
+          },
+          {
+            "MONA_CD": "YM42715P",
+            "B_URL": "https://blog.naver.com/jhkim1789",
+            "T_URL": "https://x.com/kimjunhyuk1789",
+            "F_URL": "https://www.facebook.com/jhkim1789",
+            "Y_URL": "https://www.youtube.com/@haksankim"
+          },
+          {
+            "MONA_CD": "YN160848",
+            "B_URL": "https://blog.naver.com/sunny100_",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/61557198895863",
+            "Y_URL": "https://www.youtube.com/channel/UCt1IvxeGu1fgIm6Hk6myOOA"
+          },
+          {
+            "MONA_CD": "YOG1280B",
+            "B_URL": "https://blog.naver.com/ahncs0518",
+            "T_URL": "https://x.com/cheolsoo0919",
+            "F_URL": "https://www.facebook.com/ahncs111",
+            "Y_URL": "https://www.youtube.com/ahncheolsoo_official"
+          },
+          {
+            "MONA_CD": "YS38221N",
+            "B_URL": "https://blog.naver.com/choiminhee867",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/minhee.official",
+            "Y_URL": "https://www.youtube.com/channel/UCAT0PG3ebS-h6p8VHOC4O3w"
+          },
+          {
+            "MONA_CD": "ZDR63255",
+            "B_URL": "https://blog.naver.com/sotongsa",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/sotongsa1",
+            "Y_URL": "https://www.youtube.com/@SoByungHoonTV"
+          },
+          {
+            "MONA_CD": "ZKB18611",
+            "B_URL": "https://blog.naver.com/iccho19",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/incheul.cho.5",
+            "Y_URL": "https://www.youtube.com/@inchul.cho__"
+          },
+          {
+            "MONA_CD": "ZRF3039U",
+            "B_URL": null,
+            "T_URL": "https://x.com/yunjaeok",
+            "F_URL": "https://www.facebook.com/yunjaeok",
+            "Y_URL": null
+          },
+          {
+            "MONA_CD": "ZW43496R",
+            "B_URL": null,
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/hongbae.park.1",
+            "Y_URL": "https://www.youtube.com/@plz.hongbae"
+          },
+          {
+            "MONA_CD": "ZYP7962W",
+            "B_URL": "https://blog.naver.com/podoriksk",
+            "T_URL": null,
+            "F_URL": "https://www.facebook.com/podoripapa",
+            "Y_URL": null
+          }
+        ]
+      }
+    ]
+  }
+}

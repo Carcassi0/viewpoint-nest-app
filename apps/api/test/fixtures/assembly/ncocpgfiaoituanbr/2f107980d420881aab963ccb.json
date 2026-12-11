@@ -1,0 +1,215 @@
+{
+  "service": "ncocpgfiaoituanbr",
+  "params": { "Type": "json", "pIndex": "1", "pSize": "1000", "AGE": "22" },
+  "body": {
+    "ncocpgfiaoituanbr": [
+      {
+        "head": [
+          { "list_total_count": 13 },
+          {
+            "RESULT": { "CODE": "INFO-000", "MESSAGE": "정상 처리되었습니다." }
+          }
+        ]
+      },
+      {
+        "row": [
+          {
+            "BILL_ID": "PRC_X2A4X0I5U3L0T1D6L5T2K1D9G6Q3S4",
+            "BILL_NO": "2200038",
+            "BILL_NAME": "순직 해병 수사 방해 및 사건 은폐 등의 진상규명을 위한 특별검사의 임명 등에 관한 법률안(박찬대의원 외 170인)",
+            "BILL_KIND_CD": "법률안",
+            "CURR_COMMITTEE": "법제사법위원회",
+            "PROC_RESULT_CD": "수정가결",
+            "LINK_URL": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_X2A4X0I5U3L0T1D6L5T2K1D9G6Q3S4",
+            "PROC_DT": "2024-07-04",
+            "MEMBER_TCNT": 300,
+            "VOTE_TCNT": 190,
+            "YES_TCNT": 189,
+            "NO_TCNT": 1,
+            "BLANK_TCNT": 0
+          },
+          {
+            "BILL_ID": "PRC_B2Y4K0K6M1Q3U1V6C5S5T2M7F3I8F2",
+            "BILL_NO": "2200467",
+            "BILL_NAME": "일본 정부의 사도 광산 세계유산 등재 추진 철회 및 일본 근대산업시설 유네스코 권고 이행 촉구 결의안(박수현의원 외 169인)",
+            "BILL_KIND_CD": "결의안",
+            "CURR_COMMITTEE": "문화체육관광위원회",
+            "PROC_RESULT_CD": "원안가결",
+            "LINK_URL": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B2Y4K0K6M1Q3U1V6C5S5T2M7F3I8F2",
+            "PROC_DT": "2024-07-25",
+            "MEMBER_TCNT": 300,
+            "VOTE_TCNT": 225,
+            "YES_TCNT": 225,
+            "NO_TCNT": 0,
+            "BLANK_TCNT": 0
+          },
+          {
+            "BILL_ID": "PRC_B2Y4K0K6M1Q3U1V6C5S5T2M7F3I8F2",
+            "BILL_NO": "2200467",
+            "BILL_NAME": "일본 정부의 사도 광산 세계유산 등재 추진 철회 및 일본 근대산업시설 유네스코 권고 이행 촉구 결의안(박수현의원 외 169인)",
+            "BILL_KIND_CD": "결의안",
+            "CURR_COMMITTEE": "문화체육관광위원회",
+            "PROC_RESULT_CD": "원안가결",
+            "LINK_URL": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B2Y4K0K6M1Q3U1V6C5S5T2M7F3I8F2",
+            "PROC_DT": "2024-07-25",
+            "MEMBER_TCNT": 300,
+            "VOTE_TCNT": 218,
+            "YES_TCNT": 225,
+            "NO_TCNT": 0,
+            "BLANK_TCNT": 0
+          },
+          {
+            "BILL_ID": "PRC_A2T4Y0W6A1H3Y1W6O2T4E3D0L1I1M5",
+            "BILL_NO": "2200461",
+            "BILL_NAME": "방송통신위원회의 설치 및 운영에 관한 법률 일부개정법률안(한준호의원 외 169인)",
+            "BILL_KIND_CD": "법률안",
+            "CURR_COMMITTEE": "과학기술정보방송통신위원회",
+            "PROC_RESULT_CD": "원안가결",
+            "LINK_URL": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_A2T4Y0W6A1H3Y1W6O2T4E3D0L1I1M5",
+            "PROC_DT": "2024-07-26",
+            "MEMBER_TCNT": 300,
+            "VOTE_TCNT": 183,
+            "YES_TCNT": 183,
+            "NO_TCNT": 0,
+            "BLANK_TCNT": 0
+          },
+          {
+            "BILL_ID": "PRC_A2E4G0C6K1K8P1M1E5X0I2B5I5Z5E2",
+            "BILL_NO": "2200946",
+            "BILL_NAME": "방송법 일부개정법률안(대안)(과학기술정보방송통신위원장)",
+            "BILL_KIND_CD": "법률안",
+            "CURR_COMMITTEE": "과학기술정보방송통신위원회",
+            "PROC_RESULT_CD": "원안가결",
+            "LINK_URL": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_A2E4G0C6K1K8P1M1E5X0I2B5I5Z5E2",
+            "PROC_DT": "2024-07-28",
+            "MEMBER_TCNT": 300,
+            "VOTE_TCNT": 189,
+            "YES_TCNT": 189,
+            "NO_TCNT": 0,
+            "BLANK_TCNT": 0
+          },
+          {
+            "BILL_ID": "PRC_R2B4G0U6Q1T8O1H1B5U1L0C0S2E6N0",
+            "BILL_NO": "2200947",
+            "BILL_NAME": "방송문화진흥회법 일부개정법률안(대안)(과학기술정보방송통신위원장)",
+            "BILL_KIND_CD": "법률안",
+            "CURR_COMMITTEE": "과학기술정보방송통신위원회",
+            "PROC_RESULT_CD": "원안가결",
+            "LINK_URL": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_R2B4G0U6Q1T8O1H1B5U1L0C0S2E6N0",
+            "PROC_DT": "2024-07-29",
+            "MEMBER_TCNT": 300,
+            "VOTE_TCNT": 187,
+            "YES_TCNT": 187,
+            "NO_TCNT": 0,
+            "BLANK_TCNT": 0
+          },
+          {
+            "BILL_ID": "PRC_G2U4T0D6C1R8Y1J1U5N1T2W6M3Y3K0",
+            "BILL_NO": "2200948",
+            "BILL_NAME": "한국교육방송공사법 일부개정법률안(대안)(과학기술정보방송통신위원장)",
+            "BILL_KIND_CD": "법률안",
+            "CURR_COMMITTEE": "과학기술정보방송통신위원회",
+            "PROC_RESULT_CD": "원안가결",
+            "LINK_URL": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_G2U4T0D6C1R8Y1J1U5N1T2W6M3Y3K0",
+            "PROC_DT": "2024-07-30",
+            "MEMBER_TCNT": 300,
+            "VOTE_TCNT": 189,
+            "YES_TCNT": 189,
+            "NO_TCNT": 0,
+            "BLANK_TCNT": 0
+          },
+          {
+            "BILL_ID": "PRC_W2N4M0L8E0A2F1D3M4Z9T1M2W7E8L2",
+            "BILL_NO": "2202525",
+            "BILL_NAME": "의사일정 변경동의의 건(박성준의원 등 170인)",
+            "BILL_KIND_CD": "중요동의",
+            "CURR_COMMITTEE": "본회의",
+            "PROC_RESULT_CD": "원안가결",
+            "LINK_URL": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_W2N4M0L8E0A2F1D3M4Z9T1M2W7E8L2",
+            "PROC_DT": "2024-08-02",
+            "MEMBER_TCNT": 300,
+            "VOTE_TCNT": 188,
+            "YES_TCNT": 188,
+            "NO_TCNT": 0,
+            "BLANK_TCNT": 0
+          },
+          {
+            "BILL_ID": "PRC_W2J4G0R7Q1P8Q1G7B4C4K3G4A7L7V6",
+            "BILL_NO": "2202451",
+            "BILL_NAME": "2024년 민생회복지원금 지급을 위한 특별조치법안(대안)(행정안전위원장)",
+            "BILL_KIND_CD": "법률안",
+            "CURR_COMMITTEE": "행정안전위원회",
+            "PROC_RESULT_CD": "원안가결",
+            "LINK_URL": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_W2J4G0R7Q1P8Q1G7B4C4K3G4A7L7V6",
+            "PROC_DT": "2024-08-02",
+            "MEMBER_TCNT": 300,
+            "VOTE_TCNT": 187,
+            "YES_TCNT": 186,
+            "NO_TCNT": 1,
+            "BLANK_TCNT": 0
+          },
+          {
+            "BILL_ID": "PRC_B2U4G0H7Y1F7C1X7H3D1A3O8J9V2Q2",
+            "BILL_NO": "2202444",
+            "BILL_NAME": "노동조합 및 노동관계조정법 일부개정법률안(대안)(환경노동위원장)",
+            "BILL_KIND_CD": "법률안",
+            "CURR_COMMITTEE": "환경노동위원회",
+            "PROC_RESULT_CD": "원안가결",
+            "LINK_URL": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B2U4G0H7Y1F7C1X7H3D1A3O8J9V2Q2",
+            "PROC_DT": "2024-08-05",
+            "MEMBER_TCNT": 300,
+            "VOTE_TCNT": 179,
+            "YES_TCNT": 177,
+            "NO_TCNT": 2,
+            "BLANK_TCNT": 0
+          },
+          {
+            "BILL_ID": "PRC_G2R4A0W8N2T7X1F9F3X4D2D1Y2V4C7",
+            "BILL_NO": "2203286",
+            "BILL_NAME": "간호법안(대안)(보건복지위원장)",
+            "BILL_KIND_CD": "법률안",
+            "CURR_COMMITTEE": "보건복지위원회",
+            "PROC_RESULT_CD": "원안가결",
+            "LINK_URL": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_G2R4A0W8N2T7X1F9F3X4D2D1Y2V4C7",
+            "PROC_DT": "2024-08-28",
+            "MEMBER_TCNT": 300,
+            "VOTE_TCNT": 290,
+            "YES_TCNT": 283,
+            "NO_TCNT": 2,
+            "BLANK_TCNT": 5
+          },
+          {
+            "BILL_ID": "PRC_K2R4O0U8J2A6E1J7I4Y1Y3O2Z0P3O6",
+            "BILL_NO": "2203269",
+            "BILL_NAME": "서민의 금융생활 지원에 관한 법률 일부개정법률안(대안)(정무위원장)",
+            "BILL_KIND_CD": "법률안",
+            "CURR_COMMITTEE": "정무위원회",
+            "PROC_RESULT_CD": "원안가결",
+            "LINK_URL": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_K2R4O0U8J2A6E1J7I4Y1Y3O2Z0P3O6",
+            "PROC_DT": "2024-08-28",
+            "MEMBER_TCNT": 300,
+            "VOTE_TCNT": 288,
+            "YES_TCNT": 288,
+            "NO_TCNT": 0,
+            "BLANK_TCNT": 0
+          },
+          {
+            "BILL_ID": "PRC_M2I4K0R8B2G6B1B7C4B0Y3V4H9Y6D0",
+            "BILL_NO": "2203268",
+            "BILL_NAME": "예금자보호법 일부개정법률안(대안)(정무위원장)",
+            "BILL_KIND_CD": "법률안",
+            "CURR_COMMITTEE": "정무위원회",
+            "PROC_RESULT_CD": "원안가결",
+            "LINK_URL": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_M2I4K0R8B2G6B1B7C4B0Y3V4H9Y6D0",
+            "PROC_DT": "2024-08-28",
+            "MEMBER_TCNT": 300,
+            "VOTE_TCNT": 290,
+            "YES_TCNT": 289,
+            "NO_TCNT": 1,
+            "BLANK_TCNT": 0
+          }
+        ]
+      }
+    ]
+  }
+}

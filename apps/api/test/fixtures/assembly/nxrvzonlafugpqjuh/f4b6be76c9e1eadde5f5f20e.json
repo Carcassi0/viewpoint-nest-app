@@ -1,0 +1,146 @@
+{
+  "service": "nxrvzonlafugpqjuh",
+  "params": { "Type": "json", "pIndex": "1", "pSize": "1000" },
+  "body": {
+    "nxrvzonlafugpqjuh": [
+      {
+        "head": [
+          { "list_total_count": 18 },
+          {
+            "RESULT": { "CODE": "INFO-000", "MESSAGE": "정상 처리되었습니다." }
+          }
+        ]
+      },
+      {
+        "row": [
+          {
+            "HR_DEPT_CD": "9700005",
+            "COMMITTEE_NAME": "국회운영위원회",
+            "CMT_DIV_NM": "상임위원회",
+            "LIMIT_CNT": 28,
+            "CURR_CNT": 28
+          },
+          {
+            "HR_DEPT_CD": "9700006",
+            "COMMITTEE_NAME": "법제사법위원회",
+            "CMT_DIV_NM": "상임위원회",
+            "LIMIT_CNT": 18,
+            "CURR_CNT": 18
+          },
+          {
+            "HR_DEPT_CD": "9700008",
+            "COMMITTEE_NAME": "정무위원회",
+            "CMT_DIV_NM": "상임위원회",
+            "LIMIT_CNT": 24,
+            "CURR_CNT": 24
+          },
+          {
+            "HR_DEPT_CD": "9700590",
+            "COMMITTEE_NAME": "재정경제기획위원회",
+            "CMT_DIV_NM": "상임위원회",
+            "LIMIT_CNT": 26,
+            "CURR_CNT": 22
+          },
+          {
+            "HR_DEPT_CD": "9700512",
+            "COMMITTEE_NAME": "교육위원회",
+            "CMT_DIV_NM": "상임위원회",
+            "LIMIT_CNT": 16,
+            "CURR_CNT": 16
+          },
+          {
+            "HR_DEPT_CD": "9700479",
+            "COMMITTEE_NAME": "과학기술정보방송통신위원회",
+            "CMT_DIV_NM": "상임위원회",
+            "LIMIT_CNT": 20,
+            "CURR_CNT": 19
+          },
+          {
+            "HR_DEPT_CD": "9700409",
+            "COMMITTEE_NAME": "외교통일위원회",
+            "CMT_DIV_NM": "상임위원회",
+            "LIMIT_CNT": 21,
+            "CURR_CNT": 21
+          },
+          {
+            "HR_DEPT_CD": "9700019",
+            "COMMITTEE_NAME": "국방위원회",
+            "CMT_DIV_NM": "상임위원회",
+            "LIMIT_CNT": 17,
+            "CURR_CNT": 17
+          },
+          {
+            "HR_DEPT_CD": "9700480",
+            "COMMITTEE_NAME": "행정안전위원회",
+            "CMT_DIV_NM": "상임위원회",
+            "LIMIT_CNT": 22,
+            "CURR_CNT": 22
+          },
+          {
+            "HR_DEPT_CD": "9700513",
+            "COMMITTEE_NAME": "문화체육관광위원회",
+            "CMT_DIV_NM": "상임위원회",
+            "LIMIT_CNT": 16,
+            "CURR_CNT": 16
+          },
+          {
+            "HR_DEPT_CD": "9700408",
+            "COMMITTEE_NAME": "농림축산식품해양수산위원회",
+            "CMT_DIV_NM": "상임위원회",
+            "LIMIT_CNT": 19,
+            "CURR_CNT": 19
+          },
+          {
+            "HR_DEPT_CD": "9700481",
+            "COMMITTEE_NAME": "산업통상자원중소벤처기업위원회",
+            "CMT_DIV_NM": "상임위원회",
+            "LIMIT_CNT": 24,
+            "CURR_CNT": 24
+          },
+          {
+            "HR_DEPT_CD": "9700341",
+            "COMMITTEE_NAME": "보건복지위원회",
+            "CMT_DIV_NM": "상임위원회",
+            "LIMIT_CNT": 24,
+            "CURR_CNT": 24
+          },
+          {
+            "HR_DEPT_CD": "9700585",
+            "COMMITTEE_NAME": "기후에너지환경노동위원회",
+            "CMT_DIV_NM": "상임위원회",
+            "LIMIT_CNT": 26,
+            "CURR_CNT": 26
+          },
+          {
+            "HR_DEPT_CD": "9700407",
+            "COMMITTEE_NAME": "국토교통위원회",
+            "CMT_DIV_NM": "상임위원회",
+            "LIMIT_CNT": 30,
+            "CURR_CNT": 30
+          },
+          {
+            "HR_DEPT_CD": "9700047",
+            "COMMITTEE_NAME": "정보위원회",
+            "CMT_DIV_NM": "상임위원회",
+            "LIMIT_CNT": 12,
+            "CURR_CNT": 12
+          },
+          {
+            "HR_DEPT_CD": "9700586",
+            "COMMITTEE_NAME": "성평등가족위원회",
+            "CMT_DIV_NM": "상임위원회",
+            "LIMIT_CNT": 17,
+            "CURR_CNT": 17
+          },
+          {
+            "HR_DEPT_CD": "9999999",
+            "COMMITTEE_NAME": "가상 특별위원회",
+            "CMT_DIV_NM": "특별위원회",
+            "LIMIT_CNT": 10,
+            "CURR_CNT": 9
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "service": "BILLINFODETAIL",
+  "params": {
+    "Type": "json",
+    "pIndex": "1",
+    "pSize": "5",
+    "BILL_ID": "ARC_G2E6Z0N9L0U3F1W0L5E7F1V3V5I9K6"
+  },
+  "body": {
+    "RESULT": { "CODE": "INFO-200", "MESSAGE": "해당하는 데이터가 없습니다." }
+  }
+}

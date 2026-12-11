@@ -10,13 +10,22 @@ export const JOBS_EXCHANGE = 'jobs';
 export const EVENTS_EXCHANGE = 'events';
 
 /** 작업 큐와 동시에 처리할 메시지 수(prefetch). worker는 analysis를 뺀 큐를, analysis-worker는 analysis만 듣는다 */
-export const JOB_QUEUES = {
-  ingest: { prefetch: 2 },
-  finalize: { prefetch: 1 },
+/**
+ * prefetch: worker 하나가 동시에 처리할 메시지 수.
+ * consumerTimeoutMs: ack 없이 메시지를 쥐고 있을 수 있는 시간(RabbitMQ 기본 30분). 수집 한 단계는 한 시간을 넘길 수 있다
+ * (22대 의원별 표결 전체 약 8,700회 호출). 선언 인자라 바꾸면 그 큐를 지우고 다시 띄워야 한다.
+ * 작업 큐는 quorum 큐로 선언한다(topology.ts). 큐 종류도 바꿀 수 없어 classic으로 만든 큐는 지우고 다시 만든다.
+ */
+export const JOB_QUEUES: Record<
+  'ingest' | 'finalize' | 'briefing' | 'photos' | 'analysis',
+  { prefetch: number; consumerTimeoutMs?: number }
+> = {
+  ingest: { prefetch: 2, consumerTimeoutMs: 6 * 3_600_000 },
+  finalize: { prefetch: 1, consumerTimeoutMs: 2 * 3_600_000 },
   briefing: { prefetch: 1 },
   photos: { prefetch: 1 },
-  analysis: { prefetch: 1 },
-} as const;
+  analysis: { prefetch: 1, consumerTimeoutMs: 2 * 3_600_000 },
+};
 export type JobQueue = keyof typeof JOB_QUEUES;
 export const ALL_JOB_QUEUES = Object.keys(JOB_QUEUES) as JobQueue[];
 

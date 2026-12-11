@@ -1,0 +1,47 @@
+{
+  "service": "BILLINFODETAIL",
+  "params": {
+    "Type": "json",
+    "pIndex": "1",
+    "pSize": "5",
+    "BILL_ID": "PRC_019AFD9F295041D4BE80DC70D12C91"
+  },
+  "body": {
+    "BILLINFODETAIL": [
+      {
+        "head": [
+          { "list_total_count": 1 },
+          {
+            "RESULT": { "CODE": "INFO-000", "MESSAGE": "정상 처리되었습니다." }
+          }
+        ]
+      },
+      {
+        "row": [
+          {
+            "PPSR": "안상훈의원 등 10인",
+            "PPSR_KIND": "의원",
+            "PPSL_DT": "2026-12-04",
+            "JRCMIT_NM": "None",
+            "JRCMIT_CMMT_DT": null,
+            "JRCMIT_PRSNT_DT": null,
+            "JRCMIT_PROC_DT": null,
+            "JRCMIT_PROC_RSLT": null,
+            "LAW_CMMT_DT": null,
+            "LAW_PRSNT_DT": null,
+            "LAW_PROC_DT": null,
+            "LAW_PROC_RSLT": null,
+            "RGS_PRSNT_DT": null,
+            "RGS_RSLN_DT": null,
+            "RGS_CONF_NM": null,
+            "RGS_CONF_RSLT": null,
+            "GVRN_TRSF_DT": null,
+            "PROM_DT": null,
+            "PROM_NO": null,
+            "PROM_LAW_NM": null
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -3,14 +3,7 @@
  * api(AppModule: 오케스트레이터·관리자 API)와 worker(WorkerModule)를 따로 띄운다.
  * 단계 처리기는 테스트용(@JobStep)이고, 재시도 지연은 짧게(300ms) 둔다.
  */
-import {
-  PostgreSqlContainer,
-  type StartedPostgreSqlContainer,
-} from '@testcontainers/postgresql';
-import {
-  RabbitMQContainer,
-  type StartedRabbitMQContainer,
-} from '@testcontainers/rabbitmq';
+import type { StartedRabbitMQContainer } from '@testcontainers/rabbitmq';
 import { AmqpConnection } from '@golevelup/nestjs-rabbitmq';
 import {
   Injectable,
@@ -20,9 +13,8 @@ import {
 } from '@nestjs/common';
 import { Test } from '@nestjs/testing';
 import amqplib from 'amqplib';
-import { readdirSync } from 'node:fs';
-import { resolve } from 'node:path';
 import request from 'supertest';
+import { startStack, waitFor } from './stack.e2e-helper.js';
 import { DataSource, type FindOptionsWhere } from 'typeorm';
 import { AdminUsersService } from '../src/admin/admin-users.service.js';
 import {
@@ -30,7 +22,6 @@ import {
   JobRun,
   PipelineRun,
 } from '../src/database/entities/index.js';
-import { typeOrmOptions } from '../src/database/typeorm.options.js';
 import {
   type JobContext,
   JobStep,
@@ -117,7 +108,7 @@ const PIPELINES: PipelineDefinitions = {
 
 // ---------- 환경 ----------
 
-let pg: StartedPostgreSqlContainer;
+let stack: Awaited<ReturnType<typeof startStack>>;
 let mq: StartedRabbitMQContainer;
 let api: INestApplication;
 let worker: INestApplicationContext;
@@ -145,19 +136,6 @@ async function startWorker() {
   return ctx;
 }
 
-async function waitFor<T>(
-  fn: () => Promise<T | null | undefined | false>,
-  ms = 20_000,
-): Promise<T> {
-  const end = Date.now() + ms;
-  for (;;) {
-    const v = await fn();
-    if (v) return v;
-    if (Date.now() > end) throw new Error('기다리다 시간이 지났어요');
-    await new Promise((r) => setTimeout(r, 100));
-  }
-}
-
 const runStatus = (id: string, ...status: PipelineRun['status'][]) =>
   waitFor(async () => {
     const r = await db.getRepository(PipelineRun).findOneBy({ id });
@@ -180,33 +158,8 @@ const queueDepth = async (queue: string) => {
 const auth = (role: string) => ({ authorization: `Bearer ${tokens[role]}` });
 
 beforeAll(async () => {
-  [pg, mq] = await Promise.all([
-    new PostgreSqlContainer('postgres:17').start(),
-    new RabbitMQContainer('rabbitmq:4-management').start(),
-  ]);
-  Object.assign(process.env, {
-    DATABASE_URL: pg.getConnectionUri(),
-    RABBITMQ_URL: mq.getAmqpUrl(),
-    JOB_RETRY_DELAYS: '300ms,300ms,300ms',
-    JWT_SECRET: 'e2e-secret-e2e-secret-e2e-secret-e2e-secret',
-  });
-
-  // 마이그레이션 (src의 .ts를 그대로)
-  const dir = resolve(import.meta.dirname, '../src/database/migrations');
-  const migrations = await Promise.all(
-    readdirSync(dir)
-      .filter((f) => f.endsWith('.ts'))
-      .map(
-        async (f) =>
-          Object.values(await import(`${dir}/${f}`))[0] as new () => unknown,
-      ),
-  );
-  db = new DataSource({
-    ...typeOrmOptions(pg.getConnectionUri()),
-    migrations: migrations as never,
-  });
-  await db.initialize();
-  await db.runMigrations();
+  stack = await startStack();
+  ({ db, mq } = stack);
 
   const { AppModule } = await import('../src/app.module.js');
   const ref = await Test.createTestingModule({ imports: [AppModule] })
@@ -250,8 +203,7 @@ afterAll(async () => {
   await tap?.close().catch(() => {});
   await worker?.close().catch(() => {});
   await api?.close().catch(() => {});
-  await db?.destroy().catch(() => {});
-  await Promise.all([pg?.stop(), mq?.stop()]);
+  await stack?.stop();
 });
 
 beforeEach(() => {

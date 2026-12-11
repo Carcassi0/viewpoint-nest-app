@@ -1,0 +1,47 @@
+{
+  "service": "BILLINFODETAIL",
+  "params": {
+    "Type": "json",
+    "pIndex": "1",
+    "pSize": "5",
+    "BILL_ID": "PRC_W2J4G0R7Q1P8Q1G7B4C4K3G4A7L7V6"
+  },
+  "body": {
+    "BILLINFODETAIL": [
+      {
+        "head": [
+          { "list_total_count": 1 },
+          {
+            "RESULT": { "CODE": "INFO-000", "MESSAGE": "정상 처리되었습니다." }
+          }
+        ]
+      },
+      {
+        "row": [
+          {
+            "PPSR": "행정안전위원장",
+            "PPSR_KIND": "위원장",
+            "PPSL_DT": "2024-07-31",
+            "JRCMIT_NM": "행정안전위원회",
+            "JRCMIT_CMMT_DT": null,
+            "JRCMIT_PRSNT_DT": "2024-07-18",
+            "JRCMIT_PROC_DT": "2024-07-18",
+            "JRCMIT_PROC_RSLT": "대안가결",
+            "LAW_CMMT_DT": "2024-07-18",
+            "LAW_PRSNT_DT": "2024-07-24",
+            "LAW_PROC_DT": "2024-07-31",
+            "LAW_PROC_RSLT": "수정가결",
+            "RGS_PRSNT_DT": "2024-08-01",
+            "RGS_RSLN_DT": "2024-08-02",
+            "RGS_CONF_NM": "제416회 국회(임시회) 제2차 본회의",
+            "RGS_CONF_RSLT": "원안가결",
+            "GVRN_TRSF_DT": "2024-08-05",
+            "PROM_DT": null,
+            "PROM_NO": null,
+            "PROM_LAW_NM": null
+          }
+        ]
+      }
+    ]
+  }
+}

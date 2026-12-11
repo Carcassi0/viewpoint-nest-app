@@ -1,0 +1,47 @@
+{
+  "service": "BILLINFODETAIL",
+  "params": {
+    "Type": "json",
+    "pIndex": "1",
+    "pSize": "5",
+    "BILL_ID": "PRC_A2T4Y0W6A1H3Y1W6O2T4E3D0L1I1M5"
+  },
+  "body": {
+    "BILLINFODETAIL": [
+      {
+        "head": [
+          { "list_total_count": 1 },
+          {
+            "RESULT": { "CODE": "INFO-000", "MESSAGE": "정상 처리되었습니다." }
+          }
+        ]
+      },
+      {
+        "row": [
+          {
+            "PPSR": "한준호의원 외 169인",
+            "PPSR_KIND": "의원",
+            "PPSL_DT": "2024-06-13",
+            "JRCMIT_NM": "과학기술정보방송통신위원회",
+            "JRCMIT_CMMT_DT": "2024-06-13",
+            "JRCMIT_PRSNT_DT": "2024-06-14",
+            "JRCMIT_PROC_DT": "2024-06-18",
+            "JRCMIT_PROC_RSLT": "원안가결",
+            "LAW_CMMT_DT": "2024-06-18",
+            "LAW_PRSNT_DT": "2024-06-25",
+            "LAW_PROC_DT": "2024-06-25",
+            "LAW_PROC_RSLT": "원안가결",
+            "RGS_PRSNT_DT": "2024-07-25",
+            "RGS_RSLN_DT": "2024-07-26",
+            "RGS_CONF_NM": "제416회 국회(임시회) 제1차 본회의",
+            "RGS_CONF_RSLT": "원안가결",
+            "GVRN_TRSF_DT": "2024-07-30",
+            "PROM_DT": null,
+            "PROM_NO": null,
+            "PROM_LAW_NM": null
+          }
+        ]
+      }
+    ]
+  }
+}

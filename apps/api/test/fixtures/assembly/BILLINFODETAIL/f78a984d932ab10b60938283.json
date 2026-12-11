@@ -1,0 +1,47 @@
+{
+  "service": "BILLINFODETAIL",
+  "params": {
+    "Type": "json",
+    "pIndex": "1",
+    "pSize": "5",
+    "BILL_ID": "PRC_B2U4G0H7Y1F7C1X7H3D1A3O8J9V2Q2"
+  },
+  "body": {
+    "BILLINFODETAIL": [
+      {
+        "head": [
+          { "list_total_count": 1 },
+          {
+            "RESULT": { "CODE": "INFO-000", "MESSAGE": "정상 처리되었습니다." }
+          }
+        ]
+      },
+      {
+        "row": [
+          {
+            "PPSR": "환경노동위원장",
+            "PPSR_KIND": "위원장",
+            "PPSL_DT": "2024-07-31",
+            "JRCMIT_NM": "환경노동위원회",
+            "JRCMIT_CMMT_DT": null,
+            "JRCMIT_PRSNT_DT": "2024-07-22",
+            "JRCMIT_PROC_DT": "2024-07-22",
+            "JRCMIT_PROC_RSLT": "대안가결",
+            "LAW_CMMT_DT": "2024-07-22",
+            "LAW_PRSNT_DT": "2024-07-24",
+            "LAW_PROC_DT": "2024-07-31",
+            "LAW_PROC_RSLT": "원안가결",
+            "RGS_PRSNT_DT": "2024-08-02",
+            "RGS_RSLN_DT": "2024-08-05",
+            "RGS_CONF_NM": "제417회 국회(임시회) 제1차 본회의",
+            "RGS_CONF_RSLT": "원안가결",
+            "GVRN_TRSF_DT": "2024-08-05",
+            "PROM_DT": null,
+            "PROM_NO": null,
+            "PROM_LAW_NM": null
+          }
+        ]
+      }
+    ]
+  }
+}

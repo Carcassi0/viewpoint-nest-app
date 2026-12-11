@@ -1,0 +1,12 @@
+{
+  "service": "BPMBILLSUMMARY",
+  "params": {
+    "Type": "json",
+    "pIndex": "1",
+    "pSize": "5",
+    "BILL_NO": "2221039"
+  },
+  "body": {
+    "RESULT": { "CODE": "INFO-200", "MESSAGE": "해당하는 데이터가 없습니다." }
+  }
+}

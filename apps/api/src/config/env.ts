@@ -42,6 +42,17 @@ export const envSchema = z.object({
     .refine((s) => Buffer.byteLength(s) >= 32, '32바이트 이상이어야 해요'),
   /** 작업 재시도 지연. 개수가 재시도 횟수다(시도는 개수 + 1번). 큐 TTL이라 바꾸면 재시도 큐를 지우고 다시 만들어야 한다 */
   JOB_RETRY_DELAYS: durations.prefault('30s,2m,10m'),
+  /** 열린국회정보 인증키. 수집(worker)에서만 필요하다(재생 모드에서는 필요 없음) */
+  ASSEMBLY_API_KEY: z.string().optional(),
+  /**
+   * 열린국회정보 응답 녹화·재생 (수집 비교·테스트용). `record:<폴더>` 또는 `replay:<폴더>`. 비우면 실제 API만
+   */
+  ASSEMBLY_API_FIXTURES: z
+    .string()
+    .regex(/^(record|replay):.+/, 'record:<폴더> 또는 replay:<폴더>')
+    .optional(),
+  /** 수집 뒤 사진을 미리 받아 둘 api 주소 (worker → api). 비우면 미리 받지 않는다 */
+  API_INTERNAL_URL: z.url({ protocol: /^https?$/ }).optional(),
 });
 
 export type Env = z.infer<typeof envSchema>;

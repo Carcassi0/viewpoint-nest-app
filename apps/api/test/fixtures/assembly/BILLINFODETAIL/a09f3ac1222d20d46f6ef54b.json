@@ -1,0 +1,47 @@
+{
+  "service": "BILLINFODETAIL",
+  "params": {
+    "Type": "json",
+    "pIndex": "1",
+    "pSize": "5",
+    "BILL_ID": "PRC_050B7A1C29E849FB87C11C0DEBF43A"
+  },
+  "body": {
+    "BILLINFODETAIL": [
+      {
+        "head": [
+          { "list_total_count": 1 },
+          {
+            "RESULT": { "CODE": "INFO-000", "MESSAGE": "정상 처리되었습니다." }
+          }
+        ]
+      },
+      {
+        "row": [
+          {
+            "PPSR": "이주희의원 등 20인",
+            "PPSR_KIND": "의원",
+            "PPSL_DT": "2026-12-03",
+            "JRCMIT_NM": "과학기술정보방송통신위원회",
+            "JRCMIT_CMMT_DT": "2026-12-04",
+            "JRCMIT_PRSNT_DT": null,
+            "JRCMIT_PROC_DT": null,
+            "JRCMIT_PROC_RSLT": null,
+            "LAW_CMMT_DT": null,
+            "LAW_PRSNT_DT": null,
+            "LAW_PROC_DT": null,
+            "LAW_PROC_RSLT": null,
+            "RGS_PRSNT_DT": null,
+            "RGS_RSLN_DT": null,
+            "RGS_CONF_NM": null,
+            "RGS_CONF_RSLT": null,
+            "GVRN_TRSF_DT": null,
+            "PROM_DT": null,
+            "PROM_NO": null,
+            "PROM_LAW_NM": null
+          }
+        ]
+      }
+    ]
+  }
+}

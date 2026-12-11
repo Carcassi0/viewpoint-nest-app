@@ -1,0 +1,47 @@
+{
+  "service": "BILLINFODETAIL",
+  "params": {
+    "Type": "json",
+    "pIndex": "1",
+    "pSize": "5",
+    "BILL_ID": "PRC_W2N4M0L8E0A2F1D3M4Z9T1M2W7E8L2"
+  },
+  "body": {
+    "BILLINFODETAIL": [
+      {
+        "head": [
+          { "list_total_count": 1 },
+          {
+            "RESULT": { "CODE": "INFO-000", "MESSAGE": "정상 처리되었습니다." }
+          }
+        ]
+      },
+      {
+        "row": [
+          {
+            "PPSR": "박성준의원 등 170인",
+            "PPSR_KIND": "의원",
+            "PPSL_DT": "2024-08-02",
+            "JRCMIT_NM": "본회의",
+            "JRCMIT_CMMT_DT": null,
+            "JRCMIT_PRSNT_DT": null,
+            "JRCMIT_PROC_DT": null,
+            "JRCMIT_PROC_RSLT": "None",
+            "LAW_CMMT_DT": null,
+            "LAW_PRSNT_DT": null,
+            "LAW_PROC_DT": null,
+            "LAW_PROC_RSLT": null,
+            "RGS_PRSNT_DT": "2024-08-02",
+            "RGS_RSLN_DT": "2024-08-02",
+            "RGS_CONF_NM": "제416회 국회(임시회) 제2차 본회의",
+            "RGS_CONF_RSLT": "원안가결",
+            "GVRN_TRSF_DT": null,
+            "PROM_DT": null,
+            "PROM_NO": null,
+            "PROM_LAW_NM": null
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -55,3 +55,9 @@ When a task says how to test, follow it. When it says nothing, cover the behavio
 - 파이프라인 단계 차례는 `src/jobs/pipelines.ts`. worker는 `npm run start:worker`(`WORKER_QUEUES`).
 - 관리자 컨트롤러는 `@AdminRoute()` + 핸들러마다 `@Can(AdminPolicy, '…')`. 응답 캐시에서 빠진다.
 - 작업 e2e(`test/jobs.e2e-spec.ts`)는 Docker가 필요하다(Testcontainers).
+
+### 수집 (`src/ingest`)
+
+- 기존 `reference/legacy-app/ingest/steps/*`를 옮긴 것이다. 동작을 바꾸면 `npm run ingest:parity`(루트)로 기존 ingest와 같은 DB가 되는지 다시 확인한다.
+- 열린국회정보 호출은 `AssemblyApi`로만 한다(직접 fetch하지 않는다): 녹화·재생(`ASSEMBLY_API_FIXTURES`)이 그 계층에서 된다.
+- 단계 하나를 브로커 없이 돌리려면 `npm run step -- <단계> '<JSON 인자>'`.

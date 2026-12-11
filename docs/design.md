@@ -69,7 +69,7 @@ viewpoint-nest-app/
 ### 사진 중개
 - 국회 이미지 서버는 브라우저 User-Agent가 없으면 400, 연결에 20초 가까이 걸릴 때가 있다.
 - `GET /members/:monaCd/photo`: UA를 붙여 원본을 받고 sharp로 폭 480px WebP로 줄여 응답. 메모리 LRU 캐시 + `Cache-Control`·`ETag`.
-- worker의 `photos.warm`이 수집 뒤 캐시를 미리 채운다. `members.photo`는 기존 값(`/member-photos/{id}.webp`)을 그대로 두고,
+- worker의 `photos.sync`가 원본 주소를 갱신하고, `API_INTERNAL_URL`이 있으면 바뀐 사진을 api에 요청해 캐시를 미리 채운다(6단계). `members.photo`는 기존 값(`/member-photos/{id}.webp`)을 그대로 두고,
   web이 그 주소를 API 사진 중개로 rewrite한다(4단계 결과 참고).
 
 ### 3단계 결과 (2026-12-09)
@@ -97,7 +97,7 @@ viewpoint-nest-app/
   prefetch: ingest 2, finalize·analysis 1.
 - **이벤트**: exchange `events`: `job.completed`, `job.failed`, `pipeline.completed`.
 - **오케스트레이터**: 이전 단계 완료 이벤트를 받아 다음 단계를 발행. 실패하면 멈추고, 관리자가 실패 단계부터 재개.
-  - daily: base → roll-calls → votes → bill-details → committees → committee-bill-details → finalize → photos.warm
+  - daily: base → roll-calls → votes → bill-details → committees → committee-bill-details → finalize → photos.sync
   - weekly: links → analysis(export → Rscript → ideal-points 적재) → briefing.data → briefing.draft
 - **멱등성**: `pipeline_runs(pipeline, run_key)` unique(예: `daily:2026-12-09`). 소비자는 `job_runs.status`로 끝난 메시지를 무시.
 - **스케줄러**: api의 `@nestjs/schedule` Cron은 파이프라인 생성만 한다.
@@ -131,7 +131,31 @@ viewpoint-nest-app/
 - **테스트**: `test/jobs.e2e-spec.ts`가 Testcontainers로 새 PostgreSQL·RabbitMQ를 띄워 마이그레이션 후 api·worker를 따로 올린다.
   연쇄 실행·일시 실패 재시도, 재시도 소진 → DLQ·파이프라인 실패 → 관리자 재시도로 완료, 재시도 없는 실패, 중복 배달, worker 연결 끊김 뒤 재배달과 늦은 결과 무시,
   트랜잭션 롤백 시 메시지 없음, 인증(401)·역할(403)·비활성 계정, 브리핑 공개 검사(422)·공개 후 캐시·이벤트.
-- 남은 것: `photos.warm`은 사진 캐시가 api 메모리에 있어 worker에서 데우면 소용없다 → 6단계에서 api 쪽에서 돌리거나 HTTP로 데운다.
+- 남은 것이던 사진 미리 받기는 6단계에서 `photos.sync`가 api에 HTTP로 요청하는 방식으로 정리했다.
+
+### 6단계 결과 (2026-12-11)
+- **수집 단계**(`apps/api/src/ingest`): 기존 `ingest/steps/*`를 `@JobStep` provider 9개로 옮겼다.
+  `ingest.base`·`roll-calls`·`votes`·`bill-details`·`committees`·`committee-bill-details`·`links`, `finalize.refresh`, `photos.sync`.
+  인자는 파이프라인 params(`{ ages?, limit?, force? }`, zod 검사·잘못되면 재시도 없이 실패). ages 기본: base는 20~22대, 나머지는 지금 대수(22).
+  당적 이력·로고 파일은 `apps/api/data/party`로 복사했다.
+- **TypeORM**: upsert는 `Repository.upsert`·`InsertQueryBuilder.orUpdate`, 정당 배정은 상관 서브쿼리 `UpdateQueryBuilder`.
+  기존 `coalesce(excluded.proposer, bills.proposer)`는 같은 트랜잭션에서 기존 값을 읽어 채운다. `REFRESH MATERIALIZED VIEW`만 TypeORM API가 없어 `query()`로 쓴다.
+  기존 `UPDATE … FROM`은 겹치는 당적 구간에서 아무 행이나 골랐다. 새 쪽은 늦게 시작한 구간을 고른다(지금 데이터에는 겹침 없음).
+- **열린국회정보 클라이언트**(`AssemblyApi`): 기존 규칙(브라우저 UA, 요청 간격 예약, ERROR-500·600과 연결 오류만 4번까지 재시도, keep-alive·긴 연결 제한).
+  응답 계층을 바꿔 끼울 수 있다: `ASSEMBLY_API_FIXTURES=record:<폴더>`(녹화) / `replay:<폴더>`(재생, 녹화에 없는 요청은 재시도 없이 실패).
+- **큐**: 작업 큐 5개를 quorum 큐로 바꿨다. 한 단계가 한 시간을 넘길 수 있어(22대 의원별 표결 전체 약 8,700회 호출) 큐마다 `x-consumer-timeout`을 둔다
+  (ingest 6시간, finalize·analysis 2시간). classic 큐는 이 인자를 거부한다. 큐 종류는 바꿀 수 없어 기존 큐는 지우고 다시 만들었다.
+- **사진**: `photos.sync`는 원본 주소(`photo_url`)와 화면 주소만 갱신하고, `API_INTERNAL_URL`이 있으면 바뀐 사진을 api에 요청해 메모리 캐시를 채운다.
+- **단계 CLI**: `npm run step -w @viewpoint/api -- ingest.votes '{"ages":[22],"limit":50}'`(브로커 없이 바로 실행, job_runs에 남기지 않음).
+- **수집 비교**(`tools/ingest-parity`, `npm run ingest:parity`): 같은 녹화 응답으로 기존 ingest(사본 `.legacy-ingest/`, undici를 재생용으로 바꿔 끼움)와
+  새 단계를 빈 DB 두 개(5434의 `viewpoint_ingest_legacy`·`_nest`)에서 각각 두 번 돌리고(두 번째는 limit 두 배로 이어 받기),
+  public 스키마의 테이블·materialized view 30개를 행 묶음으로 비교한다. **결과: 30개 모두 같음**
+  (22대 표결 150건 중 120건의 의원별 표 36,000행, 의안 상세 120건, 위원회 17곳·의안 203건, 의원 321명, 지표 뷰 5개).
+  - 녹화는 실제 API 키 없이 기준 DB(`viewpoint_ref`)에서 만든다(`synthesize.mts`): 같은 입력을 주는 것이 목적이라 두 구현이 읽는 필드만 갖춘다.
+    같은 의안 두 번, 현직 목록에만 있는 의원, `'None'` 값, 상임위원회가 아닌 위원회, 두 목록에 다 있는 의안을 일부러 넣었다.
+  - 실제 응답으로 비교하려면 `--record`(ASSEMBLY_API_KEY 필요): 새 단계로 실제 API를 녹화한 뒤 같은 비교를 돈다. **아직 돌리지 않았다(키 없음).**
+- **테스트**: 단위(클라이언트 페이지·재시도·녹화 경로 규칙, 값 다듬기, 링크), e2e `test/ingest.e2e-spec.ts`(Testcontainers + 커밋한 작은 녹화
+  `test/fixtures/assembly`): daily 파이프라인을 관리자 API로 시작해 8단계가 끝까지 돌고, 다시 돌려도 같은 DB, 녹화에 없는 요청은 재시도 없이 파이프라인 실패.
 
 ## 5. 프론트 변경 (apps/web 사본만)
 

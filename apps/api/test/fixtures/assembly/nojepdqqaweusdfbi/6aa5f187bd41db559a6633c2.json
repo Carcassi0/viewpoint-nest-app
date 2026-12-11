@@ -1,0 +1,3026 @@
+{
+  "service": "nojepdqqaweusdfbi",
+  "params": {
+    "Type": "json",
+    "pIndex": "1",
+    "pSize": "1000",
+    "AGE": "22",
+    "BILL_ID": "PRC_K2R4O0U8J2A6E1J7I4Y1Y3O2Z0P3O6"
+  },
+  "body": {
+    "nojepdqqaweusdfbi": [
+      {
+        "head": [
+          { "list_total_count": 300 },
+          {
+            "RESULT": { "CODE": "INFO-000", "MESSAGE": "정상 처리되었습니다." }
+          }
+        ]
+      },
+      {
+        "row": [
+          {
+            "MONA_CD": "04T3751T",
+            "HG_NM": "남인순",
+            "HJ_NM": "南仁順",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "0698755I",
+            "HG_NM": "이해민",
+            "HJ_NM": "李海珉",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "조국혁신당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "0R68099X",
+            "HG_NM": "이수진",
+            "HJ_NM": "李壽珍",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "0VU8517U",
+            "HG_NM": "황희",
+            "HJ_NM": "黃熙",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "0YT3774N",
+            "HG_NM": "황운하",
+            "HJ_NM": "黃雲夏",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "조국혁신당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "1A82234K",
+            "HG_NM": "박은정",
+            "HJ_NM": "朴恩貞",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "조국혁신당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "1JI2689F",
+            "HG_NM": "박용갑",
+            "HJ_NM": "朴龍甲",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "1S05899F",
+            "HG_NM": "채현일",
+            "HJ_NM": "蔡鉉一",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "1SR94244",
+            "HG_NM": "김소희",
+            "HJ_NM": "金素熙",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "1WE5693J",
+            "HG_NM": "김태년",
+            "HJ_NM": "金太年",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "1Y73132H",
+            "HG_NM": "김상훈",
+            "HJ_NM": "金相勳",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "2385336L",
+            "HG_NM": "정청래",
+            "HJ_NM": "鄭淸來",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "25G2571T",
+            "HG_NM": "전현희",
+            "HJ_NM": "全賢姬",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "2NV6751W",
+            "HG_NM": "장철민",
+            "HJ_NM": "張喆敏",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "2S73768V",
+            "HG_NM": "이훈기",
+            "HJ_NM": "李勳基",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "3249208I",
+            "HG_NM": "송옥주",
+            "HJ_NM": "宋玉珠",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "3BC6890E",
+            "HG_NM": "김미애",
+            "HJ_NM": "金美愛",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "3C23171A",
+            "HG_NM": "진성준",
+            "HJ_NM": "陳聲準",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "3CC88975",
+            "HG_NM": "김기표",
+            "HJ_NM": "金起杓",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "3LP22204",
+            "HG_NM": "이재강",
+            "HJ_NM": "李在康",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "3NI5978A",
+            "HG_NM": "조지연",
+            "HJ_NM": "趙志娟",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "3OQ8273H",
+            "HG_NM": "양문석",
+            "HJ_NM": "梁文錫",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "3TP65086",
+            "HG_NM": "윤종오",
+            "HJ_NM": "尹鍾五",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "진보당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "3UI95829",
+            "HG_NM": "김우영",
+            "HJ_NM": "金宇榮",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "3ZR4438W",
+            "HG_NM": "이인영",
+            "HJ_NM": "李仁榮",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "4019850M",
+            "HG_NM": "박정",
+            "HJ_NM": "朴釘",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "42K7317Y",
+            "HG_NM": "강승규",
+            "HJ_NM": "姜升圭",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "43Q3892U",
+            "HG_NM": "박희승",
+            "HJ_NM": "朴熙承",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "4L695580",
+            "HG_NM": "김원이",
+            "HJ_NM": "金元二",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "4T026790",
+            "HG_NM": "임오경",
+            "HJ_NM": "林五卿",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "4U29186R",
+            "HG_NM": "문진석",
+            "HJ_NM": "文振碩",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "4X525582",
+            "HG_NM": "배현진",
+            "HJ_NM": "裵賢鎭",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "51A45980",
+            "HG_NM": "서미화",
+            "HJ_NM": "徐美和",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "5762459L",
+            "HG_NM": "이정헌",
+            "HJ_NM": "李政憲",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "5765663F",
+            "HG_NM": "김영진",
+            "HJ_NM": "金榮鎭",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "57B28032",
+            "HG_NM": "김재섭",
+            "HJ_NM": "金宰燮",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "5K93695T",
+            "HG_NM": "김승수",
+            "HJ_NM": "金承洙",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "5KV82250",
+            "HG_NM": "조경태",
+            "HJ_NM": "趙慶泰",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "5KV96424",
+            "HG_NM": "강준현",
+            "HJ_NM": "康準鉉",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "5MD4184K",
+            "HG_NM": "홍기원",
+            "HJ_NM": "洪起元",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "5N65159P",
+            "HG_NM": "김윤",
+            "HJ_NM": "金輪",
+            "RESULT_VOTE_MOD": "불참",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "5TQ6306B",
+            "HG_NM": "박수현",
+            "HJ_NM": "朴洙賢",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "68P7228G",
+            "HG_NM": "진선미",
+            "HJ_NM": "陳善美",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "6AU2417B",
+            "HG_NM": "박주민",
+            "HJ_NM": "朴柱民",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "6EN68926",
+            "HG_NM": "송언석",
+            "HJ_NM": "宋彦錫",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "6I88973D",
+            "HG_NM": "부승찬",
+            "HJ_NM": "夫勝粲",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "6K79158C",
+            "HG_NM": "이용우",
+            "HJ_NM": "李庸宇",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "6RD62559",
+            "HG_NM": "박정하",
+            "HJ_NM": "朴正河",
+            "RESULT_VOTE_MOD": "불참",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "6U243644",
+            "HG_NM": "박형수",
+            "HJ_NM": "朴亨修",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "6VC83722",
+            "HG_NM": "김현정",
+            "HJ_NM": "金鉉正",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "6WK3815W",
+            "HG_NM": "김태선",
+            "HJ_NM": "金台善",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "7469929V",
+            "HG_NM": "구자근",
+            "HJ_NM": "具滋根",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "7BM2933Y",
+            "HG_NM": "김영호",
+            "HJ_NM": "金映豪",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "7GW5372Y",
+            "HG_NM": "김선민",
+            "HJ_NM": "金宣旼",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "조국혁신당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "7R156073",
+            "HG_NM": "박범계",
+            "HJ_NM": "朴範界",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "7XY7109I",
+            "HG_NM": "성일종",
+            "HJ_NM": "成一鍾",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "7YC6702R",
+            "HG_NM": "이건태",
+            "HJ_NM": "李建泰",
+            "RESULT_VOTE_MOD": "불참",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "7YL9580G",
+            "HG_NM": "김현",
+            "HJ_NM": "金玄",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "80C5885Z",
+            "HG_NM": "서왕진",
+            "HJ_NM": "徐旺鎭",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "조국혁신당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "8348421R",
+            "HG_NM": "엄태영",
+            "HJ_NM": "嚴泰永",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "86R9476S",
+            "HG_NM": "김문수",
+            "HJ_NM": "金文洙",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "88O1334C",
+            "HG_NM": "김성회",
+            "HJ_NM": "金城會",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "8A05621B",
+            "HG_NM": "김준형",
+            "HJ_NM": "金峻亨",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "조국혁신당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "8BF5855P",
+            "HG_NM": "박지원",
+            "HJ_NM": "朴智元",
+            "RESULT_VOTE_MOD": "불참",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "8FB1535Y",
+            "HG_NM": "어기구",
+            "HJ_NM": "魚基龜",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "8JG4358H",
+            "HG_NM": "한민수",
+            "HJ_NM": "韓玟洙",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "8L52480G",
+            "HG_NM": "이상휘",
+            "HJ_NM": "李相輝",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "8O34202I",
+            "HG_NM": "김영환",
+            "HJ_NM": "金永煥",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "8P37634C",
+            "HG_NM": "강득구",
+            "HJ_NM": "姜得求",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "8Q88373R",
+            "HG_NM": "김병기",
+            "HJ_NM": "金炳基",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "무소속",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "8SV6917G",
+            "HG_NM": "주호영",
+            "HJ_NM": "朱豪英",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "8TU8443O",
+            "HG_NM": "조계원",
+            "HJ_NM": "趙啓垣",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "8UC4779G",
+            "HG_NM": "우재준",
+            "HJ_NM": "禹在埈",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "8X15119P",
+            "HG_NM": "윤한홍",
+            "HJ_NM": "尹漢洪",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "8XE7026P",
+            "HG_NM": "정연욱",
+            "HJ_NM": "鄭然旭",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "95J3282H",
+            "HG_NM": "이광희",
+            "HJ_NM": "李廣熙",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "9901388T",
+            "HG_NM": "강명구",
+            "HJ_NM": "姜明求",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "9D939735",
+            "HG_NM": "김성원",
+            "HJ_NM": "金成願",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "9HE7226N",
+            "HG_NM": "정진욱",
+            "HJ_NM": "丁秦旭",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "9JF4562W",
+            "HG_NM": "이용선",
+            "HJ_NM": "李庸瑄",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "9LD2641Q",
+            "HG_NM": "김정호",
+            "HJ_NM": "金禎鎬",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "9VR65006",
+            "HG_NM": "윤영석",
+            "HJ_NM": "尹永碩",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "9YO73104",
+            "HG_NM": "전재수",
+            "HJ_NM": "田載秀",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "A0P4646G",
+            "HG_NM": "최형두",
+            "HJ_NM": "崔炯斗",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "A494529E",
+            "HG_NM": "천준호",
+            "HJ_NM": "千俊鎬",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "AEJ19639",
+            "HG_NM": "박정훈",
+            "HJ_NM": "朴庭勳",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "AEO5706C",
+            "HG_NM": "이강일",
+            "HJ_NM": "李康一",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "AFH96856",
+            "HG_NM": "신영대",
+            "HJ_NM": "申榮大",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "ANS8383S",
+            "HG_NM": "김대식",
+            "HJ_NM": "金大植",
+            "RESULT_VOTE_MOD": "불참",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "ARP89147",
+            "HG_NM": "정동영",
+            "HJ_NM": "鄭東泳",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "ATB59635",
+            "HG_NM": "김승원",
+            "HJ_NM": "金勝源",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "B7789327",
+            "HG_NM": "인요한",
+            "HJ_NM": "印曜翰",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "B7D7534L",
+            "HG_NM": "김영배",
+            "HJ_NM": "金永培",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "BCQ55105",
+            "HG_NM": "한준호",
+            "HJ_NM": "韓俊鎬",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "BNV6535N",
+            "HG_NM": "정혜경",
+            "HJ_NM": "鄭惠경",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "진보당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "BRU2690F",
+            "HG_NM": "오세희",
+            "HJ_NM": "吳世姬",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "BT62420K",
+            "HG_NM": "박찬대",
+            "HJ_NM": "朴贊大",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "C7E79345",
+            "HG_NM": "권칠승",
+            "HJ_NM": "權七勝",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "CAA7713A",
+            "HG_NM": "백종헌",
+            "HJ_NM": "白宗憲",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "CCU1009B",
+            "HG_NM": "이해식",
+            "HJ_NM": "李海植",
+            "RESULT_VOTE_MOD": "불참",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "CGW7415Z",
+            "HG_NM": "정성국",
+            "HJ_NM": "鄭聖國",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "CIZ8557P",
+            "HG_NM": "장종태",
+            "HJ_NM": "張鐘泰",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "CK143054",
+            "HG_NM": "양부남",
+            "HJ_NM": "楊富男",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "CNW5754J",
+            "HG_NM": "송석준",
+            "HJ_NM": "宋錫俊",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "CNZ51556",
+            "HG_NM": "김예지",
+            "HJ_NM": "金睿智",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "CST4991F",
+            "HG_NM": "임광현",
+            "HJ_NM": "林光鉉",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "D6U6678O",
+            "HG_NM": "김주영",
+            "HJ_NM": "金周暎",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "D9I3309M",
+            "HG_NM": "문대림",
+            "HJ_NM": "文大林",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "DAV7257X",
+            "HG_NM": "이원택",
+            "HJ_NM": "李源澤",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "DAY6557K",
+            "HG_NM": "정동만",
+            "HJ_NM": "鄭東萬",
+            "RESULT_VOTE_MOD": "불참",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "DMP1439I",
+            "HG_NM": "김재원",
+            "HJ_NM": "金載原",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "조국혁신당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "DWK26447",
+            "HG_NM": "이인선",
+            "HJ_NM": "李仁善",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "E1J8836Y",
+            "HG_NM": "김정재",
+            "HJ_NM": "金汀才",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "E2B3753X",
+            "HG_NM": "박해철",
+            "HJ_NM": "朴海澈",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "EB16073M",
+            "HG_NM": "안도걸",
+            "HJ_NM": "安道杰",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "EBH1101V",
+            "HG_NM": "이연희",
+            "HJ_NM": "李蓮喜",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "EFU76868",
+            "HG_NM": "권향엽",
+            "HJ_NM": "權香葉",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "EH27538E",
+            "HG_NM": "임이자",
+            "HJ_NM": "林利子",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "EMH4976E",
+            "HG_NM": "박지혜",
+            "HJ_NM": "朴智慧",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "EPI69383",
+            "HG_NM": "김용태",
+            "HJ_NM": "金龍泰",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "EVH1507C",
+            "HG_NM": "이헌승",
+            "HJ_NM": "李憲昇",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "FH777496",
+            "HG_NM": "임호선",
+            "HJ_NM": "林昊宣",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "FIE6569O",
+            "HG_NM": "곽상언",
+            "HJ_NM": "郭相彦",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "FJK3396E",
+            "HG_NM": "맹성규",
+            "HJ_NM": "孟聖奎",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "FOK3459D",
+            "HG_NM": "서삼석",
+            "HJ_NM": "徐參錫",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "FU53642G",
+            "HG_NM": "허영",
+            "HJ_NM": "許榮",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "FU87526G",
+            "HG_NM": "박수영",
+            "HJ_NM": "朴洙瑩",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "FYI20317",
+            "HG_NM": "조승래",
+            "HJ_NM": "趙承來",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "G152611B",
+            "HG_NM": "추경호",
+            "HJ_NM": "秋慶鎬",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "G6W8250J",
+            "HG_NM": "박준태",
+            "HJ_NM": "朴俊泰",
+            "RESULT_VOTE_MOD": "불참",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "GDG1847Z",
+            "HG_NM": "권성동",
+            "HJ_NM": "權性東",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "GE71932C",
+            "HG_NM": "용혜인",
+            "HJ_NM": "龍慧仁",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "기본소득당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "GF286398",
+            "HG_NM": "김병주",
+            "HJ_NM": "金柄周",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "GJ56729D",
+            "HG_NM": "복기왕",
+            "HJ_NM": "卜箕旺",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "GJK57930",
+            "HG_NM": "주진우",
+            "HJ_NM": "朱晋佑",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "GOC54665",
+            "HG_NM": "문정복",
+            "HJ_NM": "文貞福",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "GP07421U",
+            "HG_NM": "윤건영",
+            "HJ_NM": "尹建永",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "GP21946O",
+            "HG_NM": "박충권",
+            "HJ_NM": "朴沖？",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "GRP3908I",
+            "HG_NM": "문금주",
+            "HJ_NM": "文今柱",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "GX22581L",
+            "HG_NM": "강민국",
+            "HJ_NM": "姜旻局",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "GX38539O",
+            "HG_NM": "유동수",
+            "HJ_NM": "柳東秀",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "H5476989",
+            "HG_NM": "한병도",
+            "HJ_NM": "韓秉道",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "HE08888N",
+            "HG_NM": "김기웅",
+            "HJ_NM": "金基雄",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "HFV52269",
+            "HG_NM": "이병진",
+            "HJ_NM": "李炳鎭",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "HHB5652A",
+            "HG_NM": "허성무",
+            "HJ_NM": "許成武",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "HRG9655C",
+            "HG_NM": "김희정",
+            "HJ_NM": "金姬廷",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "HS39431V",
+            "HG_NM": "고동진",
+            "HJ_NM": "高東眞",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "HSS7466Y",
+            "HG_NM": "백혜련",
+            "HJ_NM": "白惠蓮",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "HSW1214Q",
+            "HG_NM": "이종배",
+            "HJ_NM": "李鍾培",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "HVV5250J",
+            "HG_NM": "박정현",
+            "HJ_NM": "朴貞炫",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "HXT76735",
+            "HG_NM": "박상혁",
+            "HJ_NM": "朴商赫",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "I5I2468R",
+            "HG_NM": "최기상",
+            "HJ_NM": "崔基相",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "I7R13867",
+            "HG_NM": "이개호",
+            "HJ_NM": "李介昊",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "IC499858",
+            "HG_NM": "정준호",
+            "HJ_NM": "鄭俊鎬",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "IL74008M",
+            "HG_NM": "박성준",
+            "HJ_NM": "朴省俊",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "IN328264",
+            "HG_NM": "조정식",
+            "HJ_NM": "趙正湜",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "무소속",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "IUD9392R",
+            "HG_NM": "이재명",
+            "HJ_NM": "李在明",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "IUX1829H",
+            "HG_NM": "김남근",
+            "HJ_NM": "金南槿",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "IWK63872",
+            "HG_NM": "조배숙",
+            "HJ_NM": "趙培淑",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "IWR8966I",
+            "HG_NM": "박균택",
+            "HJ_NM": "朴均澤",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "J1G57517",
+            "HG_NM": "모경종",
+            "HJ_NM": "牟炅鍾",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "JC14718Q",
+            "HG_NM": "윤준병",
+            "HJ_NM": "尹準炳",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "JEZ3130Q",
+            "HG_NM": "김형동",
+            "HJ_NM": "金亨東",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "JG77046J",
+            "HG_NM": "이언주",
+            "HJ_NM": "李彦周",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "JNL7001A",
+            "HG_NM": "김선교",
+            "HJ_NM": "金善敎",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "JP222486",
+            "HG_NM": "서천호",
+            "HJ_NM": "徐千浩",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "JQA21112",
+            "HG_NM": "한기호",
+            "HJ_NM": "韓起鎬",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "JSA8739I",
+            "HG_NM": "손명수",
+            "HJ_NM": "孫明秀",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "JZV5283U",
+            "HG_NM": "유영하",
+            "HJ_NM": "柳榮夏",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "JZY9937U",
+            "HG_NM": "김윤덕",
+            "HJ_NM": "金潤德",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "K5F2023J",
+            "HG_NM": "이학영",
+            "HJ_NM": "李學永",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "KBK8836C",
+            "HG_NM": "유용원",
+            "HJ_NM": "庾龍源",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "KFM1081G",
+            "HG_NM": "장동혁",
+            "HJ_NM": "張東赫",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "KNP22261",
+            "HG_NM": "차규근",
+            "HJ_NM": "車圭根",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "조국혁신당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "L2I9861C",
+            "HG_NM": "강대식",
+            "HJ_NM": "姜大植",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "L5P27909",
+            "HG_NM": "김은혜",
+            "HJ_NM": "金恩慧",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "L7J93733",
+            "HG_NM": "서범수",
+            "HJ_NM": "徐範洙",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "LCZ1711I",
+            "HG_NM": "김위상",
+            "HJ_NM": "金渭相",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "LG63087O",
+            "HG_NM": "권영세",
+            "HJ_NM": "權寧世",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "LH97552Q",
+            "HG_NM": "김도읍",
+            "HJ_NM": "金度邑",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "LJK4960Z",
+            "HG_NM": "정점식",
+            "HJ_NM": "鄭点植",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "LT72093S",
+            "HG_NM": "정일영",
+            "HJ_NM": "鄭日永",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "LYY5513O",
+            "HG_NM": "권영진",
+            "HJ_NM": "權泳臻",
+            "RESULT_VOTE_MOD": "불참",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "M0A1658U",
+            "HG_NM": "윤호중",
+            "HJ_NM": "尹昊重",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "M2Q9024I",
+            "HG_NM": "김종민",
+            "HJ_NM": "金鍾民",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "무소속",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "M4O5221T",
+            "HG_NM": "박민규",
+            "HJ_NM": "朴珉奎",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "M7O7878U",
+            "HG_NM": "신정훈",
+            "HJ_NM": "辛正勳",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "MDC3257K",
+            "HG_NM": "백승아",
+            "HJ_NM": "白承아",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "ME83002L",
+            "HG_NM": "조승환",
+            "HJ_NM": "趙承煥",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "MIS62075",
+            "HG_NM": "김동아",
+            "HJ_NM": "金東我",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "MLH1404S",
+            "HG_NM": "김민석",
+            "HJ_NM": "金民錫",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "MNZ4401T",
+            "HG_NM": "강선우",
+            "HJ_NM": "姜仙祐",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "무소속",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "MQK9493H",
+            "HG_NM": "윤종군",
+            "HJ_NM": "尹鍾君",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "MQU41854",
+            "HG_NM": "조은희",
+            "HJ_NM": "趙恩禧",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "MR210505",
+            "HG_NM": "서일준",
+            "HJ_NM": "徐一俊",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "MSY7784L",
+            "HG_NM": "윤상현",
+            "HJ_NM": "尹相現",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "MU69217P",
+            "HG_NM": "유상범",
+            "HJ_NM": "劉相凡",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "N2P9317N",
+            "HG_NM": "이성윤",
+            "HJ_NM": "李盛潤",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "N378078V",
+            "HG_NM": "김종양",
+            "HJ_NM": "金鍾陽",
+            "RESULT_VOTE_MOD": "불참",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "N4R2421C",
+            "HG_NM": "박덕흠",
+            "HJ_NM": "朴德欽",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "NA61091D",
+            "HG_NM": "정을호",
+            "HJ_NM": "鄭乙虎",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "NB64509Z",
+            "HG_NM": "김용만",
+            "HJ_NM": "金容萬",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "NLS46526",
+            "HG_NM": "이종욱",
+            "HJ_NM": "李琮煜",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "NPD75153",
+            "HG_NM": "신장식",
+            "HJ_NM": "申莊植",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "조국혁신당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "NQO7187X",
+            "HG_NM": "강선영",
+            "HJ_NM": "姜善榮",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "NUB4941Z",
+            "HG_NM": "김한규",
+            "HJ_NM": "金翰奎",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "NX534083",
+            "HG_NM": "박성훈",
+            "HJ_NM": "朴成訓",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "NXB3178C",
+            "HG_NM": "김남희",
+            "HJ_NM": "金南希",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "O0I2045I",
+            "HG_NM": "이정문",
+            "HJ_NM": "李楨文",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "O6D8329R",
+            "HG_NM": "민홍철",
+            "HJ_NM": "閔洪喆",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "O7R5461J",
+            "HG_NM": "윤후덕",
+            "HJ_NM": "尹厚德",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "OFE45081",
+            "HG_NM": "김용민",
+            "HJ_NM": "金容民",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "OIA3741M",
+            "HG_NM": "오기형",
+            "HJ_NM": "吳奇炯",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "OSV9142K",
+            "HG_NM": "이만희",
+            "HJ_NM": "李晩熙",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "OWD1018N",
+            "HG_NM": "신동욱",
+            "HJ_NM": "申東旭",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "P0F1530P",
+            "HG_NM": "김태호",
+            "HJ_NM": "金台鎬",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "P7U7800Z",
+            "HG_NM": "서지영",
+            "HJ_NM": "徐知英",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "P8A4624C",
+            "HG_NM": "전종덕",
+            "HJ_NM": "全鍾德",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "진보당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "PFG2137X",
+            "HG_NM": "정희용",
+            "HJ_NM": "鄭熙溶",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "PYA8594I",
+            "HG_NM": "안상훈",
+            "HJ_NM": "安祥薰",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "Q129715Y",
+            "HG_NM": "강유정",
+            "HJ_NM": "姜由楨",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "Q918403D",
+            "HG_NM": "한지아",
+            "HJ_NM": "韓智雅",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "QDU1100U",
+            "HG_NM": "진종오",
+            "HJ_NM": "秦鍾午",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "QQ429063",
+            "HG_NM": "서명옥",
+            "HJ_NM": "徐明玉",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "QQP4727N",
+            "HG_NM": "배준영",
+            "HJ_NM": "裵俊英",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "QUR40502",
+            "HG_NM": "전진숙",
+            "HJ_NM": "全眞淑",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "QWL7778X",
+            "HG_NM": "이준석",
+            "HJ_NM": "李埈錫",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "개혁신당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "RAJ1024Z",
+            "HG_NM": "임종득",
+            "HJ_NM": "林鍾得",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "RC885085",
+            "HG_NM": "차지호",
+            "HJ_NM": "車智浩",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "REG96285",
+            "HG_NM": "곽규택",
+            "HJ_NM": "郭圭澤",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "RG972910",
+            "HG_NM": "송재봉",
+            "HJ_NM": "宋在奉",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "RJH6314D",
+            "HG_NM": "황명선",
+            "HJ_NM": "黃明善",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "RKS3658I",
+            "HG_NM": "이재관",
+            "HJ_NM": "李在官",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "RMC1840P",
+            "HG_NM": "신성범",
+            "HJ_NM": "愼聖範",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "ROS6754L",
+            "HG_NM": "이달희",
+            "HJ_NM": "李達姬",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "RPN2293B",
+            "HG_NM": "장경태",
+            "HJ_NM": "張耿態",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "무소속",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "RQQ3807K",
+            "HG_NM": "위성곤",
+            "HJ_NM": "魏聖坤",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "RUZ25800",
+            "HG_NM": "노종면",
+            "HJ_NM": "盧宗勉",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "S824682L",
+            "HG_NM": "박홍근",
+            "HJ_NM": "朴洪根",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "S9U45255",
+            "HG_NM": "이양수",
+            "HJ_NM": "李亮壽",
+            "RESULT_VOTE_MOD": "불참",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "SLW27496",
+            "HG_NM": "나경원",
+            "HJ_NM": "羅景垣",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "SQ36001H",
+            "HG_NM": "송기헌",
+            "HJ_NM": "宋基憲",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "T2T8225E",
+            "HG_NM": "강경숙",
+            "HJ_NM": "姜景淑",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "조국혁신당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "T3E4932G",
+            "HG_NM": "조국",
+            "HJ_NM": "曺國",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "조국혁신당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "T465023H",
+            "HG_NM": "주철현",
+            "HJ_NM": "朱哲鉉",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "T4I4862D",
+            "HG_NM": "한창민",
+            "HJ_NM": "韓昌旼",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "사회민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "T6A6557F",
+            "HG_NM": "황정아",
+            "HJ_NM": "黃靖雅",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "T9E37304",
+            "HG_NM": "위성락",
+            "HJ_NM": "魏聖洛",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "TCP9838Y",
+            "HG_NM": "김민전",
+            "HJ_NM": "金玟甸",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "TJW93720",
+            "HG_NM": "전용기",
+            "HJ_NM": "田溶冀",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "TKJ4800F",
+            "HG_NM": "서영교",
+            "HJ_NM": "徐瑛敎",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "TQP7167T",
+            "HG_NM": "김건",
+            "HJ_NM": "金建",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "TRE2429O",
+            "HG_NM": "강훈식",
+            "HJ_NM": "姜勳植",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "TST4507I",
+            "HG_NM": "안규백",
+            "HJ_NM": "安圭伯",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "TZ228122",
+            "HG_NM": "민병덕",
+            "HJ_NM": "閔炳德",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "TZP9391O",
+            "HG_NM": "이철규",
+            "HJ_NM": "李喆圭",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "UF53617M",
+            "HG_NM": "최은석",
+            "HJ_NM": "崔殷碩",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "UHB5553T",
+            "HG_NM": "정태호",
+            "HJ_NM": "鄭泰浩",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "UOS16250",
+            "HG_NM": "최보윤",
+            "HJ_NM": "崔寶允",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "UQ282145",
+            "HG_NM": "이재정",
+            "HJ_NM": "李在汀",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "URV1689Q",
+            "HG_NM": "추미애",
+            "HJ_NM": "秋美愛",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "URX8075K",
+            "HG_NM": "염태영",
+            "HJ_NM": "廉泰英",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "V2R7430Z",
+            "HG_NM": "이춘석",
+            "HJ_NM": "李春錫",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "무소속",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "V429892C",
+            "HG_NM": "정성호",
+            "HJ_NM": "鄭成湖",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "VA04150X",
+            "HG_NM": "박상웅",
+            "HJ_NM": "朴相雄",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "VCP96419",
+            "HG_NM": "허종식",
+            "HJ_NM": "許琮植",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "VDN5593C",
+            "HG_NM": "김상욱",
+            "HJ_NM": "金相旭",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "VRY5522V",
+            "HG_NM": "민형배",
+            "HJ_NM": "閔炯培",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "VZA76236",
+            "HG_NM": "박선원",
+            "HJ_NM": "朴善源",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "W3U3344O",
+            "HG_NM": "이기헌",
+            "HJ_NM": "李寄憲",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "W4X85128",
+            "HG_NM": "박대출",
+            "HJ_NM": "朴大出",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "W8L9421K",
+            "HG_NM": "안태준",
+            "HJ_NM": "安泰俊",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "W8W95421",
+            "HG_NM": "이상식",
+            "HJ_NM": "李相植",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "WCD5518S",
+            "HG_NM": "고민정",
+            "HJ_NM": "高旼廷",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "WI719547",
+            "HG_NM": "이주영",
+            "HJ_NM": "李주鍈",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "개혁신당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "WJG74792",
+            "HG_NM": "최수진",
+            "HJ_NM": "崔秀珍",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "WJL30106",
+            "HG_NM": "조정훈",
+            "HJ_NM": "趙廷訓",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "WTR5885Y",
+            "HG_NM": "이소영",
+            "HJ_NM": "李素永",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "WXJ8352N",
+            "HG_NM": "이성권",
+            "HJ_NM": "李成權",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "X1K3667J",
+            "HG_NM": "김교흥",
+            "HJ_NM": "金敎興",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "X3170462",
+            "HG_NM": "박성민",
+            "HJ_NM": "朴成敏",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "X639721U",
+            "HG_NM": "임미애",
+            "HJ_NM": "林美愛",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "X7E7893P",
+            "HG_NM": "김장겸",
+            "HJ_NM": "金張謙",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "X7I4680R",
+            "HG_NM": "김기현",
+            "HJ_NM": "金起炫",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "XBT9550Q",
+            "HG_NM": "우원식",
+            "HJ_NM": "禹元植",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "XEF29171",
+            "HG_NM": "안호영",
+            "HJ_NM": "安浩永",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "XG348314",
+            "HG_NM": "정춘생",
+            "HJ_NM": "鄭春生",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "조국혁신당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "XPP2564T",
+            "HG_NM": "한정애",
+            "HJ_NM": "韓貞愛",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "XR24352K",
+            "HG_NM": "서영석",
+            "HJ_NM": "徐暎錫",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "XSP20229",
+            "HG_NM": "김성환",
+            "HJ_NM": "金星煥",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "Y0X4618N",
+            "HG_NM": "박수민",
+            "HJ_NM": "朴琇民",
+            "RESULT_VOTE_MOD": "불참",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "YGB8604T",
+            "HG_NM": "천하람",
+            "HJ_NM": "千하람",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "개혁신당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "YM42715P",
+            "HG_NM": "김준혁",
+            "HJ_NM": "金俊爀",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "YOG1280B",
+            "HG_NM": "안철수",
+            "HJ_NM": "安哲秀",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "YS38221N",
+            "HG_NM": "최민희",
+            "HJ_NM": "崔民熙",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "ZDR63255",
+            "HG_NM": "소병훈",
+            "HJ_NM": "蘇秉勳",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "ZKB18611",
+            "HG_NM": "조인철",
+            "HJ_NM": "趙寅喆",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "ZRF3039U",
+            "HG_NM": "윤재옥",
+            "HJ_NM": "尹在玉",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "ZW43496R",
+            "HG_NM": "박홍배",
+            "HJ_NM": "朴弘培",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "더불어민주당",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          },
+          {
+            "MONA_CD": "ZYP7962W",
+            "HG_NM": "김석기",
+            "HJ_NM": "金碩基",
+            "RESULT_VOTE_MOD": "찬성",
+            "POLY_NM": "국민의힘",
+            "VOTE_DATE": "20240828 142739",
+            "SESSION_CD": 417,
+            "CURRENTS_CD": 2
+          }
+        ]
+      }
+    ]
+  }
+}

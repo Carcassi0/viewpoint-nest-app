@@ -103,3 +103,5 @@ export type { BriefingCorrection, BriefingStatus } from './briefing.entity.js';
 export { ADMIN_ROLES } from './admin-user.entity.js';
 export { JOB_STATUSES } from './job-run.entity.js';
 export { PIPELINE_STATUSES } from './pipeline-run.entity.js';
+export type { LinkKind, MemberLink } from './member.entity.js';
+export type { VoteChoice } from './vote.entity.js';

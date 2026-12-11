@@ -1,0 +1,7476 @@
+{
+  "age": 22,
+  "generatedAt": "2026-12-02T14:00:26.271Z",
+  "source": {
+    "title": "대한민국 제22대 국회의원 목록",
+    "url": "https://ko.wikipedia.org/w/index.php?oldid=42421192",
+    "revid": 42421192,
+    "license": "CC BY-SA 4.0 (한국어 위키백과). 이 파일도 같은 조건으로 배포한다."
+  },
+  "term": {
+    "start": "2024-05-30",
+    "end": "2028-05-30"
+  },
+  "renames": [
+    {
+      "date": "2017-02-13",
+      "from": "새누리당",
+      "to": "자유한국당"
+    },
+    {
+      "date": "2019-06-24",
+      "from": "대한애국당",
+      "to": "우리공화당2017"
+    },
+    {
+      "date": "2020-03-22",
+      "from": "자유공화당",
+      "to": "우리공화당2020"
+    },
+    {
+      "date": "2020-09-02",
+      "from": "미래통합당",
+      "to": "국민의힘"
+    },
+    {
+      "date": "2024-01-30",
+      "from": "정의당",
+      "to": "녹색정의당"
+    },
+    {
+      "date": "2024-02-07",
+      "from": "기본소득당",
+      "to": "새진보연합"
+    },
+    {
+      "date": "2024-05-09",
+      "from": "새진보연합",
+      "to": "기본소득당"
+    },
+    {
+      "date": "2024-05-20",
+      "from": "녹색정의당",
+      "to": "정의당"
+    }
+  ],
+  "mergers": [
+    {
+      "date": "2024-04-26",
+      "from": "국민의미래",
+      "to": "국민의힘",
+      "count": 18
+    },
+    {
+      "date": "2024-05-08",
+      "from": "더불어민주연합",
+      "to": "더불어민주당",
+      "count": 10
+    }
+  ],
+  "members": [
+    {
+      "monaCd": "FIE6569O",
+      "name": "곽상언",
+      "wikiLink": "곽상언",
+      "district": "종로구",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "25G2571T",
+      "name": "전현희",
+      "wikiLink": "전현희",
+      "district": "중구·성동구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "IL74008M",
+      "name": "박성준",
+      "wikiLink": "박성준 (정치인)",
+      "district": "중구·성동구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "LG63087O",
+      "name": "권영세",
+      "wikiLink": "권영세 (1959년)",
+      "district": "용산구",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "5762459L",
+      "name": "이정헌",
+      "wikiLink": "이정헌 (1971년)",
+      "district": "광진구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "WCD5518S",
+      "name": "고민정",
+      "wikiLink": "고민정",
+      "district": "광진구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "TST4507I",
+      "name": "안규백",
+      "wikiLink": "안규백",
+      "district": "동대문구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "RPN2293B",
+      "name": "장경태",
+      "wikiLink": "장경태",
+      "district": "동대문구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "무소속",
+      "events": [
+        {
+          "date": "2026-03-12",
+          "kind": "leave",
+          "party": "더불어민주당",
+          "raw": "2026.3.12. 더불어민주당 탈당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2026-03-12"
+        },
+        {
+          "party": "무소속",
+          "start": "2026-03-12",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "TKJ4800F",
+      "name": "서영교",
+      "wikiLink": "서영교",
+      "district": "중랑구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "S824682L",
+      "name": "박홍근",
+      "wikiLink": "박홍근 (정치인)",
+      "district": "중랑구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "B7D7534L",
+      "name": "김영배",
+      "wikiLink": "김영배 (1967년)",
+      "district": "성북구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "IUX1829H",
+      "name": "김남근",
+      "wikiLink": "김남근",
+      "district": "성북구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "A494529E",
+      "name": "천준호",
+      "wikiLink": "천준호",
+      "district": "강북구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "8JG4358H",
+      "name": "한민수",
+      "wikiLink": "한민수 (1969년)",
+      "district": "강북구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "57B28032",
+      "name": "김재섭",
+      "wikiLink": "김재섭 (정치인)",
+      "district": "도봉구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "OIA3741M",
+      "name": "오기형",
+      "wikiLink": "오기형",
+      "district": "도봉구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "XBT9550Q",
+      "name": "우원식",
+      "wikiLink": "우원식",
+      "district": "노원구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2024-06-05",
+          "kind": "leave",
+          "party": "더불어민주당",
+          "raw": "2024.6.5. 더불어민주당 탈당"
+        },
+        {
+          "date": "2026-05-29",
+          "kind": "join",
+          "party": "더불어민주당",
+          "raw": "2026.5.29. 더불어민주당 복당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2024-06-05"
+        },
+        {
+          "party": "무소속",
+          "start": "2024-06-05",
+          "end": "2026-05-29"
+        },
+        {
+          "party": "더불어민주당",
+          "start": "2026-05-29",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "XSP20229",
+      "name": "김성환",
+      "wikiLink": "김성환 (1965년)",
+      "district": "노원구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "6AU2417B",
+      "name": "박주민",
+      "wikiLink": "박주민",
+      "district": "은평구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "3UI95829",
+      "name": "김우영",
+      "wikiLink": "김우영 (1969년)",
+      "district": "은평구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "MIS62075",
+      "name": "김동아",
+      "wikiLink": "김동아",
+      "district": "서대문구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "7BM2933Y",
+      "name": "김영호",
+      "wikiLink": "김영호 (1967년)",
+      "district": "서대문구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "WJL30106",
+      "name": "조정훈",
+      "wikiLink": "조정훈 (1972년)",
+      "district": "마포구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "2385336L",
+      "name": "정청래",
+      "wikiLink": "정청래",
+      "district": "마포구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "0VU8517U",
+      "name": "황희",
+      "wikiLink": "황희 (1967년)",
+      "district": "양천구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "9JF4562W",
+      "name": "이용선",
+      "wikiLink": "이용선",
+      "district": "양천구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "MNZ4401T",
+      "name": "강선우",
+      "wikiLink": "강선우",
+      "district": "강서구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "무소속",
+      "events": [
+        {
+          "date": "2026-01-01",
+          "kind": "expel",
+          "party": "더불어민주당",
+          "raw": "2026.1.1. 더불어민주당 제명"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2026-01-01"
+        },
+        {
+          "party": "무소속",
+          "start": "2026-01-01",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "3C23171A",
+      "name": "진성준",
+      "wikiLink": "진성준",
+      "district": "강서구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "XPP2564T",
+      "name": "한정애",
+      "wikiLink": "한정애",
+      "district": "강서구 병",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "3ZR4438W",
+      "name": "이인영",
+      "wikiLink": "이인영 (정치인)",
+      "district": "구로구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "GP07421U",
+      "name": "윤건영",
+      "wikiLink": "윤건영 (1969년)",
+      "district": "구로구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "I5I2468R",
+      "name": "최기상",
+      "wikiLink": "최기상",
+      "district": "금천구",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "1S05899F",
+      "name": "채현일",
+      "wikiLink": "채현일",
+      "district": "영등포구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "MLH1404S",
+      "name": "김민석",
+      "wikiLink": "김민석 (정치인)",
+      "district": "영등포구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "8Q88373R",
+      "name": "김병기",
+      "wikiLink": "김병기 (1961년)",
+      "district": "동작구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "무소속",
+      "events": [
+        {
+          "date": "2026-01-20",
+          "kind": "expel",
+          "party": "더불어민주당",
+          "raw": "2026.1.20. 더불어민주당 제명"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2026-01-20"
+        },
+        {
+          "party": "무소속",
+          "start": "2026-01-20",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "SLW27496",
+      "name": "나경원",
+      "wikiLink": "나경원",
+      "district": "동작구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "M4O5221T",
+      "name": "박민규",
+      "wikiLink": "박민규 (정치인)",
+      "district": "관악구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "UHB5553T",
+      "name": "정태호",
+      "wikiLink": "정태호 (1963년)",
+      "district": "관악구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "MQU41854",
+      "name": "조은희",
+      "wikiLink": "조은희 (정치인)",
+      "district": "서초구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "OWD1018N",
+      "name": "신동욱",
+      "wikiLink": "신동욱 (1965년생 정치인)",
+      "district": "서초구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "QQ429063",
+      "name": "서명옥",
+      "wikiLink": "서명옥",
+      "district": "강남구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "Y0X4618N",
+      "name": "박수민",
+      "wikiLink": "박수민",
+      "district": "강남구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "HS39431V",
+      "name": "고동진",
+      "wikiLink": "고동진 (1961년)",
+      "district": "강남구 병",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "AEJ19639",
+      "name": "박정훈",
+      "wikiLink": "박정훈 (기자)",
+      "district": "송파구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "4X525582",
+      "name": "배현진",
+      "wikiLink": "배현진",
+      "district": "송파구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "04T3751T",
+      "name": "남인순",
+      "wikiLink": "남인순",
+      "district": "송파구 병",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "68P7228G",
+      "name": "진선미",
+      "wikiLink": "진선미",
+      "district": "강동구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "CCU1009B",
+      "name": "이해식",
+      "wikiLink": "이해식",
+      "district": "강동구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 서울특별시(48석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "ME83002L",
+      "name": "조승환",
+      "wikiLink": "조승환",
+      "district": "중구·영도구",
+      "isProportional": false,
+      "section": "지역구(254석) / 부산광역시(18석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "REG96285",
+      "name": "곽규택",
+      "wikiLink": "곽규택",
+      "district": "서구·동구",
+      "isProportional": false,
+      "section": "지역구(254석) / 부산광역시(18석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "CGW7415Z",
+      "name": "정성국",
+      "wikiLink": "정성국 (1971년)",
+      "district": "부산진구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 부산광역시(18석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "EVH1507C",
+      "name": "이헌승",
+      "wikiLink": "이헌승",
+      "district": "부산진구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 부산광역시(18석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "P7U7800Z",
+      "name": "서지영",
+      "wikiLink": "서지영 (정치인)",
+      "district": "동래구",
+      "isProportional": false,
+      "section": "지역구(254석) / 부산광역시(18석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "FU87526G",
+      "name": "박수영",
+      "wikiLink": "박수영 (1964년)",
+      "district": "남구",
+      "isProportional": false,
+      "section": "지역구(254석) / 부산광역시(18석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "9YO73104",
+      "name": "전재수",
+      "wikiLink": "전재수",
+      "district": "북구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 부산광역시(18석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2026-04-29",
+          "kind": "seat-end",
+          "raw": "2026.4.29. 의원직 사퇴"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2026-04-29"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2026-04-29",
+      "warnings": []
+    },
+    {
+      "monaCd": "5DC8083A",
+      "name": "한동훈",
+      "wikiLink": "한동훈",
+      "district": "북구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 부산광역시(18석)",
+      "electedParty": "무소속",
+      "endPartyWiki": "무소속",
+      "events": [
+        {
+          "date": "2026-06-03",
+          "kind": "seat-start",
+          "raw": "2026.6.3. 재보궐선거 당선"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "무소속",
+          "start": "2026-06-03",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2026-06-03",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "NX534083",
+      "name": "박성훈",
+      "wikiLink": "박성훈 (1971년)",
+      "district": "북구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 부산광역시(18석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "GJK57930",
+      "name": "주진우",
+      "wikiLink": "주진우 (1975년)",
+      "district": "해운대구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 부산광역시(18석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "3BC6890E",
+      "name": "김미애",
+      "wikiLink": "김미애 (1969년)",
+      "district": "해운대구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 부산광역시(18석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "WXJ8352N",
+      "name": "이성권",
+      "wikiLink": "이성권 (1968년)",
+      "district": "사하구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 부산광역시(18석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "5KV82250",
+      "name": "조경태",
+      "wikiLink": "조경태",
+      "district": "사하구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 부산광역시(18석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "CAA7713A",
+      "name": "백종헌",
+      "wikiLink": "백종헌 (1962년)",
+      "district": "금정구",
+      "isProportional": false,
+      "section": "지역구(254석) / 부산광역시(18석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "LH97552Q",
+      "name": "김도읍",
+      "wikiLink": "김도읍",
+      "district": "강서구",
+      "isProportional": false,
+      "section": "지역구(254석) / 부산광역시(18석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "HRG9655C",
+      "name": "김희정",
+      "wikiLink": "김희정 (1971년)",
+      "district": "연제구",
+      "isProportional": false,
+      "section": "지역구(254석) / 부산광역시(18석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "8XE7026P",
+      "name": "정연욱",
+      "wikiLink": "정연욱",
+      "district": "수영구",
+      "isProportional": false,
+      "section": "지역구(254석) / 부산광역시(18석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "ANS8383S",
+      "name": "김대식",
+      "wikiLink": "김대식 (1962년)",
+      "district": "사상구",
+      "isProportional": false,
+      "section": "지역구(254석) / 부산광역시(18석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "DAY6557K",
+      "name": "정동만",
+      "wikiLink": "정동만",
+      "district": "기장군",
+      "isProportional": false,
+      "section": "지역구(254석) / 부산광역시(18석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "HE08888N",
+      "name": "김기웅",
+      "wikiLink": "김기웅 (1961년)",
+      "district": "중구·남구",
+      "isProportional": false,
+      "section": "지역구(254석) / 대구광역시(12석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "UF53617M",
+      "name": "최은석",
+      "wikiLink": "최은석 (1967년)",
+      "district": "동구·군위군 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 대구광역시(12석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "L2I9861C",
+      "name": "강대식",
+      "wikiLink": "강대식",
+      "district": "동구·군위군 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 대구광역시(12석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "1Y73132H",
+      "name": "김상훈",
+      "wikiLink": "김상훈 (1963년)",
+      "district": "서구",
+      "isProportional": false,
+      "section": "지역구(254석) / 대구광역시(12석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "8UC4779G",
+      "name": "우재준",
+      "wikiLink": "우재준",
+      "district": "북구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 대구광역시(12석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "5K93695T",
+      "name": "김승수",
+      "wikiLink": "김승수 (1965년)",
+      "district": "북구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 대구광역시(12석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "8SV6917G",
+      "name": "주호영",
+      "wikiLink": "주호영",
+      "district": "수성구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 대구광역시(12석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "DWK26447",
+      "name": "이인선",
+      "wikiLink": "이인선 (1959년)",
+      "district": "수성구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 대구광역시(12석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "JZV5283U",
+      "name": "유영하",
+      "wikiLink": "유영하",
+      "district": "달서구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 대구광역시(12석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "ZRF3039U",
+      "name": "윤재옥",
+      "wikiLink": "윤재옥",
+      "district": "달서구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 대구광역시(12석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "LYY5513O",
+      "name": "권영진",
+      "wikiLink": "권영진 (정치인)",
+      "district": "달서구 병",
+      "isProportional": false,
+      "section": "지역구(254석) / 대구광역시(12석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "G152611B",
+      "name": "추경호",
+      "wikiLink": "추경호",
+      "district": "달성군",
+      "isProportional": false,
+      "section": "지역구(254석) / 대구광역시(12석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2026-04-29",
+          "kind": "seat-end",
+          "raw": "2026.4.29. 의원직 사퇴"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2026-04-29"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2026-04-29",
+      "warnings": []
+    },
+    {
+      "monaCd": "29V4537Y",
+      "name": "이진숙",
+      "wikiLink": "이진숙 (1961년)",
+      "district": "달성군",
+      "isProportional": false,
+      "section": "지역구(254석) / 대구광역시(12석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2026-06-03",
+          "kind": "seat-start",
+          "raw": "2026.6.3. 재보궐선거 당선"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2026-06-03",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2026-06-03",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "QQP4727N",
+      "name": "배준영",
+      "wikiLink": "배준영",
+      "district": "중구·강화군·옹진군",
+      "isProportional": false,
+      "section": "지역구(254석) / 인천광역시(14석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "VCP96419",
+      "name": "허종식",
+      "wikiLink": "허종식",
+      "district": "동구·미추홀구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 인천광역시(14석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "MSY7784L",
+      "name": "윤상현",
+      "wikiLink": "윤상현 (정치인)",
+      "district": "동구·미추홀구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 인천광역시(14석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "BT62420K",
+      "name": "박찬대",
+      "wikiLink": "박찬대",
+      "district": "연수구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 인천광역시(14석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2026-04-29",
+          "kind": "seat-end",
+          "raw": "2026.4.29. 의원직 사퇴"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2026-04-29"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2026-04-29",
+      "warnings": []
+    },
+    {
+      "monaCd": "PAO22428",
+      "name": "송영길",
+      "wikiLink": "송영길 (정치인)",
+      "district": "연수구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 인천광역시(14석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2026-06-03",
+          "kind": "seat-start",
+          "raw": "2026.6.3. 재보궐선거 당선"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2026-06-03",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2026-06-03",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "LT72093S",
+      "name": "정일영",
+      "wikiLink": "정일영 (1957년)",
+      "district": "연수구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 인천광역시(14석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "FJK3396E",
+      "name": "맹성규",
+      "wikiLink": "맹성규",
+      "district": "남동구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 인천광역시(14석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "2S73768V",
+      "name": "이훈기",
+      "wikiLink": "이훈기",
+      "district": "남동구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 인천광역시(14석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "RUZ25800",
+      "name": "노종면",
+      "wikiLink": "노종면",
+      "district": "부평구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 인천광역시(14석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "VZA76236",
+      "name": "박선원",
+      "wikiLink": "박선원 (1963년)",
+      "district": "부평구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 인천광역시(14석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "GX38539O",
+      "name": "유동수",
+      "wikiLink": "유동수",
+      "district": "계양구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 인천광역시(14석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "IUD9392R",
+      "name": "이재명",
+      "wikiLink": "이재명",
+      "district": "계양구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 인천광역시(14석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2025-06-04",
+          "kind": "seat-end",
+          "raw": "2025.6.4. 의원직 사퇴"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2025-06-04"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2025-06-04",
+      "warnings": []
+    },
+    {
+      "monaCd": "SKP6181Y",
+      "name": "김남준",
+      "wikiLink": "김남준 (정치인)",
+      "district": "계양구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 인천광역시(14석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2026-06-03",
+          "kind": "seat-start",
+          "raw": "2026.6.3. 재보궐선거 당선"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2026-06-03",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2026-06-03",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "X1K3667J",
+      "name": "김교흥",
+      "wikiLink": "김교흥",
+      "district": "서구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 인천광역시(14석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "6K79158C",
+      "name": "이용우",
+      "wikiLink": "이용우 (1974년)",
+      "district": "서구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 인천광역시(14석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "J1G57517",
+      "name": "모경종",
+      "wikiLink": "모경종",
+      "district": "서구 병",
+      "isProportional": false,
+      "section": "지역구(254석) / 인천광역시(14석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "9HE7226N",
+      "name": "정진욱",
+      "wikiLink": "정진욱 (1964년)",
+      "district": "동구·남구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 광주광역시(8석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "EB16073M",
+      "name": "안도걸",
+      "wikiLink": "안도걸",
+      "district": "동구·남구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 광주광역시(8석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "ZKB18611",
+      "name": "조인철",
+      "wikiLink": "조인철 (1964년)",
+      "district": "서구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 광주광역시(8석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "CK143054",
+      "name": "양부남",
+      "wikiLink": "양부남",
+      "district": "서구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 광주광역시(8석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "IC499858",
+      "name": "정준호",
+      "wikiLink": "정준호 (1980년)",
+      "district": "북구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 광주광역시(8석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "QUR40502",
+      "name": "전진숙",
+      "wikiLink": "전진숙",
+      "district": "북구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 광주광역시(8석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "IWR8966I",
+      "name": "박균택",
+      "wikiLink": "박균택",
+      "district": "광산구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 광주광역시(8석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "VRY5522V",
+      "name": "민형배",
+      "wikiLink": "민형배",
+      "district": "광산구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 광주광역시(8석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2026-04-29",
+          "kind": "seat-end",
+          "raw": "2026.4.29. 의원직 사퇴"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2026-04-29"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2026-04-29",
+      "warnings": []
+    },
+    {
+      "monaCd": "JVK71445",
+      "name": "임문영",
+      "wikiLink": "임문영",
+      "district": "광산구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 광주광역시(8석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2026-06-03",
+          "kind": "seat-start",
+          "raw": "2026.6.3. 재보궐선거 당선"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2026-06-03",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2026-06-03",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "2NV6751W",
+      "name": "장철민",
+      "wikiLink": "장철민 (정치인)",
+      "district": "동구",
+      "isProportional": false,
+      "section": "지역구(254석) / 대전광역시(7석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "1JI2689F",
+      "name": "박용갑",
+      "wikiLink": "박용갑",
+      "district": "중구",
+      "isProportional": false,
+      "section": "지역구(254석) / 대전광역시(7석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "CIZ8557P",
+      "name": "장종태",
+      "wikiLink": "장종태",
+      "district": "서구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 대전광역시(7석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "7R156073",
+      "name": "박범계",
+      "wikiLink": "박범계",
+      "district": "서구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 대전광역시(7석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "FYI20317",
+      "name": "조승래",
+      "wikiLink": "조승래",
+      "district": "유성구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 대전광역시(7석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "T6A6557F",
+      "name": "황정아",
+      "wikiLink": "황정아 (1977년)",
+      "district": "유성구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 대전광역시(7석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "HVV5250J",
+      "name": "박정현",
+      "wikiLink": "박정현 (1964년 11월)",
+      "district": "대덕구",
+      "isProportional": false,
+      "section": "지역구(254석) / 대전광역시(7석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "X3170462",
+      "name": "박성민",
+      "wikiLink": "박성민 (정치인)",
+      "district": "중구",
+      "isProportional": false,
+      "section": "지역구(254석) / 울산광역시(6석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "VDN5593C",
+      "name": "김상욱",
+      "wikiLink": "김상욱 (1980년)",
+      "district": "남구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 울산광역시(6석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2025-05-08",
+          "kind": "leave",
+          "party": "국민의힘",
+          "raw": "2025.5.8. 국민의힘 탈당"
+        },
+        {
+          "date": "2025-05-18",
+          "kind": "join",
+          "party": "더불어민주당",
+          "raw": "2025.5.18. 더불어민주당 입당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2025-05-08"
+        },
+        {
+          "party": "무소속",
+          "start": "2025-05-08",
+          "end": "2025-05-18"
+        },
+        {
+          "party": "더불어민주당",
+          "start": "2025-05-18",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "7ZS19508",
+      "name": "김태규",
+      "wikiLink": "김태규 (1967년)",
+      "district": "남구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 울산광역시(6석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2026-06-03",
+          "kind": "seat-start",
+          "raw": "2026.6.3. 재보궐선거 당선"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2026-06-03",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2026-06-03",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "X7I4680R",
+      "name": "김기현",
+      "wikiLink": "김기현 (1959년)",
+      "district": "남구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 울산광역시(6석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "6WK3815W",
+      "name": "김태선",
+      "wikiLink": "김태선",
+      "district": "동구",
+      "isProportional": false,
+      "section": "지역구(254석) / 울산광역시(6석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "3TP65086",
+      "name": "윤종오",
+      "wikiLink": "윤종오",
+      "district": "북구",
+      "isProportional": false,
+      "section": "지역구(254석) / 울산광역시(6석)",
+      "electedParty": "진보당2017",
+      "endPartyWiki": "진보당2017",
+      "events": [],
+      "intervals": [
+        {
+          "party": "진보당2017",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "L7J93733",
+      "name": "서범수",
+      "wikiLink": "서범수",
+      "district": "울주군",
+      "isProportional": false,
+      "section": "지역구(254석) / 울산광역시(6석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "M2Q9024I",
+      "name": "김종민",
+      "wikiLink": "김종민 (1964년)",
+      "district": "세종특별자치시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 세종특별자치시(2석)",
+      "electedParty": "새로운미래",
+      "endPartyWiki": "무소속",
+      "events": [
+        {
+          "date": "2024-09-01",
+          "kind": "leave",
+          "party": "새로운미래",
+          "raw": "2024.9.1. 새로운미래 탈당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "새로운미래",
+          "start": "2024-05-30",
+          "end": "2024-09-01"
+        },
+        {
+          "party": "무소속",
+          "start": "2024-09-01",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "5KV96424",
+      "name": "강준현",
+      "wikiLink": "강준현",
+      "district": "세종특별자치시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 세종특별자치시(2석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "ATB59635",
+      "name": "김승원",
+      "wikiLink": "김승원 (정치인)",
+      "district": "수원시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "HSS7466Y",
+      "name": "백혜련",
+      "wikiLink": "백혜련",
+      "district": "수원시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "5765663F",
+      "name": "김영진",
+      "wikiLink": "김영진 (1967년)",
+      "district": "수원시 병",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "YM42715P",
+      "name": "김준혁",
+      "wikiLink": "김준혁 (역사가)",
+      "district": "수원시 정",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "URX8075K",
+      "name": "염태영",
+      "wikiLink": "염태영",
+      "district": "수원시 무",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "1WE5693J",
+      "name": "김태년",
+      "wikiLink": "김태년 (1965년)",
+      "district": "성남시 수정구",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "0R68099X",
+      "name": "이수진",
+      "wikiLink": "이수진 (간호사 출신 정치인)",
+      "district": "성남시 중원구",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "YOG1280B",
+      "name": "안철수",
+      "wikiLink": "안철수",
+      "district": "성남시 분당구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "L5P27909",
+      "name": "김은혜",
+      "wikiLink": "김은혜 (1971년)",
+      "district": "성남시 분당구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "EMH4976E",
+      "name": "박지혜",
+      "wikiLink": "박지혜 (1978년)",
+      "district": "의정부시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "3LP22204",
+      "name": "이재강",
+      "wikiLink": "이재강",
+      "district": "의정부시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "8P37634C",
+      "name": "강득구",
+      "wikiLink": "강득구",
+      "district": "안양시 만안구",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "TZ228122",
+      "name": "민병덕",
+      "wikiLink": "민병덕 (1970년)",
+      "district": "안양시 동안구 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "UQ282145",
+      "name": "이재정",
+      "wikiLink": "이재정 (1974년)",
+      "district": "안양시 동안구 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "XR24352K",
+      "name": "서영석",
+      "wikiLink": "서영석 (1964년)",
+      "district": "부천시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "3CC88975",
+      "name": "김기표",
+      "wikiLink": "김기표 (1972년)",
+      "district": "부천시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "7YC6702R",
+      "name": "이건태",
+      "wikiLink": "이건태",
+      "district": "부천시 병",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "4T026790",
+      "name": "임오경",
+      "wikiLink": "임오경",
+      "district": "광명시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "NXB3178C",
+      "name": "김남희",
+      "wikiLink": "김남희 (1978년)",
+      "district": "광명시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "5MD4184K",
+      "name": "홍기원",
+      "wikiLink": "홍기원",
+      "district": "평택시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "HFV52269",
+      "name": "이병진",
+      "wikiLink": "이병진 (1964년)",
+      "district": "평택시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2026-01-08",
+          "kind": "seat-end",
+          "raw": "2026.1.8. 의원직 상실"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2026-01-08"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2026-01-08",
+      "warnings": []
+    },
+    {
+      "monaCd": "MRK4871S",
+      "name": "유의동",
+      "wikiLink": "유의동",
+      "district": "평택시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2026-06-03",
+          "kind": "seat-start",
+          "raw": "2026.6.3. 재보궐선거 당선"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2026-06-03",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2026-06-03",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "6VC83722",
+      "name": "김현정",
+      "wikiLink": "김현정 (1969년)",
+      "district": "평택시 병",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "V429892C",
+      "name": "정성호",
+      "wikiLink": "정성호 (1962년)",
+      "district": "동두천시·양주시·연천군 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "9D939735",
+      "name": "김성원",
+      "wikiLink": "김성원 (정치인)",
+      "district": "동두천시·양주시·연천군 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "3OQ8273H",
+      "name": "양문석",
+      "wikiLink": "양문석 (1966년)",
+      "district": "안산시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2026-03-12",
+          "kind": "seat-end",
+          "raw": "2026.3.12. 의원직 상실"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2026-03-12"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2026-03-12",
+      "warnings": []
+    },
+    {
+      "monaCd": "QHL3248U",
+      "name": "김남국",
+      "wikiLink": "김남국",
+      "district": "안산시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2026-06-03",
+          "kind": "seat-start",
+          "raw": "2026.6.3. 재보궐선거 당선"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2026-06-03",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2026-06-03",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "7YL9580G",
+      "name": "김현",
+      "wikiLink": "김현 (정치인)",
+      "district": "안산시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "E2B3753X",
+      "name": "박해철",
+      "wikiLink": "박해철",
+      "district": "안산시 병",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "88O1334C",
+      "name": "김성회",
+      "wikiLink": "김성회 (1972년)",
+      "district": "고양시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "BCQ55105",
+      "name": "한준호",
+      "wikiLink": "한준호 (정치인)",
+      "district": "고양시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "W3U3344O",
+      "name": "이기헌",
+      "wikiLink": "이기헌 (정치인)",
+      "district": "고양시 병",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "8O34202I",
+      "name": "김영환",
+      "wikiLink": "김영환 (1971년)",
+      "district": "고양시 정",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "WTR5885Y",
+      "name": "이소영",
+      "wikiLink": "이소영 (1985년)",
+      "district": "의왕시·과천시",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "M0A1658U",
+      "name": "윤호중",
+      "wikiLink": "윤호중",
+      "district": "구리시",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "YS38221N",
+      "name": "최민희",
+      "wikiLink": "최민희 (정치인)",
+      "district": "남양주시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "GF286398",
+      "name": "김병주",
+      "wikiLink": "김병주 (군인)",
+      "district": "남양주시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "OFE45081",
+      "name": "김용민",
+      "wikiLink": "김용민 (1976년)",
+      "district": "남양주시 병",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "RC885085",
+      "name": "차지호",
+      "wikiLink": "차지호 (정치인)",
+      "district": "오산시",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "GOC54665",
+      "name": "문정복",
+      "wikiLink": "문정복",
+      "district": "시흥시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "IN328264",
+      "name": "조정식",
+      "wikiLink": "조정식 (정치인)",
+      "district": "시흥시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "무소속",
+      "events": [
+        {
+          "date": "2026-06-05",
+          "kind": "leave",
+          "party": "더불어민주당",
+          "raw": "2026.6.5. 더불어민주당 탈당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2026-06-05"
+        },
+        {
+          "party": "무소속",
+          "start": "2026-06-05",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "K5F2023J",
+      "name": "이학영",
+      "wikiLink": "이학영",
+      "district": "군포시",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "URV1689Q",
+      "name": "추미애",
+      "wikiLink": "추미애",
+      "district": "하남시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2026-04-29",
+          "kind": "seat-end",
+          "raw": "2026.4.29. 의원직 사퇴"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2026-04-29"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2026-04-29",
+      "warnings": []
+    },
+    {
+      "monaCd": "4A067125",
+      "name": "이광재",
+      "wikiLink": "이광재 (정치인)",
+      "district": "하남시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2026-06-03",
+          "kind": "seat-start",
+          "raw": "2026.6.3. 재보궐선거 당선"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2026-06-03",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2026-06-03",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "NB64509Z",
+      "name": "김용만",
+      "wikiLink": "김용만 (정치인)",
+      "district": "하남시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "W8W95421",
+      "name": "이상식",
+      "wikiLink": "이상식 (1966년)",
+      "district": "용인시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "JSA8739I",
+      "name": "손명수",
+      "wikiLink": "손명수",
+      "district": "용인시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "6I88973D",
+      "name": "부승찬",
+      "wikiLink": "부승찬",
+      "district": "용인시 병",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "JG77046J",
+      "name": "이언주",
+      "wikiLink": "이언주",
+      "district": "용인시 정",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "O7R5461J",
+      "name": "윤후덕",
+      "wikiLink": "윤후덕",
+      "district": "파주시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "4019850M",
+      "name": "박정",
+      "wikiLink": "박정 (1962년)",
+      "district": "파주시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "CNW5754J",
+      "name": "송석준",
+      "wikiLink": "송석준",
+      "district": "이천시",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "MQK9493H",
+      "name": "윤종군",
+      "wikiLink": "윤종군",
+      "district": "안성시",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "D6U6678O",
+      "name": "김주영",
+      "wikiLink": "김주영 (1961년)",
+      "district": "김포시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "HXT76735",
+      "name": "박상혁",
+      "wikiLink": "박상혁 (1973년)",
+      "district": "김포시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "3249208I",
+      "name": "송옥주",
+      "wikiLink": "송옥주",
+      "district": "화성시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "QWL7778X",
+      "name": "이준석",
+      "wikiLink": "이준석",
+      "district": "화성시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "개혁신당",
+      "endPartyWiki": "개혁신당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "개혁신당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "C7E79345",
+      "name": "권칠승",
+      "wikiLink": "권칠승",
+      "district": "화성시 병",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "TJW93720",
+      "name": "전용기",
+      "wikiLink": "전용기",
+      "district": "화성시 정",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "ZDR63255",
+      "name": "소병훈",
+      "wikiLink": "소병훈",
+      "district": "광주시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "W8L9421K",
+      "name": "안태준",
+      "wikiLink": "안태준 (정치인)",
+      "district": "광주시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "EPI69383",
+      "name": "김용태",
+      "wikiLink": "김용태 (1990년)",
+      "district": "포천시·가평군",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "JNL7001A",
+      "name": "김선교",
+      "wikiLink": "김선교",
+      "district": "여주시·양평군",
+      "isProportional": false,
+      "section": "지역구(254석) / 경기도(60석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "FU53642G",
+      "name": "허영",
+      "wikiLink": "허영 (정치인)",
+      "district": "춘천시·철원군·화천군·양구군 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 강원특별자치도(8석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "JQA21112",
+      "name": "한기호",
+      "wikiLink": "한기호 (1952년)",
+      "district": "춘천시·철원군·화천군·양구군 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 강원특별자치도(8석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "6RD62559",
+      "name": "박정하",
+      "wikiLink": "박정하 (정치인)",
+      "district": "원주시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 강원특별자치도(8석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "SQ36001H",
+      "name": "송기헌",
+      "wikiLink": "송기헌",
+      "district": "원주시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 강원특별자치도(8석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "GDG1847Z",
+      "name": "권성동",
+      "wikiLink": "권성동",
+      "district": "강릉시",
+      "isProportional": false,
+      "section": "지역구(254석) / 강원특별자치도(8석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2026-07-16",
+          "kind": "seat-end",
+          "raw": "2026.7.16. 의원직 상실"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2026-07-16"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2026-07-16",
+      "warnings": []
+    },
+    {
+      "monaCd": "TZP9391O",
+      "name": "이철규",
+      "wikiLink": "이철규 (1957년)",
+      "district": "동해시·태백시·삼척시·정선군",
+      "isProportional": false,
+      "section": "지역구(254석) / 강원특별자치도(8석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "S9U45255",
+      "name": "이양수",
+      "wikiLink": "이양수",
+      "district": "속초시·인제군·고성군·양양군",
+      "isProportional": false,
+      "section": "지역구(254석) / 강원특별자치도(8석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "MU69217P",
+      "name": "유상범",
+      "wikiLink": "유상범 (1966년)",
+      "district": "홍천군·횡성군·영월군·평창군",
+      "isProportional": false,
+      "section": "지역구(254석) / 강원특별자치도(8석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "AEO5706C",
+      "name": "이강일",
+      "wikiLink": "이강일 (정치인)",
+      "district": "청주시 상당구",
+      "isProportional": false,
+      "section": "지역구(254석) / 충청북도(8석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "95J3282H",
+      "name": "이광희",
+      "wikiLink": "이광희 (정치인)",
+      "district": "청주시 서원구",
+      "isProportional": false,
+      "section": "지역구(254석) / 충청북도(8석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "EBH1101V",
+      "name": "이연희",
+      "wikiLink": "이연희 (정치인)",
+      "district": "청주시 흥덕구",
+      "isProportional": false,
+      "section": "지역구(254석) / 충청북도(8석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "RG972910",
+      "name": "송재봉",
+      "wikiLink": "송재봉",
+      "district": "청주시 청원구",
+      "isProportional": false,
+      "section": "지역구(254석) / 충청북도(8석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "HSW1214Q",
+      "name": "이종배",
+      "wikiLink": "이종배",
+      "district": "충주시",
+      "isProportional": false,
+      "section": "지역구(254석) / 충청북도(8석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "8348421R",
+      "name": "엄태영",
+      "wikiLink": "엄태영 (1958년)",
+      "district": "제천시·단양군",
+      "isProportional": false,
+      "section": "지역구(254석) / 충청북도(8석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "N4R2421C",
+      "name": "박덕흠",
+      "wikiLink": "박덕흠",
+      "district": "보은군·옥천군·영동군·괴산군",
+      "isProportional": false,
+      "section": "지역구(254석) / 충청북도(8석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "FH777496",
+      "name": "임호선",
+      "wikiLink": "임호선",
+      "district": "증평군·진천군·음성군",
+      "isProportional": false,
+      "section": "지역구(254석) / 충청북도(8석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "4U29186R",
+      "name": "문진석",
+      "wikiLink": "문진석",
+      "district": "천안시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 충청남도(11석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "RKS3658I",
+      "name": "이재관",
+      "wikiLink": "이재관 (1965년)",
+      "district": "천안시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 충청남도(11석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "O0I2045I",
+      "name": "이정문",
+      "wikiLink": "이정문 (1973년)",
+      "district": "천안시 병",
+      "isProportional": false,
+      "section": "지역구(254석) / 충청남도(11석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "5TQ6306B",
+      "name": "박수현",
+      "wikiLink": "박수현 (1964년)",
+      "district": "공주시·부여군·청양군",
+      "isProportional": false,
+      "section": "지역구(254석) / 충청남도(11석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2026-04-29",
+          "kind": "seat-end",
+          "raw": "2026.4.29. 의원직 사퇴"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2026-04-29"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2026-04-29",
+      "warnings": []
+    },
+    {
+      "monaCd": "W0154979",
+      "name": "윤용근",
+      "wikiLink": "윤용근 (1969년)",
+      "district": "공주시·부여군·청양군",
+      "isProportional": false,
+      "section": "지역구(254석) / 충청남도(11석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2026-06-03",
+          "kind": "seat-start",
+          "raw": "2026.6.3. 재보궐선거 당선"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2026-06-03",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2026-06-03",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "KFM1081G",
+      "name": "장동혁",
+      "wikiLink": "장동혁 (정치인)",
+      "district": "보령시·서천군",
+      "isProportional": false,
+      "section": "지역구(254석) / 충청남도(11석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "GJ56729D",
+      "name": "복기왕",
+      "wikiLink": "복기왕",
+      "district": "아산시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 충청남도(11석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "TRE2429O",
+      "name": "강훈식",
+      "wikiLink": "강훈식",
+      "district": "아산시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 충청남도(11석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2025-06-04",
+          "kind": "seat-end",
+          "raw": "2025.6.4. 의원직 사퇴"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2025-06-04"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2025-06-04",
+      "warnings": []
+    },
+    {
+      "monaCd": "FYG6302V",
+      "name": "전은수",
+      "wikiLink": "전은수",
+      "district": "아산시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 충청남도(11석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2026-06-03",
+          "kind": "seat-start",
+          "raw": "2026.6.3. 재보궐선거 당선"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2026-06-03",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2026-06-03",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "7XY7109I",
+      "name": "성일종",
+      "wikiLink": "성일종",
+      "district": "서산시·태안군",
+      "isProportional": false,
+      "section": "지역구(254석) / 충청남도(11석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "RJH6314D",
+      "name": "황명선",
+      "wikiLink": "황명선",
+      "district": "논산시·계룡시·금산군",
+      "isProportional": false,
+      "section": "지역구(254석) / 충청남도(11석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "8FB1535Y",
+      "name": "어기구",
+      "wikiLink": "어기구",
+      "district": "당진시",
+      "isProportional": false,
+      "section": "지역구(254석) / 충청남도(11석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "42K7317Y",
+      "name": "강승규",
+      "wikiLink": "강승규",
+      "district": "홍성군·예산군",
+      "isProportional": false,
+      "section": "지역구(254석) / 충청남도(11석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "JZY9937U",
+      "name": "김윤덕",
+      "wikiLink": "김윤덕 (1966년)",
+      "district": "전주시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 전북특별자치도(10석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "N2P9317N",
+      "name": "이성윤",
+      "wikiLink": "이성윤 (1962년)",
+      "district": "전주시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 전북특별자치도(10석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "ARP89147",
+      "name": "정동영",
+      "wikiLink": "정동영",
+      "district": "전주시 병",
+      "isProportional": false,
+      "section": "지역구(254석) / 전북특별자치도(10석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "AFH96856",
+      "name": "신영대",
+      "wikiLink": "신영대",
+      "district": "군산시·김제시·부안군 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 전북특별자치도(10석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2026-01-08",
+          "kind": "seat-end",
+          "raw": "2026.1.8. 의원직 상실"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2026-01-08"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2026-01-08",
+      "warnings": []
+    },
+    {
+      "monaCd": "FIC9046Z",
+      "name": "김의겸",
+      "wikiLink": "김의겸",
+      "district": "군산시·김제시·부안군 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 전북특별자치도(10석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2026-06-03",
+          "kind": "seat-start",
+          "raw": "2026.6.3. 재보궐선거 당선"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2026-06-03",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2026-06-03",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "DAV7257X",
+      "name": "이원택",
+      "wikiLink": "이원택",
+      "district": "군산시·김제시·부안군 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 전북특별자치도(10석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2026-04-29",
+          "kind": "seat-end",
+          "raw": "2026.4.29. 의원직 사퇴"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2026-04-29"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2026-04-29",
+      "warnings": []
+    },
+    {
+      "monaCd": "H7X3372O",
+      "name": "박지원",
+      "wikiLink": "박지원 (1987년)",
+      "district": "군산시·김제시·부안군 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 전북특별자치도(10석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2026-06-03",
+          "kind": "seat-start",
+          "raw": "2026.6.3. 재보궐선거 당선"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2026-06-03",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2026-06-03",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "V2R7430Z",
+      "name": "이춘석",
+      "wikiLink": "이춘석",
+      "district": "익산시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 전북특별자치도(10석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "무소속",
+      "events": [
+        {
+          "date": "2025-08-05",
+          "kind": "leave",
+          "party": "더불어민주당",
+          "raw": "2025.8.5. 더불어민주당 탈당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2025-08-05"
+        },
+        {
+          "party": "무소속",
+          "start": "2025-08-05",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "H5476989",
+      "name": "한병도",
+      "wikiLink": "한병도",
+      "district": "익산시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 전북특별자치도(10석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "JC14718Q",
+      "name": "윤준병",
+      "wikiLink": "윤준병",
+      "district": "정읍시·고창군",
+      "isProportional": false,
+      "section": "지역구(254석) / 전북특별자치도(10석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "43Q3892U",
+      "name": "박희승",
+      "wikiLink": "박희승",
+      "district": "남원시·장수군·임실군·순창군",
+      "isProportional": false,
+      "section": "지역구(254석) / 전북특별자치도(10석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "XEF29171",
+      "name": "안호영",
+      "wikiLink": "안호영 (1965년)",
+      "district": "완주군·진안군·무주군",
+      "isProportional": false,
+      "section": "지역구(254석) / 전북특별자치도(10석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "4L695580",
+      "name": "김원이",
+      "wikiLink": "김원이",
+      "district": "목포시",
+      "isProportional": false,
+      "section": "지역구(254석) / 전라남도(10석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "T465023H",
+      "name": "주철현",
+      "wikiLink": "주철현",
+      "district": "여수시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 전라남도(10석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "8TU8443O",
+      "name": "조계원",
+      "wikiLink": "조계원",
+      "district": "여수시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 전라남도(10석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "86R9476S",
+      "name": "김문수",
+      "wikiLink": "김문수 (1968년)",
+      "district": "순천시·광양시·곡성군·구례군 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 전라남도(10석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "EFU76868",
+      "name": "권향엽",
+      "wikiLink": "권향엽",
+      "district": "순천시·광양시·곡성군·구례군 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 전라남도(10석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "M7O7878U",
+      "name": "신정훈",
+      "wikiLink": "신정훈",
+      "district": "나주시·화순군",
+      "isProportional": false,
+      "section": "지역구(254석) / 전라남도(10석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "I7R13867",
+      "name": "이개호",
+      "wikiLink": "이개호",
+      "district": "담양군·함평군·영광군·장성군",
+      "isProportional": false,
+      "section": "지역구(254석) / 전라남도(10석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "GRP3908I",
+      "name": "문금주",
+      "wikiLink": "문금주",
+      "district": "고흥군·보성군·장흥군·강진군",
+      "isProportional": false,
+      "section": "지역구(254석) / 전라남도(10석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "8BF5855P",
+      "name": "박지원",
+      "wikiLink": "박지원 (1942년)",
+      "district": "해남군·완도군·진도군",
+      "isProportional": false,
+      "section": "지역구(254석) / 전라남도(10석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "FOK3459D",
+      "name": "서삼석",
+      "wikiLink": "서삼석",
+      "district": "영암군·무안군·신안군",
+      "isProportional": false,
+      "section": "지역구(254석) / 전라남도(10석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "E1J8836Y",
+      "name": "김정재",
+      "wikiLink": "김정재",
+      "district": "포항시 북구",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상북도(13석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "8L52480G",
+      "name": "이상휘",
+      "wikiLink": "이상휘",
+      "district": "포항시 남구·울릉군",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상북도(13석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "ZYP7962W",
+      "name": "김석기",
+      "wikiLink": "김석기 (1954년)",
+      "district": "경주시",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상북도(13석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "6EN68926",
+      "name": "송언석",
+      "wikiLink": "송언석",
+      "district": "김천시",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상북도(13석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "JEZ3130Q",
+      "name": "김형동",
+      "wikiLink": "김형동",
+      "district": "안동시·예천군",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상북도(13석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "7469929V",
+      "name": "구자근",
+      "wikiLink": "구자근",
+      "district": "구미시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상북도(13석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "9901388T",
+      "name": "강명구",
+      "wikiLink": "강명구 (정치인)",
+      "district": "구미시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상북도(13석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "RAJ1024Z",
+      "name": "임종득",
+      "wikiLink": "임종득",
+      "district": "영주시·영양군·봉화군",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상북도(13석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "OSV9142K",
+      "name": "이만희",
+      "wikiLink": "이만희 (정치인)",
+      "district": "영천시·청도군",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상북도(13석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "EH27538E",
+      "name": "임이자",
+      "wikiLink": "임이자",
+      "district": "상주시·문경시",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상북도(13석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "3NI5978A",
+      "name": "조지연",
+      "wikiLink": "조지연",
+      "district": "경산시",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상북도(13석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "6U243644",
+      "name": "박형수",
+      "wikiLink": "박형수 (1965년)",
+      "district": "의성군·청송군·영덕군·울진군",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상북도(13석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "PFG2137X",
+      "name": "정희용",
+      "wikiLink": "정희용",
+      "district": "고령군·성주군·칠곡군",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상북도(13석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "N378078V",
+      "name": "김종양",
+      "wikiLink": "김종양",
+      "district": "창원시 의창구",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상남도(16석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "HHB5652A",
+      "name": "허성무",
+      "wikiLink": "허성무",
+      "district": "창원시 성산구",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상남도(16석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "A0P4646G",
+      "name": "최형두",
+      "wikiLink": "최형두",
+      "district": "창원시 마산합포구",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상남도(16석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "8X15119P",
+      "name": "윤한홍",
+      "wikiLink": "윤한홍",
+      "district": "창원시 마산회원구",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상남도(16석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "NLS46526",
+      "name": "이종욱",
+      "wikiLink": "이종욱 (1965년)",
+      "district": "창원시 진해구",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상남도(16석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "W4X85128",
+      "name": "박대출",
+      "wikiLink": "박대출",
+      "district": "진주시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상남도(16석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "GX22581L",
+      "name": "강민국",
+      "wikiLink": "강민국 (정치인)",
+      "district": "진주시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상남도(16석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "LJK4960Z",
+      "name": "정점식",
+      "wikiLink": "정점식",
+      "district": "통영시·고성군",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상남도(16석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "JP222486",
+      "name": "서천호",
+      "wikiLink": "서천호",
+      "district": "사천시·남해군·하동군",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상남도(16석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "O6D8329R",
+      "name": "민홍철",
+      "wikiLink": "민홍철",
+      "district": "김해시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상남도(16석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "9LD2641Q",
+      "name": "김정호",
+      "wikiLink": "김정호 (1960년)",
+      "district": "김해시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상남도(16석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "VA04150X",
+      "name": "박상웅",
+      "wikiLink": "박상웅",
+      "district": "밀양시·의령군·함안군·창녕군",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상남도(16석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "MR210505",
+      "name": "서일준",
+      "wikiLink": "서일준",
+      "district": "거제시",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상남도(16석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "9VR65006",
+      "name": "윤영석",
+      "wikiLink": "윤영석",
+      "district": "양산시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상남도(16석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "P0F1530P",
+      "name": "김태호",
+      "wikiLink": "김태호 (1962년)",
+      "district": "양산시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상남도(16석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "RMC1840P",
+      "name": "신성범",
+      "wikiLink": "신성범",
+      "district": "산청군·함양군·거창군·합천군",
+      "isProportional": false,
+      "section": "지역구(254석) / 경상남도(16석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "D9I3309M",
+      "name": "문대림",
+      "wikiLink": "문대림",
+      "district": "제주시 갑",
+      "isProportional": false,
+      "section": "지역구(254석) / 제주특별자치도(3석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "NUB4941Z",
+      "name": "김한규",
+      "wikiLink": "김한규 (1974년)",
+      "district": "제주시 을",
+      "isProportional": false,
+      "section": "지역구(254석) / 제주특별자치도(3석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "RQQ3807K",
+      "name": "위성곤",
+      "wikiLink": "위성곤",
+      "district": "서귀포시",
+      "isProportional": false,
+      "section": "지역구(254석) / 제주특별자치도(3석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2026-04-29",
+          "kind": "seat-end",
+          "raw": "2026.4.29. 의원직 사퇴"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2026-04-29"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2026-04-29",
+      "warnings": []
+    },
+    {
+      "monaCd": "DOZ1588B",
+      "name": "김성범",
+      "wikiLink": "김성범 (정치인)",
+      "district": "서귀포시",
+      "isProportional": false,
+      "section": "지역구(254석) / 제주특별자치도(3석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2026-06-03",
+          "kind": "seat-start",
+          "raw": "2026.6.3. 재보궐선거 당선"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2026-06-03",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2026-06-03",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "UOS16250",
+      "name": "최보윤",
+      "wikiLink": "최보윤 (정치인)",
+      "district": "1번",
+      "isProportional": true,
+      "section": "국민의미래(18석)",
+      "electedParty": "국민의미래",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2024-04-26",
+          "kind": "merge",
+          "party": "국민의힘",
+          "raw": "2024.4.26. 국민의힘 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "GP21946O",
+      "name": "박충권",
+      "wikiLink": "박충권",
+      "district": "2번",
+      "isProportional": true,
+      "section": "국민의미래(18석)",
+      "electedParty": "국민의미래",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2024-04-26",
+          "kind": "merge",
+          "party": "국민의힘",
+          "raw": "2024.4.26. 국민의힘 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "WJG74792",
+      "name": "최수진",
+      "wikiLink": "최수진 (화학자)",
+      "district": "3번",
+      "isProportional": true,
+      "section": "국민의미래(18석)",
+      "electedParty": "국민의미래",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2024-04-26",
+          "kind": "merge",
+          "party": "국민의힘",
+          "raw": "2024.4.26. 국민의힘 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "QDU1100U",
+      "name": "진종오",
+      "wikiLink": "진종오",
+      "district": "4번",
+      "isProportional": true,
+      "section": "국민의미래(18석)",
+      "electedParty": "국민의미래",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2024-04-26",
+          "kind": "merge",
+          "party": "국민의힘",
+          "raw": "2024.4.26. 국민의힘 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "NQO7187X",
+      "name": "강선영",
+      "wikiLink": "강선영 (군인)",
+      "district": "5번",
+      "isProportional": true,
+      "section": "국민의미래(18석)",
+      "electedParty": "국민의미래",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2024-04-26",
+          "kind": "merge",
+          "party": "국민의힘",
+          "raw": "2024.4.26. 국민의힘 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "TQP7167T",
+      "name": "김건",
+      "wikiLink": "김건 (1966년)",
+      "district": "6번",
+      "isProportional": true,
+      "section": "국민의미래(18석)",
+      "electedParty": "국민의미래",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2024-04-26",
+          "kind": "merge",
+          "party": "국민의힘",
+          "raw": "2024.4.26. 국민의힘 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "1SR94244",
+      "name": "김소희",
+      "wikiLink": "김소희 (1973년)",
+      "district": "7번",
+      "isProportional": true,
+      "section": "국민의미래(18석)",
+      "electedParty": "국민의미래",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2024-04-26",
+          "kind": "merge",
+          "party": "국민의힘",
+          "raw": "2024.4.26. 국민의힘 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "B7789327",
+      "name": "인요한",
+      "wikiLink": "인요한",
+      "district": "8번",
+      "isProportional": true,
+      "section": "국민의미래(18석)",
+      "electedParty": "국민의미래",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2024-04-26",
+          "kind": "merge",
+          "party": "국민의힘",
+          "raw": "2024.4.26. 국민의힘 합당"
+        },
+        {
+          "date": "2025-12-31",
+          "kind": "seat-end",
+          "raw": "2025.12.10. 의원직 사퇴",
+          "correctedFrom": "2025.12.10. 의원직 사퇴",
+          "correctionNote": "위키 날짜는 사퇴 표명일로 보인다. 열린국회정보 의원별 표결 명단에 2025-12-30 표결까지 재적으로 남아 있고(모두 불참) 2026-01-15부터 빠진다. 실제 사퇴 처리일을 확인하지 못해 마지막 명단 다음 날로 둔다."
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2025-12-31"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2025-12-31",
+      "warnings": []
+    },
+    {
+      "monaCd": "TCP9838Y",
+      "name": "김민전",
+      "wikiLink": "김민전",
+      "district": "9번",
+      "isProportional": true,
+      "section": "국민의미래(18석)",
+      "electedParty": "국민의미래",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2024-04-26",
+          "kind": "merge",
+          "party": "국민의힘",
+          "raw": "2024.4.26. 국민의힘 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "LCZ1711I",
+      "name": "김위상",
+      "wikiLink": "김위상",
+      "district": "10번",
+      "isProportional": true,
+      "section": "국민의미래(18석)",
+      "electedParty": "국민의미래",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2024-04-26",
+          "kind": "merge",
+          "party": "국민의힘",
+          "raw": "2024.4.26. 국민의힘 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "Q918403D",
+      "name": "한지아",
+      "wikiLink": "한지아",
+      "district": "11번",
+      "isProportional": true,
+      "section": "국민의미래(18석)",
+      "electedParty": "국민의미래",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2024-04-26",
+          "kind": "merge",
+          "party": "국민의힘",
+          "raw": "2024.4.26. 국민의힘 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "KBK8836C",
+      "name": "유용원",
+      "wikiLink": "유용원",
+      "district": "12번",
+      "isProportional": true,
+      "section": "국민의미래(18석)",
+      "electedParty": "국민의미래",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2024-04-26",
+          "kind": "merge",
+          "party": "국민의힘",
+          "raw": "2024.4.26. 국민의힘 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "IWK63872",
+      "name": "조배숙",
+      "wikiLink": "조배숙",
+      "district": "13번",
+      "isProportional": true,
+      "section": "국민의미래(18석)",
+      "electedParty": "국민의미래",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2024-04-26",
+          "kind": "merge",
+          "party": "국민의힘",
+          "raw": "2024.4.26. 국민의힘 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "X7E7893P",
+      "name": "김장겸",
+      "wikiLink": "김장겸",
+      "district": "14번",
+      "isProportional": true,
+      "section": "국민의미래(18석)",
+      "electedParty": "국민의미래",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2024-04-26",
+          "kind": "merge",
+          "party": "국민의힘",
+          "raw": "2024.4.26. 국민의힘 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "CNZ51556",
+      "name": "김예지",
+      "wikiLink": "김예지 (1980년)",
+      "district": "15번",
+      "isProportional": true,
+      "section": "국민의미래(18석)",
+      "electedParty": "국민의미래",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2024-04-26",
+          "kind": "merge",
+          "party": "국민의힘",
+          "raw": "2024.4.26. 국민의힘 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "PYA8594I",
+      "name": "안상훈",
+      "wikiLink": "안상훈 (사회과학자)",
+      "district": "16번",
+      "isProportional": true,
+      "section": "국민의미래(18석)",
+      "electedParty": "국민의미래",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2024-04-26",
+          "kind": "merge",
+          "party": "국민의힘",
+          "raw": "2024.4.26. 국민의힘 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "ROS6754L",
+      "name": "이달희",
+      "wikiLink": "이달희",
+      "district": "17번",
+      "isProportional": true,
+      "section": "국민의미래(18석)",
+      "electedParty": "국민의미래",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2024-04-26",
+          "kind": "merge",
+          "party": "국민의힘",
+          "raw": "2024.4.26. 국민의힘 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "G6W8250J",
+      "name": "박준태",
+      "wikiLink": "박준태 (1981년)",
+      "district": "18번",
+      "isProportional": true,
+      "section": "국민의미래(18석)",
+      "electedParty": "국민의미래",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2024-04-26",
+          "kind": "merge",
+          "party": "국민의힘",
+          "raw": "2024.4.26. 국민의힘 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "MRS4949T",
+      "name": "이소희",
+      "wikiLink": "이소희 (변호사)",
+      "district": "19번",
+      "isProportional": true,
+      "section": "국민의미래(18석)",
+      "electedParty": "국민의힘",
+      "endPartyWiki": "국민의힘",
+      "events": [
+        {
+          "date": "2026-01-12",
+          "kind": "seat-start",
+          "raw": "2026.1.12. 의원직 승계"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "국민의힘",
+          "start": "2026-01-12",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2026-01-12",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "51A45980",
+      "name": "서미화",
+      "wikiLink": "서미화",
+      "district": "1번",
+      "isProportional": true,
+      "section": "더불어민주연합(14석)",
+      "electedParty": "더불어민주연합",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2024-05-08",
+          "kind": "merge",
+          "party": "더불어민주당",
+          "raw": "2024.5.8. 더불어민주당 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "T9E37304",
+      "name": "위성락",
+      "wikiLink": "위성락",
+      "district": "2번",
+      "isProportional": true,
+      "section": "더불어민주연합(14석)",
+      "electedParty": "더불어민주연합",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2024-05-08",
+          "kind": "merge",
+          "party": "더불어민주당",
+          "raw": "2024.5.8. 더불어민주당 합당"
+        },
+        {
+          "date": "2025-06-04",
+          "kind": "seat-end",
+          "raw": "2025.6.4. 의원직 사퇴"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2025-06-04"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2025-06-04",
+      "warnings": []
+    },
+    {
+      "monaCd": "MDC3257K",
+      "name": "백승아",
+      "wikiLink": "백승아",
+      "district": "3번",
+      "isProportional": true,
+      "section": "더불어민주연합(14석)",
+      "electedParty": "더불어민주연합",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2024-05-08",
+          "kind": "merge",
+          "party": "더불어민주당",
+          "raw": "2024.5.8. 더불어민주당 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "CST4991F",
+      "name": "임광현",
+      "wikiLink": "임광현 (1969년)",
+      "district": "4번",
+      "isProportional": true,
+      "section": "더불어민주연합(14석)",
+      "electedParty": "더불어민주연합",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2024-05-08",
+          "kind": "merge",
+          "party": "더불어민주당",
+          "raw": "2024.5.8. 더불어민주당 합당"
+        },
+        {
+          "date": "2025-07-22",
+          "kind": "leave",
+          "party": "더불어민주당",
+          "raw": "2025.7.22. 더불어민주당 탈당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2025-07-22"
+        },
+        {
+          "party": "무소속",
+          "start": "2025-07-22",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": [
+        "종료시 정당 불일치: 계산 무소속 / 위키 더불어민주당"
+      ]
+    },
+    {
+      "monaCd": "BNV6535N",
+      "name": "정혜경",
+      "wikiLink": "정혜경 (1975년)",
+      "district": "5번",
+      "isProportional": true,
+      "section": "더불어민주연합(14석)",
+      "electedParty": "더불어민주연합",
+      "endPartyWiki": "진보당2017",
+      "events": [
+        {
+          "date": "2024-04-25",
+          "kind": "expel",
+          "party": "더불어민주연합",
+          "raw": "2024.4.25. 더불어민주연합 제명"
+        },
+        {
+          "date": "2024-04-25",
+          "kind": "join",
+          "party": "진보당2017",
+          "raw": "2024.4.25. 진보당 복당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "진보당2017",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "GE71932C",
+      "name": "용혜인",
+      "wikiLink": "용혜인",
+      "district": "6번",
+      "isProportional": true,
+      "section": "더불어민주연합(14석)",
+      "electedParty": "더불어민주연합",
+      "endPartyWiki": "기본소득당",
+      "events": [
+        {
+          "date": "2024-04-25",
+          "kind": "expel",
+          "party": "더불어민주연합",
+          "raw": "2024.4.25. 더불어민주연합 제명"
+        },
+        {
+          "date": "2024-04-25",
+          "kind": "join",
+          "party": "새진보연합",
+          "raw": "2024.4.25. 새진보연합 복당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "기본소득당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "BRU2690F",
+      "name": "오세희",
+      "wikiLink": "오세희 (1955년)",
+      "district": "7번",
+      "isProportional": true,
+      "section": "더불어민주연합(14석)",
+      "electedParty": "더불어민주연합",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2024-05-08",
+          "kind": "merge",
+          "party": "더불어민주당",
+          "raw": "2024.5.8. 더불어민주당 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "ZW43496R",
+      "name": "박홍배",
+      "wikiLink": "박홍배",
+      "district": "8번",
+      "isProportional": true,
+      "section": "더불어민주연합(14석)",
+      "electedParty": "더불어민주연합",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2024-05-08",
+          "kind": "merge",
+          "party": "더불어민주당",
+          "raw": "2024.5.8. 더불어민주당 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "Q129715Y",
+      "name": "강유정",
+      "wikiLink": "강유정 (평론가)",
+      "district": "9번",
+      "isProportional": true,
+      "section": "더불어민주연합(14석)",
+      "electedParty": "더불어민주연합",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2024-05-08",
+          "kind": "merge",
+          "party": "더불어민주당",
+          "raw": "2024.5.8. 더불어민주당 합당"
+        },
+        {
+          "date": "2025-06-04",
+          "kind": "seat-end",
+          "raw": "2024.6.4. 의원직 사퇴",
+          "correctedFrom": "2024.6.4. 의원직 사퇴",
+          "correctionNote": "연도 오기. 열린국회정보 의원별 표결에 2024-07~08 표결 기록이 있어 2024-06-04 사퇴일 수 없다. 2025-06-04 대통령실 대변인 임명에 따른 사퇴로 판단."
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2025-06-04"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2025-06-04",
+      "warnings": []
+    },
+    {
+      "monaCd": "T4I4862D",
+      "name": "한창민",
+      "wikiLink": "한창민 (1973년)",
+      "district": "10번",
+      "isProportional": true,
+      "section": "더불어민주연합(14석)",
+      "electedParty": "더불어민주연합",
+      "endPartyWiki": "사회민주당2024",
+      "events": [
+        {
+          "date": "2024-04-25",
+          "kind": "expel",
+          "party": "더불어민주연합",
+          "raw": "2024.4.25. 더불어민주연합 제명"
+        },
+        {
+          "date": "2024-04-25",
+          "kind": "join",
+          "party": "새진보연합",
+          "raw": "2024.4.25. 새진보연합 복당"
+        },
+        {
+          "date": "2024-04-30",
+          "kind": "expel",
+          "party": "새진보연합",
+          "raw": "2024.4.30. 새진보연합 제명"
+        },
+        {
+          "date": "2024-04-30",
+          "kind": "join",
+          "party": "사회민주당2024",
+          "raw": "2024.4.30. 사회민주당 복당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "사회민주당2024",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "P8A4624C",
+      "name": "전종덕",
+      "wikiLink": "전종덕",
+      "district": "11번",
+      "isProportional": true,
+      "section": "더불어민주연합(14석)",
+      "electedParty": "더불어민주연합",
+      "endPartyWiki": "진보당2017",
+      "events": [
+        {
+          "date": "2024-04-25",
+          "kind": "expel",
+          "party": "더불어민주연합",
+          "raw": "2024.4.25. 더불어민주연합 제명"
+        },
+        {
+          "date": "2024-04-25",
+          "kind": "join",
+          "party": "진보당2017",
+          "raw": "2024.4.25. 진보당 복당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "진보당2017",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "5N65159P",
+      "name": "김윤",
+      "wikiLink": "김윤 (1966년)",
+      "district": "12번",
+      "isProportional": true,
+      "section": "더불어민주연합(14석)",
+      "electedParty": "더불어민주연합",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2024-05-08",
+          "kind": "merge",
+          "party": "더불어민주당",
+          "raw": "2024.5.8. 더불어민주당 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "X639721U",
+      "name": "임미애",
+      "wikiLink": "임미애",
+      "district": "13번",
+      "isProportional": true,
+      "section": "더불어민주연합(14석)",
+      "electedParty": "더불어민주연합",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2024-05-08",
+          "kind": "merge",
+          "party": "더불어민주당",
+          "raw": "2024.5.8. 더불어민주당 합당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "NA61091D",
+      "name": "정을호",
+      "wikiLink": "정을호",
+      "district": "14번",
+      "isProportional": true,
+      "section": "더불어민주연합(14석)",
+      "electedParty": "더불어민주연합",
+      "endPartyWiki": "더불어민주당",
+      "events": [
+        {
+          "date": "2024-05-08",
+          "kind": "merge",
+          "party": "더불어민주당",
+          "raw": "2024.5.8. 더불어민주당 합당"
+        },
+        {
+          "date": "2026-03-04",
+          "kind": "seat-end",
+          "raw": "2026.3.4. 의원직 사퇴"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2026-03-04"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2026-03-04",
+      "warnings": []
+    },
+    {
+      "monaCd": "2KM3589W",
+      "name": "손솔",
+      "wikiLink": "손솔",
+      "district": "15번",
+      "isProportional": true,
+      "section": "더불어민주연합(14석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "진보당2017",
+      "events": [
+        {
+          "date": "2025-06-09",
+          "kind": "seat-start",
+          "raw": "2025.6.9. 의원직 승계"
+        },
+        {
+          "date": "2025-06-13",
+          "kind": "expel",
+          "party": "더불어민주당",
+          "raw": "2025.6.13. 더불어민주당 제명"
+        },
+        {
+          "date": "2025-06-16",
+          "kind": "join",
+          "party": "진보당2017",
+          "raw": "2025.6.16. 진보당 복당"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2025-06-09",
+          "end": "2025-06-13"
+        },
+        {
+          "party": "무소속",
+          "start": "2025-06-13",
+          "end": "2025-06-16"
+        },
+        {
+          "party": "진보당2017",
+          "start": "2025-06-16",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2025-06-09",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "CC78321E",
+      "name": "최혁진",
+      "wikiLink": "최혁진",
+      "district": "16번",
+      "isProportional": true,
+      "section": "더불어민주연합(14석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "무소속",
+      "events": [
+        {
+          "date": "2025-06-09",
+          "kind": "seat-start",
+          "raw": "2025.6.9. 의원직 승계"
+        },
+        {
+          "date": "2025-06-13",
+          "kind": "expel",
+          "party": "더불어민주당",
+          "raw": "2025.6.13. 더불어민주당 제명"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2025-06-09",
+          "end": "2025-06-13"
+        },
+        {
+          "party": "무소속",
+          "start": "2025-06-13",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2025-06-09",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "RBM5454A",
+      "name": "이주희",
+      "wikiLink": "이주희 (정치인)",
+      "district": "17번",
+      "isProportional": true,
+      "section": "더불어민주연합(14석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "WMT66995",
+      "name": "김준환",
+      "wikiLink": "김준환 (1962년)",
+      "district": "18번",
+      "isProportional": true,
+      "section": "더불어민주연합(14석)",
+      "electedParty": "더불어민주당",
+      "endPartyWiki": "더불어민주당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "더불어민주당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "1A82234K",
+      "name": "박은정",
+      "wikiLink": "박은정 (검사)",
+      "district": "1번",
+      "isProportional": true,
+      "section": "조국혁신당(12석)",
+      "electedParty": "조국혁신당",
+      "endPartyWiki": "조국혁신당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "조국혁신당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "T3E4932G",
+      "name": "조국",
+      "wikiLink": "조국 (법학자)",
+      "district": "2번",
+      "isProportional": true,
+      "section": "조국혁신당(12석)",
+      "electedParty": "조국혁신당",
+      "endPartyWiki": "조국혁신당",
+      "events": [
+        {
+          "date": "2024-12-12",
+          "kind": "seat-end",
+          "raw": "2024.12.12. 의원직 상실"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "조국혁신당",
+          "start": "2024-05-30",
+          "end": "2024-12-12"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2024-12-12",
+      "warnings": []
+    },
+    {
+      "monaCd": "0698755I",
+      "name": "이해민",
+      "wikiLink": "이해민 (1973년)",
+      "district": "3번",
+      "isProportional": true,
+      "section": "조국혁신당(12석)",
+      "electedParty": "조국혁신당",
+      "endPartyWiki": "조국혁신당",
+      "events": [
+        {
+          "date": "2026-08-31",
+          "kind": "seat-end",
+          "raw": "2026.8.31. 의원직 사퇴"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "조국혁신당",
+          "start": "2024-05-30",
+          "end": "2026-08-31"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2026-08-31",
+      "warnings": []
+    },
+    {
+      "monaCd": "NPD75153",
+      "name": "신장식",
+      "wikiLink": "신장식",
+      "district": "4번",
+      "isProportional": true,
+      "section": "조국혁신당(12석)",
+      "electedParty": "조국혁신당",
+      "endPartyWiki": "조국혁신당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "조국혁신당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "7GW5372Y",
+      "name": "김선민",
+      "wikiLink": "김선민 (의료인)",
+      "district": "5번",
+      "isProportional": true,
+      "section": "조국혁신당(12석)",
+      "electedParty": "조국혁신당",
+      "endPartyWiki": "조국혁신당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "조국혁신당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "8A05621B",
+      "name": "김준형",
+      "wikiLink": "김준형 (정치학자)",
+      "district": "6번",
+      "isProportional": true,
+      "section": "조국혁신당(12석)",
+      "electedParty": "조국혁신당",
+      "endPartyWiki": "조국혁신당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "조국혁신당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "DMP1439I",
+      "name": "김재원",
+      "wikiLink": "김재원 (1975년)",
+      "district": "7번",
+      "isProportional": true,
+      "section": "조국혁신당(12석)",
+      "electedParty": "조국혁신당",
+      "endPartyWiki": "조국혁신당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "조국혁신당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "0YT3774N",
+      "name": "황운하",
+      "wikiLink": "황운하",
+      "district": "8번",
+      "isProportional": true,
+      "section": "조국혁신당(12석)",
+      "electedParty": "조국혁신당",
+      "endPartyWiki": "조국혁신당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "조국혁신당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "XG348314",
+      "name": "정춘생",
+      "wikiLink": "정춘생",
+      "district": "9번",
+      "isProportional": true,
+      "section": "조국혁신당(12석)",
+      "electedParty": "조국혁신당",
+      "endPartyWiki": "조국혁신당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "조국혁신당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "KNP22261",
+      "name": "차규근",
+      "wikiLink": "차규근",
+      "district": "10번",
+      "isProportional": true,
+      "section": "조국혁신당(12석)",
+      "electedParty": "조국혁신당",
+      "endPartyWiki": "조국혁신당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "조국혁신당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "T2T8225E",
+      "name": "강경숙",
+      "wikiLink": "강경숙",
+      "district": "11번",
+      "isProportional": true,
+      "section": "조국혁신당(12석)",
+      "electedParty": "조국혁신당",
+      "endPartyWiki": "조국혁신당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "조국혁신당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "80C5885Z",
+      "name": "서왕진",
+      "wikiLink": "서왕진",
+      "district": "12번",
+      "isProportional": true,
+      "section": "조국혁신당(12석)",
+      "electedParty": "조국혁신당",
+      "endPartyWiki": "조국혁신당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "조국혁신당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "YN160848",
+      "name": "백선희",
+      "wikiLink": "백선희",
+      "district": "13번",
+      "isProportional": true,
+      "section": "조국혁신당(12석)",
+      "electedParty": "조국혁신당",
+      "endPartyWiki": "조국혁신당",
+      "events": [
+        {
+          "date": "2024-12-13",
+          "kind": "seat-start",
+          "raw": "2024.12.13. 의원직 승계"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "조국혁신당",
+          "start": "2024-12-13",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-12-13",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "KBZ59750",
+      "name": "김형연",
+      "wikiLink": "김형연",
+      "district": "14번",
+      "isProportional": true,
+      "section": "조국혁신당(12석)",
+      "electedParty": "조국혁신당",
+      "endPartyWiki": "조국혁신당",
+      "events": [
+        {
+          "date": "2026-09-01",
+          "kind": "seat-start",
+          "raw": "2026.9.1. 의원직 승계"
+        }
+      ],
+      "intervals": [
+        {
+          "party": "조국혁신당",
+          "start": "2026-09-01",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2026-09-01",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "WI719547",
+      "name": "이주영",
+      "wikiLink": "이주영 (1982년)",
+      "district": "1번",
+      "isProportional": true,
+      "section": "개혁신당(2석)",
+      "electedParty": "개혁신당",
+      "endPartyWiki": "개혁신당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "개혁신당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    },
+    {
+      "monaCd": "YGB8604T",
+      "name": "천하람",
+      "wikiLink": "천하람",
+      "district": "2번",
+      "isProportional": true,
+      "section": "개혁신당(2석)",
+      "electedParty": "개혁신당",
+      "endPartyWiki": "개혁신당",
+      "events": [],
+      "intervals": [
+        {
+          "party": "개혁신당",
+          "start": "2024-05-30",
+          "end": "2028-05-30"
+        }
+      ],
+      "seatStart": "2024-05-30",
+      "seatEnd": "2028-05-30",
+      "warnings": []
+    }
+  ],
+  "unmatched": {
+    "wiki": [],
+    "api": []
+  },
+  "warnings": []
+}

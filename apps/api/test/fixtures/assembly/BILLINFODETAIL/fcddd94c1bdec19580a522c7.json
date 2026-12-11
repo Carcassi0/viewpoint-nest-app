@@ -1,0 +1,47 @@
+{
+  "service": "BILLINFODETAIL",
+  "params": {
+    "Type": "json",
+    "pIndex": "1",
+    "pSize": "5",
+    "BILL_ID": "PRC_G2U4T0D6C1R8Y1J1U5N1T2W6M3Y3K0"
+  },
+  "body": {
+    "BILLINFODETAIL": [
+      {
+        "head": [
+          { "list_total_count": 1 },
+          {
+            "RESULT": { "CODE": "INFO-000", "MESSAGE": "정상 처리되었습니다." }
+          }
+        ]
+      },
+      {
+        "row": [
+          {
+            "PPSR": "과학기술정보방송통신위원장",
+            "PPSR_KIND": "위원장",
+            "PPSL_DT": "2024-06-26",
+            "JRCMIT_NM": "과학기술정보방송통신위원회",
+            "JRCMIT_CMMT_DT": null,
+            "JRCMIT_PRSNT_DT": null,
+            "JRCMIT_PROC_DT": "2024-06-18",
+            "JRCMIT_PROC_RSLT": null,
+            "LAW_CMMT_DT": "2024-06-18",
+            "LAW_PRSNT_DT": "2024-06-25",
+            "LAW_PROC_DT": "2024-06-25",
+            "LAW_PROC_RSLT": "원안가결",
+            "RGS_PRSNT_DT": "2024-07-29",
+            "RGS_RSLN_DT": "2024-07-30",
+            "RGS_CONF_NM": "제416회 국회(임시회) 제1차 본회의",
+            "RGS_CONF_RSLT": "원안가결",
+            "GVRN_TRSF_DT": "2024-07-30",
+            "PROM_DT": null,
+            "PROM_NO": null,
+            "PROM_LAW_NM": null
+          }
+        ]
+      }
+    ]
+  }
+}

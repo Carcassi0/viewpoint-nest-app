@@ -31,7 +31,16 @@ export function topologyOptions(
       name: queue,
       exchange: JOBS_EXCHANGE,
       routingKey: `${queue}.#`,
-      options: durable,
+      // 작업 큐는 quorum 큐: 복제·내구성, 그리고 큐마다 consumer timeout(classic 큐는 이 인자를 거부한다)
+      options: {
+        ...durable,
+        arguments: {
+          'x-queue-type': 'quorum',
+          ...(JOB_QUEUES[queue].consumerTimeoutMs && {
+            'x-consumer-timeout': JOB_QUEUES[queue].consumerTimeoutMs,
+          }),
+        },
+      },
     });
     retryDelays.forEach((ttl, i) =>
       queues.push({

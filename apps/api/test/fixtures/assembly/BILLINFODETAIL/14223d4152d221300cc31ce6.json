@@ -1,0 +1,47 @@
+{
+  "service": "BILLINFODETAIL",
+  "params": {
+    "Type": "json",
+    "pIndex": "1",
+    "pSize": "5",
+    "BILL_ID": "PRC_B2Y4K0K6M1Q3U1V6C5S5T2M7F3I8F2"
+  },
+  "body": {
+    "BILLINFODETAIL": [
+      {
+        "head": [
+          { "list_total_count": 1 },
+          {
+            "RESULT": { "CODE": "INFO-000", "MESSAGE": "정상 처리되었습니다." }
+          }
+        ]
+      },
+      {
+        "row": [
+          {
+            "PPSR": "박수현의원 외 169인",
+            "PPSR_KIND": "의원",
+            "PPSL_DT": "2024-06-13",
+            "JRCMIT_NM": "문화체육관광위원회",
+            "JRCMIT_CMMT_DT": "2024-06-14",
+            "JRCMIT_PRSNT_DT": "2024-06-18",
+            "JRCMIT_PROC_DT": "2024-06-18",
+            "JRCMIT_PROC_RSLT": "원안가결",
+            "LAW_CMMT_DT": null,
+            "LAW_PRSNT_DT": null,
+            "LAW_PROC_DT": null,
+            "LAW_PROC_RSLT": null,
+            "RGS_PRSNT_DT": "2024-07-25",
+            "RGS_RSLN_DT": "2024-07-25",
+            "RGS_CONF_NM": "제416회 국회(임시회) 제1차 본회의",
+            "RGS_CONF_RSLT": "원안가결",
+            "GVRN_TRSF_DT": null,
+            "PROM_DT": null,
+            "PROM_NO": null,
+            "PROM_LAW_NM": null
+          }
+        ]
+      }
+    ]
+  }
+}

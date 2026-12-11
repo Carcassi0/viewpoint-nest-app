@@ -1,0 +1,2519 @@
+{
+  "service": "nktulghcadyhmiqxi",
+  "params": { "Type": "json", "pIndex": "1", "pSize": "1000" },
+  "body": {
+    "nktulghcadyhmiqxi": [
+      {
+        "head": [
+          { "list_total_count": 357 },
+          {
+            "RESULT": { "CODE": "INFO-000", "MESSAGE": "정상 처리되었습니다." }
+          }
+        ]
+      },
+      {
+        "row": [
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "3BC6890E",
+            "HG_NM": "김미애",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "3TP65086",
+            "HG_NM": "윤종오",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "진보당"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "51A45980",
+            "HG_NM": "서미화",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "5762459L",
+            "HG_NM": "이정헌",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "5K93695T",
+            "HG_NM": "김승수",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "5N65159P",
+            "HG_NM": "김윤",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "7ZS19508",
+            "HG_NM": "김태규",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "88O1334C",
+            "HG_NM": "김성회",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "8A05621B",
+            "HG_NM": "김준형",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "조국혁신당"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "8L52480G",
+            "HG_NM": "이상휘",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "A494529E",
+            "HG_NM": "천준호",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "CIZ8557P",
+            "HG_NM": "장종태",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "FYG6302V",
+            "HG_NM": "전은수",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "GRP3908I",
+            "HG_NM": "문금주",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "H5476989",
+            "HG_NM": "한병도",
+            "JOB_RES_NM": "위원장",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "HE08888N",
+            "HG_NM": "김기웅",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "HVV5250J",
+            "HG_NM": "박정현",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "IWR8966I",
+            "HG_NM": "박균택",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "LJK4960Z",
+            "HG_NM": "정점식",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "NUB4941Z",
+            "HG_NM": "김한규",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "RBM5454A",
+            "HG_NM": "이주희",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "TCP9838Y",
+            "HG_NM": "김민전",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "TJW93720",
+            "HG_NM": "전용기",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "UF53617M",
+            "HG_NM": "최은석",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "W0154979",
+            "HG_NM": "윤용근",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "WJG74792",
+            "HG_NM": "최수진",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "X639721U",
+            "HG_NM": "임미애",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "YGB8604T",
+            "HG_NM": "천하람",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "개혁신당"
+          },
+          {
+            "DEPT_CD": "9700006",
+            "MONA_CD": "1A82234K",
+            "HG_NM": "박은정",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "조국혁신당"
+          },
+          {
+            "DEPT_CD": "9700006",
+            "MONA_CD": "2KM3589W",
+            "HG_NM": "손솔",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "진보당"
+          },
+          {
+            "DEPT_CD": "9700006",
+            "MONA_CD": "3CC88975",
+            "HG_NM": "김기표",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700006",
+            "MONA_CD": "6U243644",
+            "HG_NM": "박형수",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700006",
+            "MONA_CD": "7ZS19508",
+            "HG_NM": "김태규",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700006",
+            "MONA_CD": "8BF5855P",
+            "HG_NM": "박지원",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700006",
+            "MONA_CD": "FIC9046Z",
+            "HG_NM": "김의겸",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700006",
+            "MONA_CD": "GJK57930",
+            "HG_NM": "주진우",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700006",
+            "MONA_CD": "IWR8966I",
+            "HG_NM": "박균택",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700006",
+            "MONA_CD": "MIS62075",
+            "HG_NM": "김동아",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700006",
+            "MONA_CD": "MSY7784L",
+            "HG_NM": "윤상현",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700006",
+            "MONA_CD": "N2P9317N",
+            "HG_NM": "이성윤",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700006",
+            "MONA_CD": "NUB4941Z",
+            "HG_NM": "김한규",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700006",
+            "MONA_CD": "NXB3178C",
+            "HG_NM": "김남희",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700006",
+            "MONA_CD": "OFE45081",
+            "HG_NM": "김용민",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700006",
+            "MONA_CD": "REG96285",
+            "HG_NM": "곽규택",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700006",
+            "MONA_CD": "TCP9838Y",
+            "HG_NM": "김민전",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700006",
+            "MONA_CD": "TKJ4800F",
+            "HG_NM": "서영교",
+            "JOB_RES_NM": "위원장",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "25G2571T",
+            "HG_NM": "전현희",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "57B28032",
+            "HG_NM": "김재섭",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "5KV96424",
+            "HG_NM": "강준현",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "6EN68926",
+            "HG_NM": "송언석",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "6VC83722",
+            "HG_NM": "김현정",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "8JG4358H",
+            "HG_NM": "한민수",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "AEO5706C",
+            "HG_NM": "이강일",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "G6W8250J",
+            "HG_NM": "박준태",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "GX38539O",
+            "HG_NM": "유동수",
+            "JOB_RES_NM": "위원장",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "HXT76735",
+            "HG_NM": "박상혁",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "JSA8739I",
+            "HG_NM": "손명수",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "KBZ59750",
+            "HG_NM": "김형연",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "조국혁신당"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "M4O5221T",
+            "HG_NM": "박민규",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "MR210505",
+            "HG_NM": "서일준",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "NB64509Z",
+            "HG_NM": "김용만",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "NX534083",
+            "HG_NM": "박성훈",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "OWD1018N",
+            "HG_NM": "신동욱",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "T4I4862D",
+            "HG_NM": "한창민",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "사회민주당"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "TZ228122",
+            "HG_NM": "민병덕",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "UF53617M",
+            "HG_NM": "최은석",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "W4X85128",
+            "HG_NM": "박대출",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "WJL30106",
+            "HG_NM": "조정훈",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "WTR5885Y",
+            "HG_NM": "이소영",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700008",
+            "MONA_CD": "ZW43496R",
+            "HG_NM": "박홍배",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700590",
+            "MONA_CD": "1WE5693J",
+            "HG_NM": "김태년",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700590",
+            "MONA_CD": "1Y73132H",
+            "HG_NM": "김상훈",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700590",
+            "MONA_CD": "4A067125",
+            "HG_NM": "이광재",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700590",
+            "MONA_CD": "4U29186R",
+            "HG_NM": "문진석",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700590",
+            "MONA_CD": "8O34202I",
+            "HG_NM": "김영환",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700590",
+            "MONA_CD": "9VR65006",
+            "HG_NM": "윤영석",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700590",
+            "MONA_CD": "EB16073M",
+            "HG_NM": "안도걸",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700590",
+            "MONA_CD": "EH27538E",
+            "HG_NM": "임이자",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700590",
+            "MONA_CD": "FU87526G",
+            "HG_NM": "박수영",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700590",
+            "MONA_CD": "FYI20317",
+            "HG_NM": "조승래",
+            "JOB_RES_NM": "위원장",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700590",
+            "MONA_CD": "GX22581L",
+            "HG_NM": "강민국",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700590",
+            "MONA_CD": "NLS46526",
+            "HG_NM": "이종욱",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700590",
+            "MONA_CD": "O7R5461J",
+            "HG_NM": "윤후덕",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700590",
+            "MONA_CD": "OIA3741M",
+            "HG_NM": "오기형",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700590",
+            "MONA_CD": "PYA8594I",
+            "HG_NM": "안상훈",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700590",
+            "MONA_CD": "QQP4727N",
+            "HG_NM": "배준영",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700590",
+            "MONA_CD": "QWL7778X",
+            "HG_NM": "이준석",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "개혁신당"
+          },
+          {
+            "DEPT_CD": "9700590",
+            "MONA_CD": "SKP6181Y",
+            "HG_NM": "김남준",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700590",
+            "MONA_CD": "UHB5553T",
+            "HG_NM": "정태호",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700590",
+            "MONA_CD": "V2R7430Z",
+            "HG_NM": "이춘석",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "무소속"
+          },
+          {
+            "DEPT_CD": "9700590",
+            "MONA_CD": "V429892C",
+            "HG_NM": "정성호",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700590",
+            "MONA_CD": "XSP20229",
+            "HG_NM": "김성환",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700512",
+            "MONA_CD": "7R156073",
+            "HG_NM": "박범계",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700512",
+            "MONA_CD": "86R9476S",
+            "HG_NM": "김문수",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700512",
+            "MONA_CD": "AEJ19639",
+            "HG_NM": "박정훈",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700512",
+            "MONA_CD": "CGW7415Z",
+            "HG_NM": "정성국",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700512",
+            "MONA_CD": "DWK26447",
+            "HG_NM": "이인선",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700512",
+            "MONA_CD": "H5476989",
+            "HG_NM": "한병도",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700512",
+            "MONA_CD": "HRG9655C",
+            "HG_NM": "김희정",
+            "JOB_RES_NM": "위원장",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700512",
+            "MONA_CD": "KFM1081G",
+            "HG_NM": "장동혁",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700512",
+            "MONA_CD": "L7J93733",
+            "HG_NM": "서범수",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700512",
+            "MONA_CD": "M0A1658U",
+            "HG_NM": "윤호중",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700512",
+            "MONA_CD": "MDC3257K",
+            "HG_NM": "백승아",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700512",
+            "MONA_CD": "T2T8225E",
+            "HG_NM": "강경숙",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "조국혁신당"
+          },
+          {
+            "DEPT_CD": "9700512",
+            "MONA_CD": "TST4507I",
+            "HG_NM": "안규백",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700512",
+            "MONA_CD": "WCD5518S",
+            "HG_NM": "고민정",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700512",
+            "MONA_CD": "WI719547",
+            "HG_NM": "이주영",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "개혁신당"
+          },
+          {
+            "DEPT_CD": "9700512",
+            "MONA_CD": "YM42715P",
+            "HG_NM": "김준혁",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700479",
+            "MONA_CD": "29V4537Y",
+            "HG_NM": "이진숙",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700479",
+            "MONA_CD": "2S73768V",
+            "HG_NM": "이훈기",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700479",
+            "MONA_CD": "3UI95829",
+            "HG_NM": "김우영",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700479",
+            "MONA_CD": "5762459L",
+            "HG_NM": "이정헌",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700479",
+            "MONA_CD": "5KV82250",
+            "HG_NM": "조경태",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700479",
+            "MONA_CD": "6RD62559",
+            "HG_NM": "박정하",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700479",
+            "MONA_CD": "7GW5372Y",
+            "HG_NM": "김선민",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "조국혁신당"
+          },
+          {
+            "DEPT_CD": "9700479",
+            "MONA_CD": "7YL9580G",
+            "HG_NM": "김현",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700479",
+            "MONA_CD": "A0P4646G",
+            "HG_NM": "최형두",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700479",
+            "MONA_CD": "ARP89147",
+            "HG_NM": "정동영",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700479",
+            "MONA_CD": "BCQ55105",
+            "HG_NM": "한준호",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700479",
+            "MONA_CD": "CC78321E",
+            "HG_NM": "최혁진",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "무소속"
+          },
+          {
+            "DEPT_CD": "9700479",
+            "MONA_CD": "EBH1101V",
+            "HG_NM": "이연희",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700479",
+            "MONA_CD": "JP222486",
+            "HG_NM": "서천호",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700479",
+            "MONA_CD": "QHL3248U",
+            "HG_NM": "김남국",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700479",
+            "MONA_CD": "RBM5454A",
+            "HG_NM": "이주희",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700479",
+            "MONA_CD": "SQ36001H",
+            "HG_NM": "송기헌",
+            "JOB_RES_NM": "위원장",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700479",
+            "MONA_CD": "T6A6557F",
+            "HG_NM": "황정아",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700479",
+            "MONA_CD": "X7E7893P",
+            "HG_NM": "김장겸",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700409",
+            "MONA_CD": "2385336L",
+            "HG_NM": "정청래",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700409",
+            "MONA_CD": "3LP22204",
+            "HG_NM": "이재강",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700409",
+            "MONA_CD": "5DC8083A",
+            "HG_NM": "한동훈",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "무소속"
+          },
+          {
+            "DEPT_CD": "9700409",
+            "MONA_CD": "5MD4184K",
+            "HG_NM": "홍기원",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700409",
+            "MONA_CD": "7BM2933Y",
+            "HG_NM": "김영호",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700409",
+            "MONA_CD": "8A05621B",
+            "HG_NM": "김준형",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "조국혁신당"
+          },
+          {
+            "DEPT_CD": "9700409",
+            "MONA_CD": "ANS8383S",
+            "HG_NM": "김대식",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700409",
+            "MONA_CD": "CNW5754J",
+            "HG_NM": "송석준",
+            "JOB_RES_NM": "위원장",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700409",
+            "MONA_CD": "FJK3396E",
+            "HG_NM": "맹성규",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700409",
+            "MONA_CD": "GP21946O",
+            "HG_NM": "박충권",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700409",
+            "MONA_CD": "HS39431V",
+            "HG_NM": "고동진",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700409",
+            "MONA_CD": "IL74008M",
+            "HG_NM": "박성준",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700409",
+            "MONA_CD": "LG63087O",
+            "HG_NM": "권영세",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700409",
+            "MONA_CD": "LJK4960Z",
+            "HG_NM": "정점식",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700409",
+            "MONA_CD": "RC885085",
+            "HG_NM": "차지호",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700409",
+            "MONA_CD": "TQP7167T",
+            "HG_NM": "김건",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700409",
+            "MONA_CD": "W3U3344O",
+            "HG_NM": "이기헌",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700409",
+            "MONA_CD": "WMT66995",
+            "HG_NM": "김준환",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700409",
+            "MONA_CD": "XBT9550Q",
+            "HG_NM": "우원식",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700409",
+            "MONA_CD": "XPP2564T",
+            "HG_NM": "한정애",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700409",
+            "MONA_CD": "YOG1280B",
+            "HG_NM": "안철수",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700019",
+            "MONA_CD": "3C23171A",
+            "HG_NM": "진성준",
+            "JOB_RES_NM": "위원장",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700019",
+            "MONA_CD": "7XY7109I",
+            "HG_NM": "성일종",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700019",
+            "MONA_CD": "88O1334C",
+            "HG_NM": "김성회",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700019",
+            "MONA_CD": "8Q88373R",
+            "HG_NM": "김병기",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "무소속"
+          },
+          {
+            "DEPT_CD": "9700019",
+            "MONA_CD": "A494529E",
+            "HG_NM": "천준호",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700019",
+            "MONA_CD": "GF286398",
+            "HG_NM": "김병주",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700019",
+            "MONA_CD": "JQA21112",
+            "HG_NM": "한기호",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700019",
+            "MONA_CD": "JZV5283U",
+            "HG_NM": "유영하",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700019",
+            "MONA_CD": "K5F2023J",
+            "HG_NM": "이학영",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700019",
+            "MONA_CD": "KBK8836C",
+            "HG_NM": "유용원",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700019",
+            "MONA_CD": "NQO7187X",
+            "HG_NM": "강선영",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700019",
+            "MONA_CD": "O6D8329R",
+            "HG_NM": "민홍철",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700019",
+            "MONA_CD": "PAO22428",
+            "HG_NM": "송영길",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700019",
+            "MONA_CD": "RAJ1024Z",
+            "HG_NM": "임종득",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700019",
+            "MONA_CD": "RJH6314D",
+            "HG_NM": "황명선",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700019",
+            "MONA_CD": "VZA76236",
+            "HG_NM": "박선원",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700019",
+            "MONA_CD": "YGB8604T",
+            "HG_NM": "천하람",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "개혁신당"
+          },
+          {
+            "DEPT_CD": "9700480",
+            "MONA_CD": "1S05899F",
+            "HG_NM": "채현일",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700480",
+            "MONA_CD": "5765663F",
+            "HG_NM": "김영진",
+            "JOB_RES_NM": "위원장",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700480",
+            "MONA_CD": "6AU2417B",
+            "HG_NM": "박주민",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700480",
+            "MONA_CD": "8SV6917G",
+            "HG_NM": "주호영",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700480",
+            "MONA_CD": "95J3282H",
+            "HG_NM": "이광희",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700480",
+            "MONA_CD": "9901388T",
+            "HG_NM": "강명구",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700480",
+            "MONA_CD": "B7D7534L",
+            "HG_NM": "김영배",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700480",
+            "MONA_CD": "CCU1009B",
+            "HG_NM": "이해식",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700480",
+            "MONA_CD": "CK143054",
+            "HG_NM": "양부남",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700480",
+            "MONA_CD": "CNZ51556",
+            "HG_NM": "김예지",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700480",
+            "MONA_CD": "FH777496",
+            "HG_NM": "임호선",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700480",
+            "MONA_CD": "GE71932C",
+            "HG_NM": "용혜인",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "기본소득당"
+          },
+          {
+            "DEPT_CD": "9700480",
+            "MONA_CD": "GP07421U",
+            "HG_NM": "윤건영",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700480",
+            "MONA_CD": "HVV5250J",
+            "HG_NM": "박정현",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700480",
+            "MONA_CD": "LYY5513O",
+            "HG_NM": "권영진",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700480",
+            "MONA_CD": "N4R2421C",
+            "HG_NM": "박덕흠",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700480",
+            "MONA_CD": "QDU1100U",
+            "HG_NM": "진종오",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700480",
+            "MONA_CD": "QQ429063",
+            "HG_NM": "서명옥",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700480",
+            "MONA_CD": "S824682L",
+            "HG_NM": "박홍근",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700480",
+            "MONA_CD": "VA04150X",
+            "HG_NM": "박상웅",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700480",
+            "MONA_CD": "W8W95421",
+            "HG_NM": "이상식",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700480",
+            "MONA_CD": "XG348314",
+            "HG_NM": "정춘생",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "조국혁신당"
+          },
+          {
+            "DEPT_CD": "9700513",
+            "MONA_CD": "4T026790",
+            "HG_NM": "임오경",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700513",
+            "MONA_CD": "4X525582",
+            "HG_NM": "배현진",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700513",
+            "MONA_CD": "5K93695T",
+            "HG_NM": "김승수",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700513",
+            "MONA_CD": "68P7228G",
+            "HG_NM": "진선미",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700513",
+            "MONA_CD": "8TU8443O",
+            "HG_NM": "조계원",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700513",
+            "MONA_CD": "8XE7026P",
+            "HG_NM": "정연욱",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700513",
+            "MONA_CD": "DMP1439I",
+            "HG_NM": "김재원",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "조국혁신당"
+          },
+          {
+            "DEPT_CD": "9700513",
+            "MONA_CD": "IC499858",
+            "HG_NM": "정준호",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700513",
+            "MONA_CD": "JZY9937U",
+            "HG_NM": "김윤덕",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700513",
+            "MONA_CD": "MQU41854",
+            "HG_NM": "조은희",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700513",
+            "MONA_CD": "O0I2045I",
+            "HG_NM": "이정문",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700513",
+            "MONA_CD": "RUZ25800",
+            "HG_NM": "노종면",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700513",
+            "MONA_CD": "UQ282145",
+            "HG_NM": "이재정",
+            "JOB_RES_NM": "위원장",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700513",
+            "MONA_CD": "W0154979",
+            "HG_NM": "윤용근",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700513",
+            "MONA_CD": "YS38221N",
+            "HG_NM": "최민희",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700513",
+            "MONA_CD": "ZYP7962W",
+            "HG_NM": "김석기",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700408",
+            "MONA_CD": "3249208I",
+            "HG_NM": "송옥주",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700408",
+            "MONA_CD": "42K7317Y",
+            "HG_NM": "강승규",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700408",
+            "MONA_CD": "8L52480G",
+            "HG_NM": "이상휘",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700408",
+            "MONA_CD": "D9I3309M",
+            "HG_NM": "문대림",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700408",
+            "MONA_CD": "DOZ1588B",
+            "HG_NM": "김성범",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700408",
+            "MONA_CD": "EPI69383",
+            "HG_NM": "김용태",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700408",
+            "MONA_CD": "FOK3459D",
+            "HG_NM": "서삼석",
+            "JOB_RES_NM": "위원장",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700408",
+            "MONA_CD": "GRP3908I",
+            "HG_NM": "문금주",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700408",
+            "MONA_CD": "I7R13867",
+            "HG_NM": "이개호",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700408",
+            "MONA_CD": "JC14718Q",
+            "HG_NM": "윤준병",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700408",
+            "MONA_CD": "JNL7001A",
+            "HG_NM": "김선교",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700408",
+            "MONA_CD": "ME83002L",
+            "HG_NM": "조승환",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700408",
+            "MONA_CD": "MNZ4401T",
+            "HG_NM": "강선우",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "무소속"
+          },
+          {
+            "DEPT_CD": "9700408",
+            "MONA_CD": "NPD75153",
+            "HG_NM": "신장식",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "조국혁신당"
+          },
+          {
+            "DEPT_CD": "9700408",
+            "MONA_CD": "RKS3658I",
+            "HG_NM": "이재관",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700408",
+            "MONA_CD": "S9U45255",
+            "HG_NM": "이양수",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700408",
+            "MONA_CD": "T465023H",
+            "HG_NM": "주철현",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700408",
+            "MONA_CD": "WXJ8352N",
+            "HG_NM": "이성권",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700408",
+            "MONA_CD": "X639721U",
+            "HG_NM": "임미애",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "2NV6751W",
+            "HG_NM": "장철민",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "3NI5978A",
+            "HG_NM": "조지연",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "43Q3892U",
+            "HG_NM": "박희승",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "4L695580",
+            "HG_NM": "김원이",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "7469929V",
+            "HG_NM": "구자근",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "8UC4779G",
+            "HG_NM": "우재준",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "8X15119P",
+            "HG_NM": "윤한홍",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "9D939735",
+            "HG_NM": "김성원",
+            "JOB_RES_NM": "위원장",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "9HE7226N",
+            "HG_NM": "정진욱",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "ATB59635",
+            "HG_NM": "김승원",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "BRU2690F",
+            "HG_NM": "오세희",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "EFU76868",
+            "HG_NM": "권향엽",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "FYG6302V",
+            "HG_NM": "전은수",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "HHB5652A",
+            "HG_NM": "허성무",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "HSS7466Y",
+            "HG_NM": "백혜련",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "JG77046J",
+            "HG_NM": "이언주",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "JVK71445",
+            "HG_NM": "임문영",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "KNP22261",
+            "HG_NM": "차규근",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "조국혁신당"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "LH97552Q",
+            "HG_NM": "김도읍",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "M2Q9024I",
+            "HG_NM": "김종민",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "무소속"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "P7U7800Z",
+            "HG_NM": "서지영",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "RG972910",
+            "HG_NM": "송재봉",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "WJG74792",
+            "HG_NM": "최수진",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700481",
+            "MONA_CD": "X3170462",
+            "HG_NM": "박성민",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "04T3751T",
+            "HG_NM": "남인순",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "0R68099X",
+            "HG_NM": "이수진",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "1JI2689F",
+            "HG_NM": "박용갑",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "3ZR4438W",
+            "HG_NM": "이인영",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "51A45980",
+            "HG_NM": "서미화",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "5N65159P",
+            "HG_NM": "김윤",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "C7E79345",
+            "HG_NM": "권칠승",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "CAA7713A",
+            "HG_NM": "백종헌",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "H7X3372O",
+            "HG_NM": "박지원",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "HE08888N",
+            "HG_NM": "김기웅",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "IWK63872",
+            "HG_NM": "조배숙",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "MRS4949T",
+            "HG_NM": "이소희",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "OSV9142K",
+            "HG_NM": "이만희",
+            "JOB_RES_NM": "위원장",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "P0F1530P",
+            "HG_NM": "김태호",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "P8A4624C",
+            "HG_NM": "전종덕",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "진보당"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "Q918403D",
+            "HG_NM": "한지아",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "QUR40502",
+            "HG_NM": "전진숙",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "ROS6754L",
+            "HG_NM": "이달희",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "UOS16250",
+            "HG_NM": "최보윤",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "VCP96419",
+            "HG_NM": "허종식",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "X1K3667J",
+            "HG_NM": "김교흥",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "XR24352K",
+            "HG_NM": "서영석",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "YN160848",
+            "HG_NM": "백선희",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "조국혁신당"
+          },
+          {
+            "DEPT_CD": "9700341",
+            "MONA_CD": "ZDR63255",
+            "HG_NM": "소병훈",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "1SR94244",
+            "HG_NM": "김소희",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "4019850M",
+            "HG_NM": "박정",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "6K79158C",
+            "HG_NM": "이용우",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "6WK3815W",
+            "HG_NM": "김태선",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "7YC6702R",
+            "HG_NM": "이건태",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "80C5885Z",
+            "HG_NM": "서왕진",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "조국혁신당"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "8FB1535Y",
+            "HG_NM": "어기구",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "9LD2641Q",
+            "HG_NM": "김정호",
+            "JOB_RES_NM": "위원장",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "BNV6535N",
+            "HG_NM": "정혜경",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "진보당"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "D6U6678O",
+            "HG_NM": "김주영",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "E2B3753X",
+            "HG_NM": "박해철",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "EMH4976E",
+            "HG_NM": "박지혜",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "EVH1507C",
+            "HG_NM": "이헌승",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "FIE6569O",
+            "HG_NM": "곽상언",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "HSW1214Q",
+            "HG_NM": "이종배",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "I5I2468R",
+            "HG_NM": "최기상",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "JEZ3130Q",
+            "HG_NM": "김형동",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "LCZ1711I",
+            "HG_NM": "김위상",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "M7O7878U",
+            "HG_NM": "신정훈",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "MLH1404S",
+            "HG_NM": "김민석",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "SLW27496",
+            "HG_NM": "나경원",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "TZP9391O",
+            "HG_NM": "이철규",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "X7I4680R",
+            "HG_NM": "김기현",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "XEF29171",
+            "HG_NM": "안호영",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "Y0X4618N",
+            "HG_NM": "박수민",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700585",
+            "MONA_CD": "ZRF3039U",
+            "HG_NM": "윤재옥",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "0VU8517U",
+            "HG_NM": "황희",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "0YT3774N",
+            "HG_NM": "황운하",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "조국혁신당"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "3BC6890E",
+            "HG_NM": "김미애",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "3TP65086",
+            "HG_NM": "윤종오",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "진보당"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "6I88973D",
+            "HG_NM": "부승찬",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "8348421R",
+            "HG_NM": "엄태영",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "8P37634C",
+            "HG_NM": "강득구",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "9JF4562W",
+            "HG_NM": "이용선",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "CIZ8557P",
+            "HG_NM": "장종태",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "DAY6557K",
+            "HG_NM": "정동만",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "E1J8836Y",
+            "HG_NM": "김정재",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "FU53642G",
+            "HG_NM": "허영",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "GJ56729D",
+            "HG_NM": "복기왕",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "GOC54665",
+            "HG_NM": "문정복",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "IUX1829H",
+            "HG_NM": "김남근",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "J1G57517",
+            "HG_NM": "모경종",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "L2I9861C",
+            "HG_NM": "강대식",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "L5P27909",
+            "HG_NM": "김은혜",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "LT72093S",
+            "HG_NM": "정일영",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "MQK9493H",
+            "HG_NM": "윤종군",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "MRK4871S",
+            "HG_NM": "유의동",
+            "JOB_RES_NM": "위원장",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "MU69217P",
+            "HG_NM": "유상범",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "N378078V",
+            "HG_NM": "김종양",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "PFG2137X",
+            "HG_NM": "정희용",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "RMC1840P",
+            "HG_NM": "신성범",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "RPN2293B",
+            "HG_NM": "장경태",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "무소속"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "TJW93720",
+            "HG_NM": "전용기",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "URX8075K",
+            "HG_NM": "염태영",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "W8L9421K",
+            "HG_NM": "안태준",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700407",
+            "MONA_CD": "ZKB18611",
+            "HG_NM": "조인철",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700047",
+            "MONA_CD": "3ZR4438W",
+            "HG_NM": "이인영",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700047",
+            "MONA_CD": "8BF5855P",
+            "HG_NM": "박지원",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700047",
+            "MONA_CD": "GP07421U",
+            "HG_NM": "윤건영",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700047",
+            "MONA_CD": "H5476989",
+            "HG_NM": "한병도",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700047",
+            "MONA_CD": "HSS7466Y",
+            "HG_NM": "백혜련",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700047",
+            "MONA_CD": "JP222486",
+            "HG_NM": "서천호",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700047",
+            "MONA_CD": "JQA21112",
+            "HG_NM": "한기호",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700047",
+            "MONA_CD": "JZV5283U",
+            "HG_NM": "유영하",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700047",
+            "MONA_CD": "LJK4960Z",
+            "HG_NM": "정점식",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700047",
+            "MONA_CD": "S9U45255",
+            "HG_NM": "이양수",
+            "JOB_RES_NM": "위원장",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700047",
+            "MONA_CD": "VZA76236",
+            "HG_NM": "박선원",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700047",
+            "MONA_CD": "W3U3344O",
+            "HG_NM": "이기헌",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700586",
+            "MONA_CD": "0R68099X",
+            "HG_NM": "이수진",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700586",
+            "MONA_CD": "1SR94244",
+            "HG_NM": "김소희",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700586",
+            "MONA_CD": "2KM3589W",
+            "HG_NM": "손솔",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "진보당"
+          },
+          {
+            "DEPT_CD": "9700586",
+            "MONA_CD": "3NI5978A",
+            "HG_NM": "조지연",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700586",
+            "MONA_CD": "95J3282H",
+            "HG_NM": "이광희",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700586",
+            "MONA_CD": "E1J8836Y",
+            "HG_NM": "김정재",
+            "JOB_RES_NM": "위원장",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700586",
+            "MONA_CD": "EBH1101V",
+            "HG_NM": "이연희",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700586",
+            "MONA_CD": "EMH4976E",
+            "HG_NM": "박지혜",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700586",
+            "MONA_CD": "FIE6569O",
+            "HG_NM": "곽상언",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700586",
+            "MONA_CD": "FYG6302V",
+            "HG_NM": "전은수",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700586",
+            "MONA_CD": "HSS7466Y",
+            "HG_NM": "백혜련",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700586",
+            "MONA_CD": "IUX1829H",
+            "HG_NM": "김남근",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700586",
+            "MONA_CD": "NQO7187X",
+            "HG_NM": "강선영",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700586",
+            "MONA_CD": "RAJ1024Z",
+            "HG_NM": "임종득",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700586",
+            "MONA_CD": "RBM5454A",
+            "HG_NM": "이주희",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "더불어민주당"
+          },
+          {
+            "DEPT_CD": "9700586",
+            "MONA_CD": "TQP7167T",
+            "HG_NM": "김건",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9700586",
+            "MONA_CD": "XG348314",
+            "HG_NM": "정춘생",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": "조국혁신당"
+          },
+          {
+            "DEPT_CD": "9700005",
+            "MONA_CD": "3BC6890E",
+            "HG_NM": "김미애",
+            "JOB_RES_NM": "간사",
+            "POLY_NM": "국민의힘"
+          },
+          {
+            "DEPT_CD": "9999999",
+            "MONA_CD": "3BC6890E",
+            "HG_NM": "김미애",
+            "JOB_RES_NM": "위원",
+            "POLY_NM": null
+          }
+        ]
+      }
+    ]
+  }
+}

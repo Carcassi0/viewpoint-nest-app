@@ -11,7 +11,7 @@ export const PIPELINE_DEFINITIONS = Symbol('PIPELINE_DEFINITIONS');
 export const DEFAULT_PIPELINES: PipelineDefinitions = {
   daily: {
     description:
-      '매일: 열린국회정보 수집 → 정당 배정·검증·집계 갱신 → 사진 캐시',
+      '매일: 열린국회정보 수집 → 정당 배정·검증·집계 갱신 → 사진 주소·미리 받기',
     steps: [
       'ingest.base',
       'ingest.roll-calls',
@@ -20,7 +20,7 @@ export const DEFAULT_PIPELINES: PipelineDefinitions = {
       'ingest.committees',
       'ingest.committee-bill-details',
       'finalize.refresh',
-      'photos.warm',
+      'photos.sync',
     ],
   },
   weekly: {
